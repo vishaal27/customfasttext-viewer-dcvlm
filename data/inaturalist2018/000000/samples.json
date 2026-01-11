@@ -1,0 +1,285 @@
+{
+  "tar": "000000.tar",
+  "samples": [
+    {
+      "sample_id": "15659",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "la",
+        "length_chars": 119
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "15659_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]What supercategory and phylum is this species part of?"
+        },
+        {
+          "role": "gpt",
+          "content": "The supercategory is Insecta and the phylum is Arthropoda."
+        }
+      ]
+    },
+    {
+      "sample_id": "1013",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 1.5497207641601562e-06,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "la",
+        "length_chars": 113
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "1013_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]In which phylum and class can this species be classified?"
+        },
+        {
+          "role": "gpt",
+          "content": "The phylum is Cnidaria and the class is Anthozoa."
+        }
+      ]
+    },
+    {
+      "sample_id": "9550",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "la",
+        "length_chars": 106
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "9550_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]What is the kingdom and phylum of this organism?"
+        },
+        {
+          "role": "gpt",
+          "content": "The kingdom is Animalia and the phylum is Mollusca."
+        }
+      ]
+    },
+    {
+      "sample_id": "8587",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "cy",
+        "length_chars": 128
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "8587_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Which supercategory and family does this species belong to?"
+        },
+        {
+          "role": "gpt",
+          "content": "The supercategory is Insecta and the family is Coenagrionidae."
+        }
+      ]
+    },
+    {
+      "sample_id": "3303",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 123
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "3303_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]To which kingdom and supercategory does this species belong?"
+        },
+        {
+          "role": "gpt",
+          "content": "The kingdom is Plantae and the supercategory is Plantae."
+        }
+      ]
+    },
+    {
+      "sample_id": "13594",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "la",
+        "length_chars": 111
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "13594_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "What kingdom, phylum, and class classify this organism?[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "Kingdom: Animalia, Phylum: Chordata, Class: Aves."
+        }
+      ]
+    },
+    {
+      "sample_id": "4352",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "la",
+        "length_chars": 115
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "4352_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]What kingdom, phylum, and class classify this organism?"
+        },
+        {
+          "role": "gpt",
+          "content": "Kingdom: Animalia, Phylum: Chordata, Class: Reptilia."
+        }
+      ]
+    },
+    {
+      "sample_id": "4755",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "la",
+        "length_chars": 110
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "4755_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "To which genus and family does this organism belong?[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "The genus is Battus and the family is Papilionidae."
+        }
+      ]
+    },
+    {
+      "sample_id": "605",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "la",
+        "length_chars": 126
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "605_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Can you provide the supercategory and class of this organism?[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "The supercategory is Mollusca and the class is Gastropoda."
+        }
+      ]
+    },
+    {
+      "sample_id": "13648",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "la",
+        "length_chars": 108
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "13648_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "What is the kingdom and phylum of this organism?[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "The kingdom is Animalia and the phylum is Arthropoda."
+        }
+      ]
+    }
+  ]
+}

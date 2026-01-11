@@ -1,0 +1,285 @@
+{
+  "tar": "000000.tar",
+  "samples": [
+    {
+      "sample_id": "7011165",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 3.707408905029297e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 278
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "7011165_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nWhat is the phone number of Premier Power Clean?\nPlease describe in detail the information shown in the image to answer the question."
+        },
+        {
+          "role": "gpt",
+          "content": "I found the phone number by looking at the static text element at the top of the webpage, which contains the phone number '954-204-1835'."
+        }
+      ]
+    },
+    {
+      "sample_id": "7004014",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.004710674285888672,
+        "custom_fasttext_core_fasttext_score": 0.00026279687881469727
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 284
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "7004014_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nWith reference to the image, please provide a detailed answer to the following question: How many phone numbers are provided?"
+        },
+        {
+          "role": "gpt",
+          "content": "The phone numbers are obtained from the StaticText elements '(713) 800-9031' and '(979) 205-5515' which are located below the 'Contact Us Today!' text."
+        }
+      ]
+    },
+    {
+      "sample_id": "7001417",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 143
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "7001417_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nWhat is the position of the image relative to the heading?\nUsing the image as a reference, give a one-word or short phrase answer."
+        },
+        {
+          "role": "gpt",
+          "content": "Below"
+        }
+      ]
+    },
+    {
+      "sample_id": "7010468",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0014960765838623047,
+        "custom_fasttext_core_fasttext_score": 6.628036499023438e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 321
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "7010468_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nObserve the image and answer the following question in detail: What is the company name?"
+        },
+        {
+          "role": "gpt",
+          "content": "I found the company name 'CFPro Ltd' in the copyright information at the bottom of the webpage, which states 'Copyright 2019 - 2023 CFPro Ltd | All Rights Reserved | Registered in England and Wales. Company Reg No. 08998267'."
+        }
+      ]
+    },
+    {
+      "sample_id": "7013278",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "de",
+        "length_chars": 184
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "7013278_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nProvide a short, one-word or phrase answer to the question below:\nWhat is the title of the first thesis?"
+        },
+        {
+          "role": "gpt",
+          "content": "Untersuchung von Verhandlungsalgorithmen in gemischten Verkehrsszenarien"
+        }
+      ]
+    },
+    {
+      "sample_id": "7003993",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 5.8650970458984375e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 129
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "7003993_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nProvide a short answer using a single word or phrase for the following question: \nHow many headings are on this webpage?"
+        },
+        {
+          "role": "gpt",
+          "content": "2"
+        }
+      ]
+    },
+    {
+      "sample_id": "7013516",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 108
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "7013516_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nProvide a brief response in the form of a single word or phrase:\nWhat year is the copyright for?"
+        },
+        {
+          "role": "gpt",
+          "content": "2024"
+        }
+      ]
+    },
+    {
+      "sample_id": "7021133",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0009124279022216797,
+        "custom_fasttext_core_fasttext_score": 5.6624412536621094e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 315
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "7021133_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nUsing the details from the image, please elaborate on the following question: What is the first sentence of the article?"
+        },
+        {
+          "role": "gpt",
+          "content": "The first sentence of the article can be found in the main content area of the webpage, where it says 'House shows are an important part of any music community.' in a static text element."
+        }
+      ]
+    },
+    {
+      "sample_id": "7021795",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 241
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "7021795_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nWhat is the author's name?\nCarefully examine the image and provide a detailed answer to the question."
+        },
+        {
+          "role": "gpt",
+          "content": "The author's name is mentioned in the StaticText element with the text 'by Monica' at coordinates <box>[[473, 116, 527, 137]]</box>."
+        }
+      ]
+    },
+    {
+      "sample_id": "7012105",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 172
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "7012105_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nWhat region does the building practitioner service?\nRefer to the image and answer the question using a single word or phrase."
+        },
+        {
+          "role": "gpt",
+          "content": "Melbourne's Western Suburbs and Geelong"
+        }
+      ]
+    }
+  ]
+}

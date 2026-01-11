@@ -1,0 +1,965 @@
+{
+  "tar": "000000.tar",
+  "samples": [
+    {
+      "sample_id": "029200356",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0017710328102111816,
+        "custom_fasttext_core_fasttext_score": 0.008867621421813965
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 10711
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "text",
+          "content": "#254: How to Successfully Negotiate in English | 4 Strategies + 20 Essential Phrases"
+        },
+        {
+          "index": 1,
+          "type": "image",
+          "content": "029200356_1.jpg"
+        },
+        {
+          "index": 2,
+          "type": "text",
+          "content": "How many times have you negotiated in the past year?"
+        },
+        {
+          "index": 3,
+          "type": "text",
+          "content": "You might be thinking: never. I don't negotiate in English at work."
+        },
+        {
+          "index": 4,
+          "type": "text",
+          "content": "But think outside of your work environment."
+        },
+        {
+          "index": 5,
+          "type": "text",
+          "content": "If you're having a hard time, count how many times you've done the following in the past 12 months:"
+        },
+        {
+          "index": 6,
+          "type": "text",
+          "content": "Requested a change in your work schedule\n\nBought or sold a home\n\nAsked for an extension on a deadline\n\nRequested a pay raise\n\nConvinced your spouse to take the kids to their after-school activities\n\nWorked to get your kids to get dressed for school on time"
+        },
+        {
+          "index": 7,
+          "type": "text",
+          "content": "If you've gotten past 3, you've likely realized that negotiations occur in every manner, every single day."
+        },
+        {
+          "index": 8,
+          "type": "text",
+          "content": "Being a skilled negotiator will not only help you to create value at work but will also help you resolve conflicts in any relationship."
+        },
+        {
+          "index": 9,
+          "type": "text",
+          "content": "Learning to successfully negotiate in English will help you further develop the ability to comprehend and respond to other English speakers in a thoughtful manner \u2014 whether it's negotiating a schedule with a coworker or trying to get your granddaughter to eat broccoli at the dinner table."
+        },
+        {
+          "index": 10,
+          "type": "text",
+          "content": "By the end of this lesson, you will learn 4 tips and 20 essential phrases to confidently and successfully negotiate in English."
+        },
+        {
+          "index": 11,
+          "type": "text",
+          "content": "How to Successfully Negotiate in English"
+        },
+        {
+          "index": 12,
+          "type": "text",
+          "content": "Strategy 1: Identify Your Ultimate Goal, Limits, and Alternatives"
+        },
+        {
+          "index": 13,
+          "type": "text",
+          "content": "Prior to entering a negotiation, determine your ultimate goal."
+        },
+        {
+          "index": 14,
+          "type": "text",
+          "content": "Ask yourself the following question:"
+        },
+        {
+          "index": 15,
+          "type": "text",
+          "content": "What do I want the outcome of this negotiation to be?"
+        },
+        {
+          "index": 16,
+          "type": "text",
+          "content": "When you answer the question, provide a straightforward answer with no bells and whistles (= no enhancements, special additions, or frills)."
+        },
+        {
+          "index": 17,
+          "type": "text",
+          "content": "Ex\n\n.\n\nI want a raise that matches my workload and expertise."
+        },
+        {
+          "index": 18,
+          "type": "text",
+          "content": "That said, not all negotiations will end with your ideal outcome. Compromise may be required and an alternative may need to be considered."
+        },
+        {
+          "index": 19,
+          "type": "text",
+          "content": "To go in prepared for every possible outcome, determine the minimum or alternative which will bring satisfaction, even if the ideal outcome doesn't manifest from the negotiation process.\n\nEssentially, identify your bottom line \u2013 the ideal, final outcome \u2013 but also be prepared with a minimum that will satisfy you."
+        },
+        {
+          "index": 20,
+          "type": "text",
+          "content": "The following phrases are useful when communicating this:"
+        },
+        {
+          "index": 21,
+          "type": "text",
+          "content": "I/We\n\ndraw the line (= to set a boundary, rule, or limit)\n\nat X because of Y.\n\n \n\nX is non-negotiable because of Y.\n\nAnything less than X does not meet my/our needs, since Y.\n\nI'm willing to\n\nmeet you halfway (= to compromise or concede to some things to gain other advantages)\n\nat X, but anything less than that will not meet my needs."
+        },
+        {
+          "index": 22,
+          "type": "text",
+          "content": "Scenario #1: Perhaps, you're negotiating a raise and the company doesn't agree with your proposal. Instead, they offer you the same salary with better benefits.\n\nAt that point, you may say, \"An increase in my salary is non-negotiable because it would ensure I'm able to keep up with the current cost of living in this city and that it matches my current workload.\""
+        },
+        {
+          "index": 23,
+          "type": "text",
+          "content": "To help you consider all possible outcomes and factors, ask yourself the following questions before you finalize your bottom line:"
+        },
+        {
+          "index": 24,
+          "type": "text",
+          "content": "What do I (or, my company) want from this negotiation?\n\nWhat is the bottom line?\n\nWhy is this goal or result important for me/us?\n\nWhat will happen if I am not successful in reaching my goal?\n\nAre there any alternative agreements or compromises I'm willing, and not willing, to accept?\n\nWhat alternatives or compromises can I propose, if necessary?\n\nWhat kind of relationship do I have with the other party? And do I want to keep a good relationship after the negotiation?\n\nWhat are the consequences if I win or lose this negotiation?"
+        },
+        {
+          "index": 25,
+          "type": "text",
+          "content": "Remember, in English-speaking culture, it's often equally important to reflect on how you'd like everyone to feel at the end of a negotiation. Particularly, if you value the relationship between you or your company, and the other side."
+        },
+        {
+          "index": 26,
+          "type": "text",
+          "content": "To do this, prioritize solutions or outcomes that create a win-win situation or a feeling of mutual success."
+        },
+        {
+          "index": 27,
+          "type": "text",
+          "content": "Strategy #2: Find Common Ground & Build Rapport"
+        },
+        {
+          "index": 28,
+          "type": "text",
+          "content": "To establish a feeling of mutual success from the beginning of the negotiation process, prioritize building rapport..."
+        },
+        {
+          "index": 74,
+          "type": "image",
+          "content": "029200356_74.jpg"
+        },
+        {
+          "index": 78,
+          "type": "image",
+          "content": "029200356_78.jpg"
+        },
+        {
+          "index": 80,
+          "type": "image",
+          "content": "029200356_80.jpg"
+        },
+        {
+          "index": 82,
+          "type": "image",
+          "content": "029200356_82.jpg"
+        }
+      ]
+    },
+    {
+      "sample_id": "029200275",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0003922581672668457,
+        "custom_fasttext_core_fasttext_score": 3.445148468017578e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 2062
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "029200275_0.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "November 19, 2013, by Graham Kendall"
+        },
+        {
+          "index": 2,
+          "type": "text",
+          "content": "The Role of Simulation in Addressing Technological Problems: Public Lecture by Robin Grimes"
+        },
+        {
+          "index": 3,
+          "type": "text",
+          "content": "UNMC were recently invited (18th Nov 2013) to host a public lecture by Professor Robin Grimes, (or his Imperial College home page) who is the UK Foreign and Commonwealth Office Chief Scientific Advisor and Professor of Materials Physics at Imperial College."
+        },
+        {
+          "index": 4,
+          "type": "text",
+          "content": "This was a great honour for us, and we were delighted to do so."
+        },
+        {
+          "index": 5,
+          "type": "text",
+          "content": "The topic of his talk was:"
+        },
+        {
+          "index": 6,
+          "type": "text",
+          "content": "Our understanding of materials performance is based on experimental data.  We use it to inform predictive models that allow us to develop better materials and sometimes even new materials.  Experimental data is, however, often challenging to obtain either because the controlling factor takes place on time scales or length scales that are challenging or the systems themselves are hazardous.  In these circumstances computer simulations can be exceptionally useful.  We use the results of simulation in four different ways, either to provide property values for existing models and further analyze experimental values, to 'check' or 'test' existing assumptions, to improve existing models by 'developing' the physical models or sometimes even to develop totally new models, using the simulations to 'discover' or 'identify' the physics/chemistry behind the process.  In this seminar we will consider each of these in turn, to see how high performance computing can add value to the development of materials."
+        },
+        {
+          "index": 7,
+          "type": "text",
+          "content": "We took the opportunity to ask him some questions about the UK research landscape, in his role as the Chief Scientific Advisor and also squeezed in a quick tour of the campus."
+        },
+        {
+          "index": 8,
+          "type": "text",
+          "content": "We'd like to thank Ching at the High Commission for inviting us to host this public lecture. A big thank you also goes to the local organising team and the photographer. Without them, the event would not have taken place; at least not in the well organsied way that it did."
+        },
+        {
+          "index": 9,
+          "type": "text",
+          "content": "We have put some pictures below, but there are more available here."
+        },
+        {
+          "index": 10,
+          "type": "text",
+          "content": "No comments yet, fill out a comment to be the first"
+        }
+      ]
+    },
+    {
+      "sample_id": "003720549",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00013637542724609375,
+        "custom_fasttext_core_fasttext_score": 8.344650268554688e-06
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 3030
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "text",
+          "content": "Incorporating standard features not found in other immersion suits. The only closed-cell neoprene suit with detachable gloves and slim legs with non-skid soles, allowing complete mobility and hands-free effectiveness to PERFORM EMERGENCY DUTIES WHILE WEARING THE SUIT."
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "FEATURES:"
+        },
+        {
+          "index": 2,
+          "type": "text",
+          "content": "The soft, watertight face seal provides a comfortable, snug fit and minimizes leakage into the suit.\nThe zipper bypasses a unique chin pocket and closes to the side of the face to prevent abrasion of the chin and lips as well as greatly improve wearing comfort and head mobility.\nAn adjustable spray shield protects the nose and mouth.\nAn across-the-shoulder inflatable head support pillow provides optimum flotation attitude, increased visibility and does not inhibit entry into life rafts or other rescue craft.\nTethered, removable gloves, stored in convenient arm pockets, leave hands free to operate a radio, launch life rafts, etc.\nGlove pockets can also be used to carry survival items, such as flares, by leaving gloves loose.\nWatertight wrist cuffs prevent water entry into the suit in case the wearer enters the water before putting on the gloves.\nSlim, tapered legs with integral boots minimize trapped air and enable the wearer to easily climb stairs and ladders, etc.\nOptional lifting harness speeds rescue by helicopter or deck crane."
+        },
+        {
+          "index": 3,
+          "type": "text",
+          "content": "Click on picture to enlarge"
+        },
+        {
+          "index": 4,
+          "type": "text",
+          "content": "MATERIALS"
+        },
+        {
+          "index": 5,
+          "type": "text",
+          "content": "Only the finest approved materials are used in the construction of this immersion suit. The 6.5mm closed-cell neoprene rubber is extremely flexible and resilient through a broad temperature range from -30\u00b0C to 60\u00b0C. Also, it is chemically treated to resist flame. Thermal protective qualities exceed the requirements of S.O.L.A.S. 74/83. This rubber is inherently buoyant so even if the suit is punctured or torn, the wearer will not sink. The heavy duty, precision zipper provides a watertight closure. This same zipper is used in underwater diving dry suits. Click here for information on how to clean your Immersion Suit."
+        },
+        {
+          "index": 6,
+          "type": "text",
+          "content": "CONSTRUCTION"
+        },
+        {
+          "index": 7,
+          "type": "text",
+          "content": "All seams are triple glued and then stitched. Stress areas of the suit are reinforced with a specialized coating to provide even greater strength."
+        },
+        {
+          "index": 8,
+          "type": "text",
+          "content": "TESTING"
+        },
+        {
+          "index": 9,
+          "type": "text",
+          "content": "Standards for approval require that 1 suit out of every 100 produced be selected for testing by an independent laboratory. This ensures that the suits continually meet specific performance standards."
+        },
+        {
+          "index": 10,
+          "type": "text",
+          "content": "CERTIFICATES OF APPROVAL"
+        },
+        {
+          "index": 11,
+          "type": "text",
+          "content": "Many countries require approvals to ensure product compliance to a set of pre-determined quality standards. This immersion suit, while offering S.O.L.A.S. approval, also has Certificates of Approval from the following countries:"
+        },
+        {
+          "index": 12,
+          "type": "text",
+          "content": "| | | |\n| --- | --- | --- |\n| Australia | Canada | Denmark |\n| Iceland | Norway | Spain |\n| Sweden | U.K. | U.S.A. |"
+        },
+        {
+          "index": 13,
+          "type": "text",
+          "content": "CE Approval is pending"
+        },
+        {
+          "index": 14,
+          "type": "text",
+          "content": "*Immersion suit comparison chart"
+        },
+        {
+          "index": 15,
+          "type": "image",
+          "content": "003720549_15.jpg"
+        },
+        {
+          "index": 16,
+          "type": "text",
+          "content": "| | | |\n| --- | --- | --- |\n| Sizes | Height | Weight |\n| Adult Small | 4'10\" to 5'6\" | Up to 150lbs. |\n| Universal | 5'6\" to 6'1\" | 120 to 250lbs. |\n| Jumbo | 5'11\" to 6'6\" | Up to 320lbs. |"
+        },
+        {
+          "index": 17,
+          "type": "text",
+          "content": "Any questions call Jay 612-282-4035 or send an e-mail."
+        }
+      ]
+    },
+    {
+      "sample_id": "000440530",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0006709098815917969,
+        "custom_fasttext_core_fasttext_score": 5.6624412536621094e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 3693
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "text",
+          "content": "Download Free Witchcraft Intimacy And Trust Book in PDF and EPUB Free Download. You can read online Witchcraft Intimacy And Trust and write the review."
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "Format Type: PDF, ePub, Mobi"
+        },
+        {
+          "index": 2,
+          "type": "text",
+          "content": "Download: 651"
+        },
+        {
+          "index": 3,
+          "type": "text",
+          "content": "Read Online: 950"
+        },
+        {
+          "index": 4,
+          "type": "text",
+          "content": "In Dante's Inferno, the lowest circle of Hell is reserved for traitors, those who betrayed their closest companions. In a wide range of literatures and mythologies such intimate aggression is a source of ultimate terror, and in Witchcraft, Intimacy, and Trust, Peter Geschiere masterfully sketches it as a central ember at the core of human relationships, one brutally revealed in the practice of witchcraft. Examining witchcraft in its variety of forms throughout the globe, he shows how this often misunderstood practice is deeply structured by intimacy and the powers it affords. In doing so, he offers not only a comprehensive look at contemporary witchcraft but also a fresh\u2014if troubling\u2014new way to think about intimacy itself. Geschiere begins in the forests of southeast Cameroon with the Maka, who fear \"witchcraft of the house\" above all else. Drawing a variety of local conceptions of intimacy into a global arc, he tracks notions of the home and family\u2014and witchcraft's transgression of them\u2014throughout Africa, Europe, Brazil, and Oceania, showing that witchcraft provides powerful ways of addressing issues that are crucial to social relationships. Indeed, by uncovering the link between intimacy and witchcraft in so many parts of the world, he paints a provocative picture of human sociality that scrutinizes some of the most prevalent views held by contemporary social science. One of the few books to situate witchcraft in a global context, Witchcraft, Intimacy, and Trust is at once a theoretical tour de force and an empirically rich and lucid take on a difficult-to-understand spiritual practice and the private spaces throughout the world it so greatly affects."
+        },
+        {
+          "index": 5,
+          "type": "image",
+          "content": "000440530_5.jpg"
+        },
+        {
+          "index": 6,
+          "type": "text",
+          "content": "Language: en\nPages: 312"
+        },
+        {
+          "index": 7,
+          "type": "text",
+          "content": "In Dante's Inferno, the lowest circle of Hell is reserved for traitors, those who betrayed their closest companions. In a wide range of literatures and mythologies such intimate aggression is a source of ultimate terror, and in Witchcraft, Intimacy, and Trust, Peter Geschiere masterfully sketches it as a central ember"
+        },
+        {
+          "index": 8,
+          "type": "image",
+          "content": "000440530_8.jpg"
+        },
+        {
+          "index": 9,
+          "type": "text",
+          "content": "Language: en\nPages: 183"
+        },
+        {
+          "index": 10,
+          "type": "text",
+          "content": "This collection revisits classical anthropological treatments of the gift by documenting how people may be valued both through the requests they make and through what they give. Many humanitarian practitioners, the authors propose, regard giving to those in need as the epitome of moral action but are liable to view"
+        },
+        {
+          "index": 11,
+          "type": "image",
+          "content": "000440530_11.jpg"
+        },
+        {
+          "index": 12,
+          "type": "text",
+          "content": "Language: en\nPages: 294"
+        },
+        {
+          "index": 13,
+          "type": "text",
+          "content": "Despite its immense significance and ubiquity in our everyday lives, the complex workings of trust are poorly understood and theorized. This volume explores trust and mistrust amidst locally situated scenes of sociality and intimacy. Because intimacy has often been taken for granted as the foundation of trust relations, the ethnographies"
+        },
+        {
+          "index": 14,
+          "type": "image",
+          "content": "000440530_14.jpg"
+        },
+        {
+          "index": 15,
+          "type": "text",
+          "content": "Language: en\nPages: 217"
+        },
+        {
+          "index": 16,
+          "type": "text",
+          "content": "The notion of 'sociality' is now widely used within the social sciences and humanities. However, what is meant by the term varies radically, and the contributors here, through compelling and wide ranging essays, identify the strengths and weaknesses of current definitions and their deployment in the social sciences. By developing"
+        },
+        {
+          "index": 17,
+          "type": "image",
+          "content": "000440530_17.jpg"
+        },
+        {
+          "index": 18,
+          "type": "text",
+          "content": "Language: en\nPages: 324"
+        },
+        {
+          "index": 19,
+          "type": "text",
+          "content": "Beliefs in witchcraft and demons still shape many societies and seem to be increasing rather than disappearing with modernization and urbanization. Witch hunts in Africa and Asia show the scope of the problem. The deliverance practices of Pentecostal and charismatic churches are widely controversial and their effects rather ambiguous. The"
+        }
+      ]
+    },
+    {
+      "sample_id": "014890547",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0002974271774291992,
+        "custom_fasttext_core_fasttext_score": 0.0005410313606262207
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1004
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "014890547_0.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "During the first lockdown - April 2020 our usual way of working, public screenings had to change, so we wanted to do another zine after our first success."
+        },
+        {
+          "index": 2,
+          "type": "text",
+          "content": "\u200b"
+        },
+        {
+          "index": 3,
+          "type": "text",
+          "content": "The theme for the zine is Windows."
+        },
+        {
+          "index": 4,
+          "type": "text",
+          "content": "Now more than ever windows have become a key part of our lives. Although at first they may seem like a barrier to the outside world, they can also offer a sense of safety; a space for day-dreaming, experiencing the outdoors, and a way we can safely connect with those who are self-isolating or vulnerable."
+        },
+        {
+          "index": 5,
+          "type": "text",
+          "content": "In film windows function in many forms; a device through which an opportunity is suggested, implying a sense of captivity, a threat, a simple framing aid or as a place for observation."
+        },
+        {
+          "index": 6,
+          "type": "text",
+          "content": "For this zine we got people to look outwards from their windows and treat them like the screens of cinemas; to capture the everyday frames and views that they were experiencing during lock-down."
+        },
+        {
+          "index": 7,
+          "type": "text",
+          "content": "\u200b"
+        },
+        {
+          "index": 8,
+          "type": "text",
+          "content": "If you would like a copy of the zine email:"
+        },
+        {
+          "index": 9,
+          "type": "text",
+          "content": "\u200b"
+        },
+        {
+          "index": 10,
+          "type": "text",
+          "content": "Proceeds from the sale of the zine went to The Rainbow Centre in Scarborough"
+        },
+        {
+          "index": 11,
+          "type": "text",
+          "content": "\u200b"
+        },
+        {
+          "index": 12,
+          "type": "image",
+          "content": "014890547_12.jpg"
+        },
+        {
+          "index": 13,
+          "type": "image",
+          "content": "014890547_13.jpg"
+        }
+      ]
+    },
+    {
+      "sample_id": "013920169",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00025779008865356445,
+        "custom_fasttext_core_fasttext_score": 4.935264587402344e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 3989
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "013920169_0.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "The Best Gourmet Vegan Cheese Brands for Your Cheese Board"
+        },
+        {
+          "index": 2,
+          "type": "text",
+          "content": "Instagram / @reine.vegan.cuisine"
+        },
+        {
+          "index": 3,
+          "type": "text",
+          "content": "A common sentiment you hear when talking about going vegan, or shifting to eating primarily plant-based is \"Ah, but the cheese.\" The good news is, that vegan cheese has had a glorious evolution over the years and earned itself a seat at the cheese-tray table. Finding the right cheese, especially one you are sharing with friends and family, can be tricky; and let's be honest, some miss the mark."
+        },
+        {
+          "index": 4,
+          "type": "text",
+          "content": "So, we hunted down some of the best artisanal vegan cheeses that you'll feel confident serving to vegans and non-vegans alike at your next shindig. The great thing about all of these non-dairy cheeses is their ingredient list \u2013 void of any fillers, additives, soy, or gluten\u2013so these are about as 'clean' as you can get. They also make for a great gift and are all available for purchase online, so you can easily send directly to that chef, vegan, or veg-curious person in your life."
+        },
+        {
+          "index": 5,
+          "type": "text",
+          "content": "Jule's Foods"
+        },
+        {
+          "index": 6,
+          "type": "text",
+          "content": "Jule's Foods somehow found a way to impersonate the traditional Brie, one of the most beloved cheeses of them all. There is nothing quite like that hard exterior with a creamy interior. Jule's cashew-based version does not disappoint. While it is discernible from the dairy-based version, its mild, nutty flavor is quite smooth. They come in two flavors, Cashew Brie and Cashew Truffle Brie. If you love truffle, go for the latter. While some may find the truffle overwhelming, if you're a fan of the flavor it will be tough to stop eating!"
+        },
+        {
+          "index": 7,
+          "type": "text",
+          "content": "Available online and in select retail locations."
+        },
+        {
+          "index": 8,
+          "type": "text",
+          "content": "Treeline Cheese"
+        },
+        {
+          "index": 9,
+          "type": "text",
+          "content": "Treeline's soft 'cheese' spreads will steal the show on your next cheese board. While not exactly reminiscent of a cheese wheel since they are more like a creamy spread, their flavor is spot on and one of the favored items in our taste test. Treeline's made from fermented cashew nuts, and as a bonus, they also contain a healthy probiotic, known as L. Acidophilus."
+        },
+        {
+          "index": 10,
+          "type": "text",
+          "content": "The Scallion Soft French-Style is a clear winner. With a creamy consistency and smooth texture, it is quite honestly perfect. The spreads come in little containers that you can flip upside down on a tray for a nice display. All Treeline cheeses and spreads are natural, without any added preservatives, stabilizers, gums, or thickeners. Plus, they are pretty easy to find in-store with nationwide distribution."
+        },
+        {
+          "index": 11,
+          "type": "text",
+          "content": "Available nationwide at Kroger and select Whole Foods."
+        },
+        {
+          "index": 12,
+          "type": "text",
+          "content": "Reine"
+        },
+        {
+          "index": 13,
+          "type": "text",
+          "content": "Reine makes small-batch artisanal cashew-based 'cheese' rounds out of Ventura, California. This is a 'cheese' you will be 100 percent confident to put on a display; and trust, vegan or not, your guests will go back for seconds. Reine has perfected its fermentation process and consistency while using high-quality, organic ingredients free of soy, GMO, dairy, and gluten."
+        },
+        {
+          "index": 14,
+          "type": "text",
+          "content": "Reine has eight flavors to choose from, but at the top of the list is the Fauxgonzola, which was the top pick from all the 'cheese' rounds in our test. It's made with organic blue-green spirulina (which research suggests has antioxidant and inflammation-fighting properties) and its blue striations make a beautiful display. Some other recommended flavors are the Trufflehound, and the Chipotle Cheddar."
+        },
+        {
+          "index": 15,
+          "type": "text",
+          "content": "Available online and in select retail locations in Southern California."
+        },
+        {
+          "index": 16,
+          "type": "text",
+          "content": "Vromage"
+        },
+        {
+          "index": 17,
+          "type": "text",
+          "content": "Since 2009, Vromage Founder Youssef Fahouri has been perfecting his cheese recipes\u2014which are secret by the way. Made from a variety of nuts and seeds, the cheeses were so good he opened the first dairy-free cheese shop in LA in 2014."
+        },
+        {
+          "index": 18,
+          "type": "text",
+          "content": "Of all the brands, Vromage might be the one that is most reminiscent of a dairy-based cheese. There are many eclectic flavors, all coming in different shapes and sizes. While you can't really go wrong with any of them, the Pepperjack and Mozzarella are both impressive. You also might recall the name, Vromage, since Prince Harry and Meghan Markel had the cheeses served at the royal wedding."
+        },
+        {
+          "index": 19,
+          "type": "text",
+          "content": "Available online and at Vromage Cheese Shop in West Hollywood, California."
+        }
+      ]
+    },
+    {
+      "sample_id": "000440076",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0069217681884765625,
+        "custom_fasttext_core_fasttext_score": 0.0004991292953491211
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1430
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "000440076_0.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "ISRN has been using four sensors to detect the presence of dawn to mark the commencement of the Fajr prayer for Muslims in Indonesia. The main instrument is a Sky Quality Meter (SQM) which records the sky-brightness data. In the first video, we demonstrated the use of 198 data for the Fajr and 149 data for the Isha to conclude that the dawn actually occurs when the sun is at the dip of -13.3 degrees, not at -20 degrees like what we have been practicing for tens of years. This simply implies that our Fajr call is actually about 26 minutes too early. On the contrary, the Isha call is about 26 minutes too late. The latter might not be as crucial as the former one. However, it is becoming dangerous for those who perform their Maghreb prayer too late because the timings might have belonged to the Isha time."
+        },
+        {
+          "index": 2,
+          "type": "text",
+          "content": "In our second video, we showed a verification process using an All Sky Camera (ASC) to detect the presence of the real dawn, whilst in the third video, a verification process by an independent third party is explained."
+        },
+        {
+          "index": 3,
+          "type": "text",
+          "content": "In this fourth video, we used a low-cost gadget camera to verify the presence of the real dawn. All these verification processes further confirm that the SQM detected dawn is compliant with the actual physical data. Please check the above video."
+        },
+        {
+          "index": 4,
+          "type": "text",
+          "content": "Previous video:"
+        },
+        {
+          "index": 5,
+          "type": "text",
+          "content": "1) Why is dawn in Indonesia too early? (1)"
+        },
+        {
+          "index": 6,
+          "type": "text",
+          "content": "2) Why is dawn in Indonesia too early? (2)"
+        },
+        {
+          "index": 7,
+          "type": "text",
+          "content": "3) Why is dawn in Indonesia too early? (3)"
+        }
+      ]
+    },
+    {
+      "sample_id": "000170042",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0008311271667480469,
+        "custom_fasttext_core_fasttext_score": 0.0001150369644165039
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1266
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "text",
+          "content": "The Lost Alexander Peden Memorial Free Church at New Luce"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "A small mystery solved. The field preacher, Alexander Peden, was the minister of New Luce parish until he was ejected from his charge in 1663. In the nineteenth century, the Peden Memorial Free Church was named after him. Today, the church has disappeared. Only its bellcote remains as a monument."
+        },
+        {
+          "index": 2,
+          "type": "image",
+          "content": "000170042_2.jpg"
+        },
+        {
+          "index": 3,
+          "type": "text",
+          "content": "Peden Memorial Bellcote \u00a9 Billy McCrorie and licensed for reuse."
+        },
+        {
+          "index": 4,
+          "type": "text",
+          "content": "The bellcote lies up the steps opposite from where Station Road meets Main Street."
+        },
+        {
+          "index": 5,
+          "type": "text",
+          "content": "Map of Memorial          Street View Towards Site of Memorial"
+        },
+        {
+          "index": 6,
+          "type": "text",
+          "content": "The exact location is best viewed on the Canmore entry by clicking on the map on that webpage. When surveyed in 2009, Canmore did not know where the Peden Memorial Free Church lay. However, it appears on the late nineteenth century OS map below."
+        },
+        {
+          "index": 7,
+          "type": "image",
+          "content": "000170042_7.jpg"
+        },
+        {
+          "index": 8,
+          "type": "text",
+          "content": "The Peden Memorial Free Church lay a little further north along New Luce's Main Street."
+        },
+        {
+          "index": 9,
+          "type": "text",
+          "content": "Aerial View of Former Site of Free Church"
+        },
+        {
+          "index": 10,
+          "type": "text",
+          "content": "The seventeenth-century church where Peden preached still stands a little further south along Main Street."
+        },
+        {
+          "index": 11,
+          "type": "text",
+          "content": "For more on Peden's career, see here."
+        },
+        {
+          "index": 12,
+          "type": "text",
+          "content": "Text \u00a9 Copyright Dr Mark Jardine. All Rights Reserved. Please link to or retweet this post, but do not reblog without the express permission of the author @drmarkjardine"
+        }
+      ]
+    },
+    {
+      "sample_id": "000440313",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 6.651878356933594e-05,
+        "custom_fasttext_core_fasttext_score": 6.639957427978516e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 2302
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "text",
+          "content": "Looking for a supremely portable PA system? The new EPA from BEHRINGER sets up in less than two minutes and delivers articulate, high fidelity . Buy Behringer EPA Europort W 6 Channel Portable PA System. Free delivery and returns on eligible orders. Get the guaranteed best price on Live Sound Packages like the Behringer EUROPORT EPA Portable PA System at Musician's Friend. Get a low price and."
+        },
+        {
+          "index": 1,
+          "type": "image",
+          "content": "000440313_1.jpg"
+        },
+        {
+          "index": 2,
+          "type": "text",
+          "content": "| | |\n| --- | --- |\n| Author: | Kegis Zolotaur |\n| Country: | Uruguay |\n| Language: | English (Spanish) |\n| Genre: | Career |\n| Published (Last): | 2 July 2018 |\n| Pages: | 339 |\n| PDF File Size: | 12.90 Mb |\n| ePub File Size: | 13.44 Mb |\n| ISBN: | 588-8-92538-713-9 |\n| Downloads: | 43279 |\n| Price: | Free* [*Free Regsitration Required] |\n| Uploader: | Shaktitaur |"
+        },
+        {
+          "index": 3,
+          "type": "text",
+          "content": "JavaScript seems to be disabled in your browser. You must have JavaScript enabled in your browser to utilize the functionality of this website."
+        },
+        {
+          "index": 4,
+          "type": "text",
+          "content": "Behringer Europort EPA Portable PA System | eBay"
+        },
+        {
+          "index": 5,
+          "type": "text",
+          "content": "Be the first to review this product. Camcorders Tripods Monitors Accessories. Find a Registry First Name: Welcome to Church-Technologies Product was successfully added to your shopping cart."
+        },
+        {
+          "index": 6,
+          "type": "text",
+          "content": "Perfect for your smaller outside events or children's ministry rooms."
+        },
+        {
+          "index": 7,
+          "type": "image",
+          "content": "000440313_7.jpg"
+        },
+        {
+          "index": 8,
+          "type": "text",
+          "content": "Ultra-compact Watt, 6-channel portable PA system Enormous power, incredible sonic performance, and begringer weight means no more lugging around dead weight. Extremely powerful 8\" woofers and 1."
+        },
+        {
+          "index": 9,
+          "type": "text",
+          "content": "Behringer EUROPORT EPA300 Ultra-Compact 300-Watt 6-Channel Portable PA System"
+        },
+        {
+          "index": 10,
+          "type": "text",
+          "content": "Revolutionary FBQ Feedback Detection system instantly reveals critical frequencies for easy feedback removal 6-channel mixer section features 2 mono and 2 stereo channels plus separate CD inputs."
+        },
+        {
+          "index": 11,
+          "type": "text",
+          "content": "Additional Information Partner Pricing Yes. Our price is lower than the manufacturer's \"minimum advertised price."
+        },
+        {
+          "index": 12,
+          "type": "text",
+          "content": "You have no obligation to purchase the product once you know the price. You can simply remove the item from your cart."
+        },
+        {
+          "index": 13,
+          "type": "image",
+          "content": "000440313_13.jpg"
+        },
+        {
+          "index": 14,
+          "type": "text",
+          "content": "Be the First to Know. Get all the latest information on Events, Sales and Offers."
+        },
+        {
+          "index": 15,
+          "type": "image",
+          "content": "000440313_15.jpg"
+        },
+        {
+          "index": 16,
+          "type": "text",
+          "content": "Sign up for newsletter today. Enter your e-mail Address Submit."
+        },
+        {
+          "index": 17,
+          "type": "text",
+          "content": "Sign in Please enter your email below and we will send you a new password. Login Forgot Your Password? Back to Form Login Send Password. Back to Form Login Submit. Sign in with Facebook Sign in Twitter Sign in."
+        }
+      ]
+    },
+    {
+      "sample_id": "002620313",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0007085204124450684,
+        "custom_fasttext_core_fasttext_score": 0.0008693337440490723
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 72403
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "text",
+          "content": "janilye on Family Tree Circles"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "Journals and Posts"
+        },
+        {
+          "index": 2,
+          "type": "text",
+          "content": "It certainly pays to take the time to ask the old locals \"What was it like?\"\nThese are the recollections of Alfred Smith of Richmond in New South Wales, which hold a wealth of valuable family history.\nAlfred was born in Hobartville, New South Wales (when old William Cox owned it), on the 13 July 1831 to John Smith 1798-1833 a convict who drowned in a river near Liverpool in 1833 and Adelaide Eliza De La Thoreza 1808-1877 she had been born in Madrid. After John Smith died, at 15 months of age, Alfred was adopted by George JAMES 1768-1862 and his wife Ann Kelly 1789-1864. They had only one girl, Eliza JAMES 1824-1862 ( the mother of Ann ONUS 1841-1927) Alfred died on 24 December 1917.\nOn the 11 October 1854 at St.Matthew's Catholic Church, Windsor, Alfred married Ann Amelia KINSELA 1838-1917 the daughter of Martin KINSELA 1793-1860 and Ellen, nee HENDLING 1794-1862. Alfred had many jobs throughout his lifetime, including Town Stockman, running The Punt across the river and a Drover, droving throughout New South Wales and as far down as Victoria.\n\nBelow is part of Alfred SMITH's recollections which were Chronicled by Robert FARLOW, which began when Alfred was 78, in November 1909 and published in The Windsor Richmond Gazette, under the heading,\nSome Ups and Downs of an old Richmondite, Mr. Alfred Smith\n\n\"Adjoining old Mr Roberts' place, at the back, was Wiltshirehurst. Here Mr Wiltshire lived for a while when I first went to the punt. Then George Case rented it. He farmed a little, and dealt largely in sheet stringy bark.Coming along we had Peter Hornery living. He owned the place he lived on. He had been a bricklayer, but could not follow the trade on account of being a cripple for many years. William Maughan bought the land from Peter Hornery, except the little piece on which Hornery lived. Maughan lived there for some time while he was droving. Next was William John, father of Mrs Robert Pitt and Mrs John McQuade. Mrs John was a great butter maker. Next to Mr John's was Mr Kingswood. He owned the property. Richard Gow (father of the popular Frank, who was a large produce dealer in Richmond years ago) lived with the Kingswood's, was married to the only daughter. He grew a great quantity of maize. The Kingswoods and Gows left Kurrajong a good while before I left the punt, and went to live down on Griffiths' old farm. A man named Rich went to live in the place at Kurrajong. He was a shoemaker but didn't work at the trade in Kurrajong, though I remember him working at it in Richmond. He grew potatoes and vegetables and took them to Richmond and Windsor. Ad joining this property was Tom Jones' \"Kingswood's Tom \" as he was generally known. He was father to Mrs Thomas Stanford and Mrs Thomas Brown. He grew a lot of fine oaten hay. Mrs Jones would never ride in a cart, and I often wondered why. One day I asked her, and she told me Mrs Stanford, mother of Mr Tom Stanford, and herself were driving home in a cart once and capsized in the rough road and Mrs Stanford was killed. The next farm belonged to the Gilligans. James Leavers, father of Harry, rented it, and lived there. He did some farming, and with his two horses and dray took his produce and wattle bark to town. Leavers met with an accident by his horse running into a tree which stood in the road opposite Thomas John's place. Leavers was well liked. Harry was born some three weeks after his father's death. Old Mrs Leavers left there after her husband's death, and went to Richmond to live. Edward Mitchell, father of the present Robert in Kurrajong, lived on the Comleroy and owned the property he lived on He had six bullocks and a dray and drew a considerable quantity of wattle bark to town. Mrs Mitchell made a lot of butter. She was a sister to John Lord, who lived many years in Yarramundi. She was a great step-dancer, Mr Mitchell was coming home from Penrith one night, and told me he got a great fright coming down Crowley's lane. He declared he saw Andy Farrell's wife, who had been dead some time. He was perfectly sober, an..."
+        },
+        {
+          "index": 3,
+          "type": "image",
+          "content": "002620313_3.jpg"
+        },
+        {
+          "index": 5,
+          "type": "image",
+          "content": "002620313_5.jpg"
+        },
+        {
+          "index": 7,
+          "type": "image",
+          "content": "002620313_7.jpg"
+        },
+        {
+          "index": 9,
+          "type": "image",
+          "content": "002620313_9.jpg"
+        },
+        {
+          "index": 12,
+          "type": "image",
+          "content": "002620313_12.jpg"
+        },
+        {
+          "index": 15,
+          "type": "image",
+          "content": "002620313_15.jpg"
+        },
+        {
+          "index": 17,
+          "type": "image",
+          "content": "002620313_17.jpg"
+        },
+        {
+          "index": 19,
+          "type": "image",
+          "content": "002620313_19.jpg"
+        }
+      ]
+    }
+  ]
+}

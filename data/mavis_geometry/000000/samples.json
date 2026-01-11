@@ -1,0 +1,285 @@
+{
+  "tar": "000000.tar",
+  "samples": [
+    {
+      "sample_id": "13884",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.015065371990203857,
+        "custom_fasttext_core_fasttext_score": 0.000491023063659668
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 525
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "13884_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Angle ABC measures ninety degrees. CBDE forms a square. CEF conforms a sector. FEGH conforms a square. AB = 9, Angle ACB measures 45\u00b0. What is the measurement of the total area of FEGH?\nOptions:\nA. 81*\u221a(2)/5\nB. 27\nC. 81\nD. 405/4"
+        },
+        {
+          "role": "gpt",
+          "content": "As AB = 9 and the angle at C is 45\u00b0, we get BC = AB / tan(45\u00b0), or 9 / 1 = 9. Given that CBDE is a square, all four sides have the same length. Therefore, CE = CB = 9. Since the sector's radius remains the same, EF is 9. The area of FEGH, a square, is 9^2, resulting in 81.\nFinal answer: 81"
+        }
+      ]
+    },
+    {
+      "sample_id": "3595",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.008561432361602783,
+        "custom_fasttext_core_fasttext_score": 0.0002861618995666504
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 644
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "3595_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "CBD is geometrically a sector. DBE is an isosceles triangle where the length of DB equals the length of BE. AB span 1, Angle EFB is 45\u00b0. What is the total area measurement of the shape EBF?\nOptions:\nA. 3*\u221a(3)/8\nB. 3*\u221a(2)/8\nC. 3/2\nD. 15*\u221a(2)/4[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "With AB = 1 and angle ACB being 30\u00b0, we find BC = AB / tan(30\u00b0) = 1 / (\u221a(3)/3) = \u221a(3). Because the sector's radius is constant, BD is \u221a(3). Since DBE is an isosceles triangle, BE is also \u221a(3). EBF is a right triangle. With EB equal to \u221a(3) and angle EFB at 45\u00b0, the adjacent side BF equals \u221a(3) / tan(45\u00b0), which is \u221a(3). The area is then EB * BF / 2 = 3/2, which is about 1.5.\nFinal answer: 3/2"
+        }
+      ]
+    },
+    {
+      "sample_id": "10356",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.012677013874053955,
+        "custom_fasttext_core_fasttext_score": 0.0005040168762207031
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 748
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "10356_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "CBD is geometrically a sector. DBE is in the form of a sector. Arc FG creates a semi-circle. What is the perimeter length of EBFG?\nOptions:\nA. 384 + 192*\u03c0 + 576*\u221a(3)\nB. 2048\nC. \u221a(2)/2\nD. 64 + 32*\u03c0 + 96*\u221a(3)[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "Since AB = 64 and angle ACB is 45\u00b0, the length of BC is calculated as AB / tan(45\u00b0) = 64 / 1 = 64. Since the radius of the sector is constant, BD = 64. Given the unchanging radius of the sector, BE is also 64. The opposite side to EB is FG, so FG is also 64. The semicircle from F to G uses FG as its diameter, with a length of 64 * \u03c0/2 = 32*\u03c0. The shape's total perimeter is calculated as EB + EG + BF + the semicircle FG, equaling 64 + 48*\u221a(3) + 48*\u221a(3) + 32*\u03c0 = 64 + 32*\u03c0 + 96*\u221a(3), roughly 330.81.\nFinal answer: 64 + 32*\u03c0 + 96*\u221a(3)"
+        }
+      ]
+    },
+    {
+      "sample_id": "13025",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.009810090065002441,
+        "custom_fasttext_core_fasttext_score": 0.00023168325424194336
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 968
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "13025_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]ABC is an isosceles triangle where the length of AB equals the length of BC. CBD takes the form of a sector. EFG is in the shape of an equilateral triangle. HIJ forms a triangle with all sides equal. AB = 30, GI amounts to 59. Can you calculate the area of the entire shape GEHJI?\nOptions:\nA. 675*\u221a(3)/2 + 2655\nB. 450*\u221a(6) + 3540*\u221a(2)\nC. 675/4 + 885*\u221a(3)/2\nD. 225*\u221a(3) + 1770"
+        },
+        {
+          "role": "gpt",
+          "content": "With AB being 30, ABC is an isosceles triangle, so BC is also 30. Since the sector's radius remains the same, BD is 30. The rectangle has equal opposite sides, so EF is also 30. Since EFG forms an equilateral triangle, GE = EF = 30. Since HI is opposite to GE, we have HI = GE = 30. The height of the equilateral triangle HIJ is HI * \u221a(3)/2 = 15*\u221a(3). The area of triangle HIJ is HI * height/2 = 225*\u221a(3). The area of rectangle GEHI is 30 * 59 = 1770. Therefore, the total area of GEHJI is 225*\u221a(3) + 1770 = 225*\u221a(3) + 1770, approximately given as 2159.71.\nFinal answer: 225*\u221a(3) + 1770"
+        }
+      ]
+    },
+    {
+      "sample_id": "13841",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.006403505802154541,
+        "custom_fasttext_core_fasttext_score": 0.00014460086822509766
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 781
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "13841_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]ACD is an isosceles triangle with AC having the same length as CD. DCE takes the form of a sector. Side FG is designed as an equilateral triangle. What is the total boundary length of ECFHG?\nOptions:\nA. 138 + 243*\u221a(2)\nB. 92 + 162*\u221a(2)\nC. 92*\u221a(3) + 162*\u221a(6)\nD. 184 + 324*\u221a(2)"
+        },
+        {
+          "role": "gpt",
+          "content": "With AB = 81 and angle ACB being 45\u00b0, we find AC = AB / sin(45\u00b0) = 81 / (\u221a(2)/2) = 81*\u221a(2). Given that ACD is an isosceles triangle, CD is also 81*\u221a(2). Given that the radius of the sector is constant, CE equals 81*\u221a(2). ECFG is a rectangle. Since FG is the opposite side of EC, FG = 81*\u221a(2). As FGH forms an equilateral triangle, FH = HG = 81*\u221a(2). Hence, the perimeter is EC + EG + CF + HG + FH = 81*\u221a(2) + 69 + 69 + 81*\u221a(2) + 81*\u221a(2) = 138 + 243*\u221a(2), close to 481.65.\nFinal answer: 138 + 243*\u221a(2)"
+        }
+      ]
+    },
+    {
+      "sample_id": "475",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.003941595554351807,
+        "custom_fasttext_core_fasttext_score": 2.6226043701171875e-06
+      },
+      "meta": {
+        "language": "zh",
+        "length_chars": 264
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "475_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]ABCD\u662f\u4e00\u4e2a\u6b63\u65b9\u5f62\u3002ADE\u662f\u4e00\u4e2a\u6247\u5f62\u3002EDFG\u662f\u4e00\u4e2a\u6b63\u65b9\u5f62\u3002\u6b63\u65b9\u5f62EGHI\u5305\u542b\u4e00\u4e2a\u5185\u5207\u5706\u3002\u5982\u4f55\u83b7\u5f97\u56fe\u5f62EGHI\u4e2dIH\u7684\u957f\u5ea6\uff1f\nOptions:\nA. 10\nB. 10/3\nC. 20/3\nD. 10*\u221a(6)/3"
+        },
+        {
+          "role": "gpt",
+          "content": "AB\u957f\u5ea6\u4e3a10\u3002\u9274\u4e8eABCD\u662f\u6b63\u65b9\u5f62\uff0c\u5f97\u51fa\u5176\u6240\u6709\u8fb9\u957f\u76f8\u7b49\u3002\u5219 AD = AB = 10\u3002\u7531\u4e8e\u6247\u5f62\u534a\u5f84\u6052\u5b9a\uff0c\u6240\u4ee5DE\u4e5f\u662f10\u3002\u9274\u4e8eEDFG\u662f\u4e00\u4e2a\u6b63\u65b9\u5f62\uff0c\u6545\u5176\u6240\u6709\u8fb9\u957f\u76f8\u7b49\u3002EG = ED = 10\u3002\u56e0\u4e3aEGHI\u662f\u4e00\u4e2a\u6b63\u65b9\u5f62\u4e14\u6240\u6709\u8fb9\u90fd\u76f8\u7b49\uff0c\u6240\u4ee5 IH = EG = 10\u3002\nFinal answer: 10"
+        }
+      ]
+    },
+    {
+      "sample_id": "12256",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.003064095973968506,
+        "custom_fasttext_core_fasttext_score": 1.5854835510253906e-05
+      },
+      "meta": {
+        "language": "zh",
+        "length_chars": 323
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "12256_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "ABC\u662f\u4e00\u4e2a\u6247\u5f62\u3002EDF\u6784\u6210\u4e00\u4e2a\u6247\u5f62\u3002\u89d2FGD=30\u00b0\u3002\u8bf7\u95ee\u6574\u4e2a\u56fe\u5f62FDG\u7684\u9762\u79ef\u662f\u591a\u5c11\uff1f\nOptions:\nA. 4802*\u221a(3)\nB. 2401*\u221a(6)/3\nC. 19208*\u221a(3)/5\nD. \u03c0/3[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "AB = 98\u3002\u7531\u4e8e\u6247\u5f62\u7684\u534a\u5f84\u4fdd\u6301\u6052\u5b9a\uff0cBC = 98\u3002\u56e0\u4e3aCBDE\u662f\u77e9\u5f62\uff0c\u6240\u4ee5\u5bf9\u8fb9\u76f8\u7b49\u3002\u5219ED\u4e5f\u662f98\u3002\u56e0\u4e3a\u6247\u5f62\u7684\u534a\u5f84\u662f\u6052\u5b9a\u7684\uff0c\u6240\u4ee5DF = 98\u3002FDG\u662f\u4e00\u4e2a\u76f4\u89d2\u4e09\u89d2\u5f62\u3002\u53ef\u77e5FD = 98 \u548c\u89d2\u5ea6FGD = 30\u00b0\uff0c\u53ef\u5c06\u76f8\u90bb\u8fb9DG\u8ba1\u7b97\u4e3a 98 / tan(30\u00b0)\uff0c\u537398*\u221a(3)\u3002\u56e0\u6b64\uff0c\u56fe\u5f62\u9762\u79ef\u4e3a FD * DG / 2 = 4802*\u221a(3)\uff0c\u7ea6\u7b49\u4e8e8317.31\u3002\nFinal answer: 4802*\u221a(3)"
+        }
+      ]
+    },
+    {
+      "sample_id": "11392",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0010076165199279785,
+        "custom_fasttext_core_fasttext_score": 1.1920928955078125e-07
+      },
+      "meta": {
+        "language": "zh",
+        "length_chars": 404
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "11392_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "ABCD\u6784\u6210\u4e00\u4e2a\u6b63\u65b9\u5f62\u3002DCEF\u662f\u5e73\u884c\u56db\u8fb9\u5f62\u3002FGH\u662f\u4e00\u4e2a\u7b49\u8170\u4e09\u89d2\u5f62\uff0c\u5176\u4e2d\u4e24\u6761\u8fb9FG\u548cGH\u7684\u957f\u5ea6\u76f8\u7b49\u3002AB\u7b49\u4e8e21\uff0c\u89d2HGF=120\u00b0\u3002\u6c42\u7b49\u8170\u4e09\u89d2\u5f62FGH\u7684\u5e95\u8fb9FH\u957f\u5ea6\u3002\nOptions:\nA. 84*\u221a(6)\nB. 21*\u221a(6)\nC. 441\nD. 84[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "AB = 21\u3002\u56e0\u4e3aABCD\u662f\u4e00\u4e2a\u6b63\u65b9\u5f62\u4e14\u6240\u6709\u8fb9\u90fd\u76f8\u7b49\uff0c\u6240\u4ee5 DC = AB = 21\u3002\u7531\u4e8eDCEF\u662f\u5e73\u884c\u56db\u8fb9\u5f62\uff0c\u6240\u4ee5\u5bf9\u8fb9\u76f8\u7b49\u3002\u56e0\u6b64\uff0cFE\u4e5f\u662f21\u3002\u5df2\u77e5\u89d2FGE = 45\u00b0\uff0cFG\u7684\u957f\u5ea6\u4e3aFE / sin(45\u00b0)\uff0c\u7b49\u4e8e 21 / (\u221a(2)/2) = 21*\u221a(2)\u3002FGH\u4e3a\u9876\u89d2\u4e3a120\u00b0\u7684\u7b49\u8170\u4e09\u89d2\u5f62\uff0c\u5e95\u8fb9\u957f\u5ea6\u7684\u4e00\u534a\u4e3a FG * sin(120\u00b0/2)\uff0c\u5373 21*\u221a(2) * (\u221a(3)/2) = 21*\u221a(6)/2\uff0c\u6240\u4ee5\u5e95\u8fb9\u603b\u957f\u5ea6\u4e3a 2 * (21*\u221a(6)/2) = 21*\u221a(6)\u3002\nFinal answer: 21*\u221a(6)"
+        }
+      ]
+    },
+    {
+      "sample_id": "12509",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.034455060958862305,
+        "custom_fasttext_core_fasttext_score": 0.002244293689727783
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 580
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "12509_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "ABCD is a parallelogram. DCE is an isosceles triangle, having DC and CE of the same length. ECFG is identified as a parallelogram. GFHI forms a square. AB span 24. What is the full perimeter of GFHI?\nOptions:\nA. 160\nB. 128*\u221a(3)\nC. 32*\u221a(2)\nD. 96[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "Considering that AB is 24, and ABCD is a parallelogram with equal opposite sides, DC will also be 24. DCE being an isosceles triangle means that CE is also 24. Since ECFG is a parallelogram with equal opposite sides, GF is also 24. Because GFHI is a square, its perimeter is GF * 4 = 24 times 4, which equals 96.\nFinal answer: 96"
+        }
+      ]
+    },
+    {
+      "sample_id": "2704",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.03235888481140137,
+        "custom_fasttext_core_fasttext_score": 0.0027967095375061035
+      },
+      "meta": {
+        "language": "zh",
+        "length_chars": 434
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "2704_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]CDE\u6784\u6210\u4e00\u4e2a\u7b49\u8fb9\u4e09\u89d2\u5f62\u3002FGH\u662f\u7b49\u8fb9\u4e09\u89d2\u5f62\u3002GHIJ\u662f\u5e73\u884c\u56db\u8fb9\u5f62\u3002\u5f27KL\u662f180\u5ea6\u5f27\u3002AB=10\uff0cJL=35/2\u3002\u4f60\u77e5\u9053\u5982\u4f55\u8ba1\u7b97JIKL\u7684\u5468\u957f\u5417\uff1f\nOptions:\nA. 5*\u221a(3)*(\u03c0 + 9)\nB. 5*\u03c0 + 45\nC. 5*\u221a(3)*(\u03c0 + 9)/2\nD. 5*\u221a(3)*(\u03c0 + 9)/3"
+        },
+        {
+          "role": "gpt",
+          "content": "\u5df2\u77e5AB\u662f10\uff0c\u800c\u4e14\u7531\u4e8e\u77e9\u5f62\u5bf9\u8fb9\u76f8\u7b49\uff0c\u6240\u4ee5CD\u4e5f\u4e3a10\u3002\u56e0\u4e3aCDE\u662f\u7b49\u8fb9\u4e09\u89d2\u5f62\uff0c\u6545EC = CD = 10\u3002\u77e9\u5f62\u5bf9\u8fb9\u76f8\u7b49\uff0c\u56e0\u6b64FG\u4e5f\u4e3a10\u3002\u9274\u4e8eFGH\u662f\u7b49\u8fb9\u4e09\u89d2\u5f62\uff0cGH = FG = 10\u3002\u7531\u4e8eGHIJ\u662f\u5e73\u884c\u56db\u8fb9\u5f62\uff0c\u56e0\u6b64JI\u4f5c\u4e3a\u5bf9\u8fb9\uff0c\u4e5f\u662f10\u3002KL\u662fJI\u7684\u5bf9\u8fb9\uff0c\u56e0\u6b64\u5176\u957f\u5ea6\u4e5f\u662f10\u3002\u4eceK\u5230L\u7684\u534a\u5706\u4ee5KL\u4e3a\u76f4\u5f84\uff0c\u957f\u5ea6\u4e3a 10 * \u03c0/2 = 5*\u03c0\u3002\u5f62\u72b6\u7684\u603b\u5468\u957f\u4e3a JI\u3001JL\u3001IKIK \u548c\u534a\u5706 KL \u7684\u957f\u5ea6\u4e4b\u548c\uff0c\u4e3a 10 + 35/2 + 35/2 + 5*\u03c0 = 5*\u03c0 + 45\uff0c\u7ea6\u7b49\u4e8e60.71\u3002\nFinal answer: 5*\u03c0 + 45"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "tar": "000000.tar",
+  "samples": [
+    {
+      "sample_id": "345698",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 4.088878631591797e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 495
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Find $\\left(\\sqrt{(\\sqrt3)^3}\\right)^4$."
+        },
+        {
+          "role": "gpt",
+          "content": "First, we simplify the expression inside the square root: $(\\sqrt3)^3 = \\sqrt3 \\cdot \\sqrt3 \\cdot \\sqrt3 = 3\\sqrt3$.\nThen, we simplify the expression inside the second square root: $\\sqrt{3\\sqrt3} = \\sqrt{3} \\cdot \\sqrt{\\sqrt3} = \\sqrt{3} \\cdot (\\sqrt[4]{3})^{\\frac{1}{2}} = \\sqrt{3} \\cdot \\sqrt[4]{3}$.\nFinally, we simplify the expression inside the fourth power: $(\\sqrt{3} \\cdot \\sqrt[4]{3})^4 = 3 \\cdot 3^2 = 3 \\cdot 9 = \\boxed{27}$.\nThe answer is: 27"
+        }
+      ]
+    },
+    {
+      "sample_id": "375232",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0036574602127075195,
+        "custom_fasttext_core_fasttext_score": 0.0001952052116394043
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 606
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "If five friends eat at a fast-food chain and order 5 hamburgers for $3 each, 4 sets of French fries for $1.20 each, 5 cups of soda for $0.5 each, and 1 platter of spaghetti for $2.7, how much will each of them contribute to the bill if they split it equally?"
+        },
+        {
+          "role": "gpt",
+          "content": "The cost of the hamburgers is 5 x $3 = $15.\nThe cost of the French fries is 4 x $1.20 = $4.80.\nThe cost of the cups of soda is 5 x $0.50 = $2.50.\nThe total cost of the meal is $15 + $4.80 + $2.50 + $2.70 = $25.\nSince there are 5 friends, each of them will contribute $25 / 5 = $5.\nEach friend will contribute $5 to the bill.\n#### 5\nThe answer is: 5"
+        }
+      ]
+    },
+    {
+      "sample_id": "375743",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0013788938522338867,
+        "custom_fasttext_core_fasttext_score": 0.0007679462432861328
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1499
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Sam and Jeff had a skipping competition at recess. The competition was split into x rounds. Sam completed 1 more skip than Jeff in the first round. Jeff skipped 3 fewer times than Sam in the second round. Jeff skipped 4 more times than Sam in the third round. Jeff got tired and only completed half the number of skips as Sam in the last round. If Sam skipped 16 times in each round, The average number of skips per round completed by Jeff is 14. What is the value of unknown variable x? What is the value of unknown variable x?"
+        },
+        {
+          "role": "gpt",
+          "content": "To solve this problem, we need to determine the value of x, which represents the number of rounds in the skipping competition.\nLet's break down the information given:\nNumber of skips by Sam in each round: 16\nNumber of skips by Jeff in the first round: 16 - 1 = 15\nNumber of skips by Jeff in the second round: 16 - 3 = 13\nNumber of skips by Jeff in the third round: 16 + 4 = 20\nNumber of skips by Jeff in the last round: 16 / 2 = 8\nAverage number of skips per round completed by Jeff: 14\nWe can set up the equation as follows:\n(Number of skips by Jeff in the first round + Number of skips by Jeff in the second round + Number of skips by Jeff in the third round + Number of skips by Jeff in the last round) / Number of rounds = Average number of skips per round completed by Jeff\n(15 + 13 + 20 + 8) / x = 14\nLet's simplify and solve for x:\n56 / x = 14\nTo isolate x, we divide both sides of the equation by 14:\n56 / 14 = x\n4 = x\nThe value of x is 4.\n#### 4\nThe answer is: 4"
+        }
+      ]
+    },
+    {
+      "sample_id": "247387",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00024837255477905273,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 396
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "What is the expected value of the roll of a standard 6-sided die?"
+        },
+        {
+          "role": "gpt",
+          "content": "The expected value of an event is the average value we expect to obtain if we repeat the event many times.\nFor a standard 6-sided die, the possible outcomes are the numbers 1 through 6, each with equal probability.\nSo, the expected value is the average of these numbers, which is $(1+2+3+4+5+6)/6 = \\boxed{3.5}$.\nThe answer is: 3.5"
+        }
+      ]
+    },
+    {
+      "sample_id": "88367",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0002900362014770508,
+        "custom_fasttext_core_fasttext_score": 2.09808349609375e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 727
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Jason bought a new bookcase that can hold a maximum of 80 pounds of weight. Jason has 70 hardcover books that each weigh half a pound, 30 textbooks that each weigh 2 pounds, and 3 knick-knacks that each weight 6 pounds. How many pounds over the bookcase's weight limit is this total collection of items?"
+        },
+        {
+          "role": "gpt",
+          "content": "The weight of the hardcover books is 70 books x 0.5 pounds/book = 35 pounds.\nThe weight of the textbooks is 30 books x 2 pounds/book = 60 pounds.\nThe weight of the knick-knacks is 3 knick-knacks x 6 pounds/knick-knack = 18 pounds.\nThe total weight of all the items is 35 pounds + 60 pounds + 18 pounds = 113 pounds.\nThe weight over the bookcase's weight limit is 113 pounds - 80 pounds = 33 pounds.\n#### 33\nThe answer is: 33"
+        }
+      ]
+    },
+    {
+      "sample_id": "13370",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0008838772773742676,
+        "custom_fasttext_core_fasttext_score": 0.0007107853889465332
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1228
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "In a math class with fewer than 40 students, when the students try to sit in rows of 7, there are 3 students in the last row. When they try to sit in rows of 5, there is 1 student left in the last row. How many students are there in this class?"
+        },
+        {
+          "role": "gpt",
+          "content": "Let $n$ be the total number of students in the class.\nAccording to the given information, $n$ leaves a remainder of 3 when divided by 7, and a remainder of 1 when divided by 5.\nThis means that $n \\equiv 3 \\pmod{7}$ and $n \\equiv 1 \\pmod{5}$.\nWe can solve this system of congruences using the Chinese Remainder Theorem or by inspection.\nSince $n \\equiv 1 \\pmod{5}$, we can write $n = 5k + 1$ for some integer $k$.\nSubstituting this into $n \\equiv 3 \\pmod{7}$, we get $5k + 1 \\equiv 3 \\pmod{7}$.\nSimplifying, we have $5k \\equiv 2 \\pmod{7}$.\nMultiplying both sides by the inverse of 5 modulo 7, which is 3, we get $k \\equiv 6 \\pmod{7}$.\nTherefore, $k = 7m + 6$ for some integer $m$.\nSubstituting this back into $n = 5k + 1$, we have $n = 5(7m + 6) + 1 = 35m + 31$.\nSince $n$ is the total number of students in the class, it must be less than 40.\nTherefore, the only possible value for $m$ is 0, which gives $n = 31$.\nHence, there are $\\boxed{31}$ students in this class.The answer is: 31"
+        }
+      ]
+    },
+    {
+      "sample_id": "88492",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 90
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "What is the product of 2.4 and 0.2?"
+        },
+        {
+          "role": "gpt",
+          "content": "is $2.4 \\times 0.2 = \\boxed{0.48}$.The answer is: 0.48"
+        }
+      ]
+    },
+    {
+      "sample_id": "286059",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.000644385814666748,
+        "custom_fasttext_core_fasttext_score": 0.00012135505676269531
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 471
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "What is the sum of the seven smallest distinct positive integer multiples of 9?"
+        },
+        {
+          "role": "gpt",
+          "content": "The multiples of 9 are $9, 18, 27, 36, 45, 54, 63, \\dots$\nThe seven smallest distinct positive integer multiples of 9 are $9, 18, 27, 36, 45, 54, 63$.\nTo find their sum, we can use the formula for the sum of an arithmetic series.\nThe first term is $9$, the common difference is $9$, and there are $7$ terms.\nThe sum is $\\frac{7}{2}(9 + 63) = \\frac{7}{2}(72) = \\boxed{252}$.\nThe answer is: 252"
+        }
+      ]
+    },
+    {
+      "sample_id": "286251",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00019222497940063477,
+        "custom_fasttext_core_fasttext_score": 9.822845458984375e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 624
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "If a magician has a top hat with 20 red marbles and another top hat with 30 blue marbles, and he randomly removes 3 red marbles and four times as many blue marbles as red marbles, how many marbles does he have left in total?"
+        },
+        {
+          "role": "gpt",
+          "content": "The magician starts with 20 red marbles and 30 blue marbles, for a total of 20 + 30 = 50 marbles.\nHe removes 3 red marbles, so he has 20 - 3 = 17 red marbles left.\nHe also removes four times as many blue marbles as red marbles, so he removes 3 x 4 = 12 blue marbles.\nHe has 30 - 12 = 18 blue marbles left.\nIn total, he has 17 red marbles + 18 blue marbles = 35 marbles left.\n#### 35\nThe answer is: 35"
+        }
+      ]
+    },
+    {
+      "sample_id": "128952",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 8.559226989746094e-05,
+        "custom_fasttext_core_fasttext_score": 3.814697265625e-06
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 465
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "While bird watching, Gabrielle saw 5 robins, 4 cardinals, and 3 blue jays. Chase saw 2 robins, 3 blue jays, and 5 cardinals. How many more birds, in percentage, did Gabrielle saw than Chase?"
+        },
+        {
+          "role": "gpt",
+          "content": "Gabrielle saw a total of 5 + 4 + 3 = 12 birds.\nChase saw a total of 2 + 3 + 5 = 10 birds.\nGabrielle saw 12 - 10 = 2 more birds than Chase.\nTo find the percentage difference, we calculate (2/10) * 100 = 20.\nSo Gabrielle saw 20% more birds than Chase.\n#### 20\nThe answer is: 20"
+        }
+      ]
+    }
+  ]
+}

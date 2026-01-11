@@ -1,0 +1,235 @@
+{
+  "tar": "000028.tar",
+  "samples": [
+    {
+      "sample_id": "000841541",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 134
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "000841541.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "3-Pack-iPhone-6-7-8-Plus-Tempered-GLASS-Screen-Protector-Bubble-Free"
+        }
+      ]
+    },
+    {
+      "sample_id": "000694694",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 130
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "000694694.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "Lion cubs lying together on termite mound in Africa. - foto de stock"
+        }
+      ]
+    },
+    {
+      "sample_id": "000841720",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 72
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "000841720.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "Cover of: Blue"
+        }
+      ]
+    },
+    {
+      "sample_id": "000840902",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 2.0623207092285156e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 138
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "000840902.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "Man and woman hiking in the High Pyrenees in front of mount Vignemale  Cauterets  France"
+        }
+      ]
+    },
+    {
+      "sample_id": "000852011",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 136
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "000852011.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "Troops aboard steamship departing for Philippines, San Francisco Bay"
+        }
+      ]
+    },
+    {
+      "sample_id": "000841724",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 128
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "000841724.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "\u300afrankygrow 2020AW\u300bBEAR QUILTING SAILOR COLLAR TP / white \u00d7 red bonbon / S\u30fbM\u30fbL"
+        }
+      ]
+    },
+    {
+      "sample_id": "000860521",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 104
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "000860521.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "Crystal wine glasses - set of 6 pieces"
+        }
+      ]
+    },
+    {
+      "sample_id": "000694905",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.008783996105194092,
+        "custom_fasttext_core_fasttext_score": 0.00023025274276733398
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 144
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "000694905.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "21 Route discovery in AODV A B H S C E F I G K M L N J D Represents links on Reverse Path"
+        }
+      ]
+    },
+    {
+      "sample_id": "000850816",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0002015233039855957,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 162
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "000850816.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "ROBESBON X400 UV Protection Outdoor Sports Glasses Ski Snowboard Goggles Motorcycle Off Road font b Cycling"
+        }
+      ]
+    },
+    {
+      "sample_id": "000704853",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 118
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "000704853.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "teen birthday invitations teen birthday party invitations"
+        }
+      ]
+    }
+  ]
+}

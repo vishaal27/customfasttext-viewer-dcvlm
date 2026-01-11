@@ -1,0 +1,285 @@
+{
+  "tar": "000000.tar",
+  "samples": [
+    {
+      "sample_id": "10926",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 68
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "10926_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "When was this painting created?\n[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "It was created in 1965-07-22."
+        }
+      ]
+    },
+    {
+      "sample_id": "10648",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 89
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "10648_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "What is the title of this painting?\n[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "The painting is titled 'Ars Nova Music Group'."
+        }
+      ]
+    },
+    {
+      "sample_id": "3443",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 84
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "3443_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nWhat is the title of this painting?"
+        },
+        {
+          "role": "gpt",
+          "content": "The painting is titled 'Battle For Rome'."
+        }
+      ]
+    },
+    {
+      "sample_id": "12991",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 102
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "12991_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "What is the title of this painting?\n[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "The painting is titled 'Emperor Of Japan Visits Hiroshima'."
+        }
+      ]
+    },
+    {
+      "sample_id": "21398",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 68
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "21398_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "When was this painting created?\n[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "It was created in 1941-07-26."
+        }
+      ]
+    },
+    {
+      "sample_id": "21835",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 65
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "21835_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nWhen was this painting created?"
+        },
+        {
+          "role": "gpt",
+          "content": "It was created in 1952-07."
+        }
+      ]
+    },
+    {
+      "sample_id": "11227",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 109
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "11227_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nWhat is the title of this painting?"
+        },
+        {
+          "role": "gpt",
+          "content": "The painting is titled 'Last Days Of A Senior At Yale University'."
+        }
+      ]
+    },
+    {
+      "sample_id": "13566",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 101
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "13566_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nWhat is the title of this painting?"
+        },
+        {
+          "role": "gpt",
+          "content": "The painting is titled 'High Mass St Patrick S Cathedral'."
+        }
+      ]
+    },
+    {
+      "sample_id": "13186",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 93
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "13186_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nWhat is the title of this painting?"
+        },
+        {
+          "role": "gpt",
+          "content": "The painting is titled 'American Sayings Enacted'."
+        }
+      ]
+    },
+    {
+      "sample_id": "13192",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 65
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "13192_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "When was this painting created?\n[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "It was created in 1955-06."
+        }
+      ]
+    }
+  ]
+}

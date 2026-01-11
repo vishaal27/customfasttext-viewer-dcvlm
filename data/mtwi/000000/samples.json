@@ -1,0 +1,285 @@
+{
+  "tar": "000000.tar",
+  "samples": [
+    {
+      "sample_id": "163",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0003629922866821289,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 3323
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "163_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Perform the task of text detection and recognition and output all text and bounding boxes that you see in the image, in sequence.[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "The following are the positions of all transcribed text segments:\n<ref>\u591a\u91cd\u9632\u55ee\u7f8e\u767d\u9694\u79bb\u9632\u6652\u4e73</ref><box>[[535, 782, 748, 797]]</box>\n<ref>SUNSCREENLODON</ref><box>[[535, 762, 683, 773]]</box>\n<ref>SPF30</ref><box>[[573, 718, 630, 732]]</box>\n<ref>PA+++</ref><box>[[639, 719, 705, 731]]</box>\n<ref>MULTPLEWHIENINCOOLADON</ref><box>[[534, 746, 775, 757]]</box>\n<ref>DAMAGE.</ref><box>[[536, 672, 612, 684]]</box>\n<ref>CREATE</ref><box>[[620, 674, 680, 684]]</box>\n<ref>BEYOND</ref><box>[[690, 674, 755, 684]]</box>\n<ref>A</ref><box>[[765, 674, 776, 685]]</box>\n<ref>PERFECI</ref><box>[[536, 658, 593, 669]]</box>\n<ref>RESSTANC</ref><box>[[598, 659, 682, 670]]</box>\n<ref>TO</ref><box>[[688, 660, 706, 670]]</box>\n<ref>UVNUNB</ref><box>[[711, 660, 778, 668]]</box>\n<ref>VARIOUS</ref><box>[[535, 643, 604, 652]]</box>\n<ref>NUIRITION</ref><box>[[615, 644, 695, 654]]</box>\n<ref>ESSENCT</ref><box>[[704, 643, 772, 654]]</box>\n<ref>AMINERAL</ref><box>[[534, 628, 615, 638]]</box>\n<ref>ACIVE</ref><box>[[620, 628, 675, 638]]</box>\n<ref>FACIOR</ref><box>[[678, 628, 738, 638]]</box>\n<ref>ANO</ref><box>[[744, 629, 778, 638]]</box>\n<ref>Lntelligence</ref><box>[[535, 595, 778, 616]]</box>\n<ref>SUN</ref><box>[[536, 536, 710, 582]]</box>\n<ref>SOCINEL</ref><box>[[538, 186, 585, 492]]</box>\n<ref>For</ref><box>[[697, 192, 728, 206]]</box>\n<ref>MEN</ref><box>[[735, 194, 781, 206]]</box>\n<ref>SOCINEL</ref><box>[[167, 274, 439, 301]]</box>\n<ref>\u60e0\u82b3\u7f8e\u4e3d\u57ce8</ref><box>[[220, 200, 766, 269]]</box>\n<ref>\u96ea\u59ff\u5170</ref><box>[[89, 44, 378, 114]]</box>\n<ref>\u7537\u58eb</ref><box>[[410, 45, 602, 114]]</box>\n<ref>\u9632\u6652\u4e73</ref><box>[[638, 44, 928, 114]]</box>\n<ref>SUN</ref><box>[[190, 360, 341, 407]]</box>\n<ref>Lntelligence</ref><box>[[190, 410, 400, 435]]</box>\n<ref>AMINERAL</ref><box>[[190, 442, 255, 456]]</box>\n<ref>ACIVE</ref><box>[[260, 442, 306, 450]]</box>\n<ref>FACIOR</ref><box>[[311, 441, 366, 453]]</box>\n<ref>ANO</ref><box>[[371, 442, 401, 453]]</box>\n<ref>VARIOUS</ref><box>[[189, 458, 245, 470]]</box>\n<ref>NUIRITION</ref><box>[[255, 456, 326, 466]]</box>\n<ref>ESSENCT</ref><box>[[335, 456, 395, 468]]</box>\n<ref>PERFECI</ref><box>[[189, 472, 236, 484]]</box>\n<ref>RESSTANC</ref><box>[[238, 470, 314, 480]]</box>\n<ref>TO</ref><box>[[318, 468, 338, 479]]</box>\n<ref>UVNUNB</ref><box>[[341, 470, 400, 480]]</box>\n<ref>DAMAGE.</ref><box>[[190, 484, 252, 498]]</box>\n<ref>CREATE</ref><box>[[258, 482, 315, 495]]</box>\n<ref>BEYOND</ref><box>[[322, 484, 382, 494]]</box>\n<ref>A</ref><box>[[389, 486, 400, 495]]</box>\n<ref>GENERAL</ref><box>[[190, 499, 241, 512]]</box>\n<ref>SPF30</ref><box>[[216, 526, 268, 539]]</box>\n<ref>PA+++</ref><box>[[274, 524, 338, 537]]</box>\n<ref>MULTPLEWHIENINCOOLADON</ref><box>[[191, 552, 397, 563]]</box>\n<ref>SUNSCREENLODON</ref><box>[[190, 566, 314, 580]]</box>\n<ref>\u591a\u91cd\u9632\u55ee\u7f8e\u767d\u9694\u79bb\u9632\u6652\u4e73</ref><box>[[194, 586, 376, 602]]</box>\n<ref>55ge/</ref><box>[[192, 642, 264, 663]]</box>\n<ref>1.8fl.OZ</ref><box>[[272, 640, 368, 658]]</box>\n<ref>55ge/</ref><box>[[534, 838, 629, 860]]</box>\n<ref>1.8fl.OZ</ref><box>[[640, 842, 742, 860]]</box>\n<ref>GENERALSUNUGHTEXPERENCE</ref><box>[[535, 688, 765, 700]]</box>\n<ref>SUNUGHT</ref><box>[[244, 497, 308, 507]]</box>\n<ref>EXPERENCE</ref><box>[[311, 498, 389, 508]]</box>"
+        }
+      ]
+    },
+    {
+      "sample_id": "126",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00019353628158569336,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1769
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "126_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Locate all occurrences of text within the image and provide structured output with bounding boxes."
+        },
+        {
+          "role": "gpt",
+          "content": "Here is where each transcribed text appears within the image:\n<ref>TSR</ref><box>[[14, 2, 64, 18]]</box>\n<ref>Watenmark</ref><box>[[72, 2, 201, 17]]</box>\n<ref>lmage</ref><box>[[205, 4, 278, 17]]</box>\n<ref>Unregislered</ref><box>[[302, 4, 451, 18]]</box>\n<ref>version</ref><box>[[458, 4, 539, 18]]</box>\n<ref>This</ref><box>[[566, 2, 612, 16]]</box>\n<ref>De</ref><box>[[632, 6, 662, 17]]</box>\n<ref>is</ref><box>[[668, 4, 688, 17]]</box>\n<ref>removed</ref><box>[[695, 5, 795, 16]]</box>\n<ref>when</ref><box>[[804, 5, 865, 18]]</box>\n<ref>registered</ref><box>[[872, 6, 988, 16]]</box>\n<ref>M</ref><box>[[168, 70, 321, 160]]</box>\n<ref>EMOIRS</ref><box>[[329, 75, 825, 141]]</box>\n<ref>2922361037@qq.com</ref><box>[[508, 9, 955, 331]]</box>\n<ref>2922361037@qq.com</ref><box>[[18, 11, 464, 330]]</box>\n<ref>The</ref><box>[[192, 316, 352, 358]]</box>\n<ref>Dynamics</ref><box>[[391, 330, 804, 361]]</box>\n<ref>of</ref><box>[[224, 384, 305, 434]]</box>\n<ref>Moduiated</ref><box>[[332, 397, 772, 435]]</box>\n<ref>Wave</ref><box>[[246, 469, 455, 501]]</box>\n<ref>Trallis</ref><box>[[479, 457, 758, 501]]</box>\n<ref>\u5fae\u4fe1\uff1aEternallyLight</ref><box>[[26, 528, 888, 588]]</box>\n<ref>Sandstecle</ref><box>[[442, 618, 736, 638]]</box>\n<ref>amd</ref><box>[[325, 666, 465, 692]]</box>\n<ref>Schorll</ref><box>[[488, 666, 672, 693]]</box>\n<ref>Culclo</ref><box>[[265, 719, 436, 741]]</box>\n<ref>\u957f\u671f\u505a\u4e66</ref><box>[[31, 602, 388, 659]]</box>\n<ref>2922361037@qq.com</ref><box>[[509, 702, 944, 999]]</box>\n<ref>2922361037@qq.com</ref><box>[[22, 703, 452, 998]]</box>\n<ref>2922361037@qq.com</ref><box>[[22, 357, 462, 676]]</box>\n<ref>2922361037@qq.com</ref><box>[[506, 362, 955, 674]]</box>"
+        }
+      ]
+    },
+    {
+      "sample_id": "121",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00026601552963256836,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 692
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "121_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Identify all words in the image and return their bounding boxes in a structured format.[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "Here is a list of detected text along with their respective locations:\n<ref>\u5361\u4e1d\u96ea\u96c5</ref><box>[[162, 80, 241, 102]]</box>\n<ref>KASIDUOYA</ref><box>[[14, 49, 240, 76]]</box>\n<ref>R</ref><box>[[242, 43, 254, 56]]</box>\n<ref>RERNARD</ref><box>[[438, 110, 507, 125]]</box>\n<ref>LAFC</ref><box>[[512, 110, 548, 121]]</box>\n<ref>\u54c1\u724c\u76db\u5178</ref><box>[[794, 776, 928, 822]]</box>\n<ref>12.12</ref><box>[[810, 733, 912, 776]]</box>\n<ref>\uffe5</ref><box>[[774, 853, 804, 896]]</box>\n<ref>L</ref><box>[[466, 176, 476, 185]]</box>\n<ref>89</ref><box>[[818, 846, 898, 899]]</box>\n<ref>\u5143</ref><box>[[912, 851, 958, 897]]</box>"
+        }
+      ]
+    },
+    {
+      "sample_id": "72",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0005117058753967285,
+        "custom_fasttext_core_fasttext_score": 3.4570693969726562e-06
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1044
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "72_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Recognize and transcribe any text appearing in the image, including its exact placement.[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "Here are the locations of the transcribed texts from the image:\n<ref>JUANJUAN</ref><box>[[11, 58, 249, 100]]</box>\n<ref>\u4e2d\u56fd\u539f\u521b\u52a8\u6f2b\u8bbe\u8ba1</ref><box>[[282, 55, 987, 147]]</box>\n<ref>LOVETHEWORLD</ref><box>[[356, 483, 686, 518]]</box>\n<ref>\u6dd8\u5947\u516c\u4e3b</ref><box>[[498, 732, 708, 928]]</box>\n<ref>\u6dd8\u5947\u516c\u4e3b</ref><box>[[19, 737, 228, 935]]</box>\n<ref>\u6dd8\u5947\u516c\u4e3b</ref><box>[[261, 737, 469, 930]]</box>\n<ref>\u6dd8\u5947\u516c\u4e3b</ref><box>[[502, 498, 702, 693]]</box>\n<ref>\u6dd8\u5947\u516c\u4e3b</ref><box>[[737, 253, 941, 457]]</box>\n<ref>\u6dd8\u5947\u516c\u4e3b</ref><box>[[496, 290, 661, 453]]</box>\n<ref>\u6dd8\u5947\u516c\u4e3b</ref><box>[[262, 253, 464, 455]]</box>\n<ref>\u6dd8\u5947\u516c\u4e3b</ref><box>[[266, 500, 469, 693]]</box>\n<ref>\u6dd8\u5947\u516c\u4e3b</ref><box>[[26, 495, 228, 688]]</box>\n<ref>\u6dd8\u5947\u516c\u4e3b</ref><box>[[21, 260, 228, 457]]</box>\n<ref>\u6dd8\u5947\u516c\u4e3b</ref><box>[[499, 15, 708, 212]]</box>\n<ref>\u6dd8\u5947\u516c\u4e3b</ref><box>[[734, 18, 944, 213]]</box>\n<ref>\u6dd8\u5947\u516c\u4e3b</ref><box>[[261, 13, 467, 210]]</box>\n<ref>\u6dd8\u5947\u516c\u4e3b</ref><box>[[21, 13, 229, 215]]</box>\n<ref>\u5377\u5377\u516c\u4e3b</ref><box>[[11, 103, 184, 155]]</box>"
+        }
+      ]
+    },
+    {
+      "sample_id": "74",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 9.441375732421875e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 956
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "74_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Extract the text appearing in the image and provide the bounding box for each instance."
+        },
+        {
+          "role": "gpt",
+          "content": "Here is a list of detected text along with their respective locations:\n<ref>\u63d0\u524d\u52a0\u8d2d\u7269\u8f66</ref><box>[[49, 896, 506, 980]]</box>\n<ref>\u62a2\u5355\u66f4\u65b9\u4fbf</ref><box>[[531, 894, 918, 979]]</box>\n<ref>\u7279\u4ef7</ref><box>[[7, 17, 131, 140]]</box>\n<ref>\u6e05\u4ed3\u5927\u4fc3</ref><box>[[2, 4, 241, 253]]</box>\n<ref>lmoress</ref><box>[[275, 483, 395, 511]]</box>\n<ref>lmoress</ref><box>[[486, 506, 609, 533]]</box>\n<ref>LOTION</ref><box>[[276, 524, 339, 541]]</box>\n<ref>kanebo</ref><box>[[275, 546, 325, 559]]</box>\n<ref>II</ref><box>[[343, 526, 358, 558]]</box>\n<ref>LOTION</ref><box>[[487, 548, 553, 566]]</box>\n<ref>kanebo</ref><box>[[484, 569, 538, 583]]</box>\n<ref>II</ref><box>[[555, 551, 573, 581]]</box>\n<ref>LOTION</ref><box>[[704, 539, 769, 557]]</box>\n<ref>kanebo</ref><box>[[704, 560, 756, 572]]</box>\n<ref>II</ref><box>[[772, 542, 787, 573]]</box>\n<ref>lmpress</ref><box>[[705, 501, 822, 524]]</box>"
+        }
+      ]
+    },
+    {
+      "sample_id": "167",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0003712177276611328,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1000
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "167_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Identify all words in the image and return their bounding boxes in a structured format."
+        },
+        {
+          "role": "gpt",
+          "content": "Below, you will find the spatial details of each detected text element:\n<ref>weetbix\u5373\u98df\u71d5\u9ea6\u7247\u8425\u517b\u4fee\u8eab\u65e9\u9910\u9ea6\u7247</ref><box>[[54, 95, 973, 150]]</box>\n<ref>Weet-Bix?</ref><box>[[238, 350, 803, 485]]</box>\n<ref>Sanitarinm</ref><box>[[443, 307, 594, 332]]</box>\n<ref>Howdoyou</ref><box>[[689, 512, 793, 543]]</box>\n<ref>doyours\uff1f</ref><box>[[713, 527, 811, 560]]</box>\n<ref>White</ref><box>[[898, 488, 933, 503]]</box>\n<ref>Grain</ref><box>[[893, 502, 931, 522]]</box>\n<ref>Low</ref><box>[[891, 535, 928, 558]]</box>\n<ref>Iron</ref><box>[[884, 607, 928, 627]]</box>\n<ref>5</ref><box>[[768, 600, 776, 620]]</box>\n<ref>375g</ref><box>[[679, 625, 721, 645]]</box>\n<ref>\u5434MM\u6fb3\u6d32\u4ee3\u8d2d\u76f4\u90ae\u5e97</ref><box>[[283, 657, 771, 698]]</box>\n<ref>wummaustralia</ref><box>[[378, 723, 736, 743]]</box>\n<ref>\u6b22\u4e50\u9882\u5b89\u8fea\u7684\u65e9\u9910\u54e6</ref><box>[[306, 808, 964, 882]]</box>\n<ref>97%</ref><box>[[896, 452, 946, 488]]</box>\n<ref>\u539f\u5473375g</ref><box>[[54, 155, 293, 212]]</box>"
+        }
+      ]
+    },
+    {
+      "sample_id": "284",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.000280916690826416,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1371
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "284_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Detect and recognize any visible text in the provided image, specifying its location.[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "Here are the identified text regions and their bounding coordinates:\n<ref>n55@qq.com</ref><box>[[-1, 5, 557, 167]]</box>\n<ref>\u627e\u4e66\uff1a</ref><box>[[473, 115, 677, 198]]</box>\n<ref>en55@</ref><box>[[706, 41, 999, 145]]</box>\n<ref>604682</ref><box>[[4, 195, 316, 306]]</box>\n<ref>\u627e\u4e66\uff1a</ref><box>[[763, 192, 967, 278]]</box>\n<ref>QQ\uff1a</ref><box>[[701, 360, 893, 441]]</box>\n<ref>n55@qq.com</ref><box>[[-1, 434, 546, 607]]</box>\n<ref>en55@qq.com</ref><box>[[231, 520, 853, 695]]</box>\n<ref>2956604682</ref><box>[[73, 710, 609, 869]]</box>\n<ref>\u627e\u4e66\uff1a</ref><box>[[761, 629, 967, 715]]</box>\n<ref>2956604682</ref><box>[[361, 787, 906, 944]]</box>\n<ref>QQ\uff1a</ref><box>[[124, 917, 334, 997]]</box>\n<ref>\u627e\u4e66\uff1a</ref><box>[[1, 654, 201, 739]]</box>\n<ref>\uff1a</ref><box>[[11, 846, 43, 882]]</box>\n<ref>HAIK</ref><box>[[829, 833, 939, 856]]</box>\n<ref>SIX-SIGMA</ref><box>[[264, 640, 777, 724]]</box>\n<ref>AND</ref><box>[[207, 558, 316, 602]]</box>\n<ref>DESIGN</ref><box>[[361, 534, 657, 601]]</box>\n<ref>FOR</ref><box>[[703, 558, 806, 600]]</box>\n<ref>LEANSIX-SIGMA</ref><box>[[106, 417, 893, 496]]</box>\n<ref>SIMULATIUN-BASED</ref><box>[[103, 305, 899, 369]]</box>\n<ref>\uff1a</ref><box>[[11, 411, 41, 445]]</box>\n<ref>WHE</ref><box>[[813, 52, 931, 79]]</box>\n<ref>AL\u00b7AOMAR</ref><box>[[697, 878, 937, 900]]</box>"
+        }
+      ]
+    },
+    {
+      "sample_id": "97",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0008820891380310059,
+        "custom_fasttext_core_fasttext_score": 3.409385681152344e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1109
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "97_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Extract every word and character present in the image along with their precise positions.[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "All transcribed text locations are given in the following list:\n<ref>\u7693\u4e50\u9f7f\u65c5\u884c\u5957\u88c5</ref><box>[[1, 48, 554, 123]]</box>\n<ref>\u7259\u5237+\u7259\u818f</ref><box>[[628, 47, 989, 123]]</box>\n<ref>SUNSIAR</ref><box>[[174, 390, 259, 418]]</box>\n<ref>2</ref><box>[[274, 413, 291, 447]]</box>\n<ref>ra</ref><box>[[226, 442, 284, 480]]</box>\n<ref>2</ref><box>[[464, 375, 482, 403]]</box>\n<ref>SUNSIAR</ref><box>[[369, 345, 451, 363]]</box>\n<ref>SUNSIAR</ref><box>[[564, 352, 641, 367]]</box>\n<ref>ra</ref><box>[[606, 400, 652, 438]]</box>\n<ref>2</ref><box>[[652, 385, 671, 412]]</box>\n<ref>ra</ref><box>[[418, 400, 466, 430]]</box>\n<ref>SUNSIAR</ref><box>[[761, 383, 841, 407]]</box>\n<ref>2</ref><box>[[844, 425, 864, 455]]</box>\n<ref>ra</ref><box>[[792, 437, 841, 478]]</box>\n<ref>STAINCLEAR</ref><box>[[722, 493, 839, 532]]</box>\n<ref>STAINCLEAR</ref><box>[[541, 465, 659, 493]]</box>\n<ref>STAINCLEAR</ref><box>[[362, 462, 478, 490]]</box>\n<ref>STAINCLEAR</ref><box>[[178, 505, 301, 547]]</box>\n<ref>\u54bb\u54bb\u65e5\u5f0f\u751f\u6d3b\u9986</ref><box>[[339, 713, 909, 945]]</box>"
+        }
+      ]
+    },
+    {
+      "sample_id": "106",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00021141767501831055,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 951
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "106_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Locate all instances of text in the image and transcribe them accurately."
+        },
+        {
+          "role": "gpt",
+          "content": "Here are the locations of the transcribed texts from the image:\n<ref>\u9650\u65f6</ref><box>[[609, 61, 765, 142]]</box>\n<ref>\u5305\u90ae</ref><box>[[815, 62, 973, 142]]</box>\n<ref>HEAVYDUTY</ref><box>[[470, 552, 597, 571]]</box>\n<ref>AIRCOMPRESSOR</ref><box>[[440, 572, 625, 592]]</box>\n<ref>EORBUS\u00b7TRUCK\u00b74\u00d74\u2018s\u00b7VAN's</ref><box>[[380, 608, 690, 631]]</box>\n<ref>Voltage</ref><box>[[393, 638, 447, 647]]</box>\n<ref>DC12V</ref><box>[[570, 638, 615, 650]]</box>\n<ref>16Amp</ref><box>[[569, 658, 615, 671]]</box>\n<ref>12~15Min</ref><box>[[567, 678, 641, 692]]</box>\n<ref>\uff08100PSI\uff09</ref><box>[[565, 697, 622, 711]]</box>\n<ref>35t./Min</ref><box>[[565, 714, 625, 727]]</box>\n<ref>Displacement</ref><box>[[391, 715, 486, 723]]</box>\n<ref>Max.Pressure</ref><box>[[391, 698, 487, 706]]</box>\n<ref>Duration</ref><box>[[393, 679, 452, 688]]</box>\n<ref>Max.Amperage</ref><box>[[392, 660, 500, 668]]</box>"
+        }
+      ]
+    },
+    {
+      "sample_id": "255",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00018268823623657227,
+        "custom_fasttext_core_fasttext_score": 7.152557373046875e-07
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 459
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "255_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Extract every word and character present in the image along with their precise positions."
+        },
+        {
+          "role": "gpt",
+          "content": "Here is a list of detected text along with their respective locations:\n<ref>JENCEE</ref><box>[[55, 62, 125, 78]]</box>\n<ref>?66\u5143</ref><box>[[132, 92, 379, 165]]</box>\n<ref>\u7eff\u8272</ref><box>[[50, 76, 113, 174]]</box>\n<ref>\u9001\u9ad8\u7ea7\u7f8a\u7ed2\u62a4\u7406\u5237</ref><box>[[30, 241, 113, 988]]</box>\n<ref>\u5168\u56fd\u5305\u90ae</ref><box>[[849, 36, 976, 565]]</box>\n<ref>100%\u7eaf\u7f8a\u7ed2</ref><box>[[720, 348, 828, 933]]</box>"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,429 @@
+{
+  "tar": "000000.tar",
+  "samples": [
+    {
+      "sample_id": "11061",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.000773310661315918,
+        "custom_fasttext_core_fasttext_score": 8.034706115722656e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 499
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "11061_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nWrite a detailed description of the given image."
+        },
+        {
+          "role": "gpt",
+          "content": "In the image, a person's hand is seen holding a Nokia mobile phone. The phone, which is black in color, is open, revealing its screen. On the screen, there's a vibrant image of a clownfish swimming in a sea of green bubbles. The time displayed on the phone is 19:39. The person's thumb is resting on the right side of the phone, while their index finger is on the left side. The background of the image is blurred, making it indistinguishable."
+        }
+      ]
+    },
+    {
+      "sample_id": "936",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.002706289291381836,
+        "custom_fasttext_core_fasttext_score": 0.0011432170867919922
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 921
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "936_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nExplain the visual content of the image in great detail."
+        },
+        {
+          "role": "gpt",
+          "content": "The image captures a dynamic moment on a baseball field. Two players, one from the Los Angeles Dodgers and the other from the San Francisco Giants, are in the midst of an intense play. The player from the Dodgers, donned in a blue uniform, is in the process of throwing the ball. His body is angled towards the right side of the image, indicating the direction of his throw. \n\nSimultaneously, the player from the Giants, wearing a white uniform, is sprinting towards the ball. His body is angled towards the left side of the image, suggesting he's moving in the opposite direction of the Dodgers player. \n\nThe field beneath them is a mix of brown dirt and green grass, typical of a baseball field. The players' positions relative to each other and the direction of their actions suggest a high-stakes moment in the game. The image does not contain any text."
+        }
+      ]
+    },
+    {
+      "sample_id": "821",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00028818845748901367,
+        "custom_fasttext_core_fasttext_score": 0.000258028507232666
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 2002
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "821_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "How many buses are in the image and what types are they?\n[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "There are two buses in the image: a regular bus and a double decker bus."
+        },
+        {
+          "role": "human",
+          "content": "Describe the street the buses are driving on."
+        },
+        {
+          "role": "gpt",
+          "content": "The buses are driving down a narrow, busy street. There are some shops along the street, indicating that this may be a commercial area."
+        },
+        {
+          "role": "human",
+          "content": "What color are the buses in the image?"
+        },
+        {
+          "role": "gpt",
+          "content": "In the image, one bus is red and in front of it is a red double decker bus."
+        },
+        {
+          "role": "human",
+          "content": "What kind of transportation is commonly found in cities with narrow streets and shops?"
+        },
+        {
+          "role": "gpt",
+          "content": "In cities with narrow streets and shops, various forms of transportation can be commonly found, including but not limited to the following:\n\n1. Public transit: Buses, including regular and double-decker buses, are often used to transport passengers along popular routes or between different neighborhoods. They are affordable and convenient for a large number of people.\n\n2. Taxis and ride-sharing services: These vehicles, driven by professional drivers, offer on-demand transportation for individuals who need to travel to specific destinations in the city. They allow for more direct routes and some level of privacy.\n\n3. Bicycles and scooters: These eco-friendly options provide residents with the flexibility to navigate congested streets and crowded areas without needing a large vehicle. They are often used for short distances and can be easily parked in limited spaces.\n\n4. Walking: Walking is the simplest and most accessible form of transportation in areas with narrow streets and shops. Pedestrians can explore the city at their own pace, while also contributing to reduced traffic congestion and air pollution.\n\n5. Trams and light rail systems: In some cities with narrow streets, trams and light rail systems offer additional public transit options that can integrate seamlessly into the existing urban landscape. These electric-powered vehicles run on rails and can transport larger numbers of passengers across the city with fewer emissions compared to traditional buses."
+        }
+      ]
+    },
+    {
+      "sample_id": "21417",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00011491775512695312,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1049
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "21417_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "How many zebras are visible in the image?\n[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "There are two zebras visible in the image, standing in the dirt."
+        },
+        {
+          "role": "human",
+          "content": "What is the setting of the image?"
+        },
+        {
+          "role": "gpt",
+          "content": "The setting of the image is a natural habitat where zebras can be seen in the wild."
+        },
+        {
+          "role": "human",
+          "content": "Are there any people or vehicles present in the image?"
+        },
+        {
+          "role": "gpt",
+          "content": "Yes, there is a tour group and a tour bus slowly moving through the zebras' habitat."
+        },
+        {
+          "role": "human",
+          "content": "What are the people in the tour group doing?"
+        },
+        {
+          "role": "gpt",
+          "content": "The people in the tour group are riding past the zebras, observing and likely taking photos of the animals in their natural environment."
+        },
+        {
+          "role": "human",
+          "content": "What can you tell about the zebras' interaction with the tour group?"
+        },
+        {
+          "role": "gpt",
+          "content": "The zebras seem to be comfortable standing next to the tour group, suggesting that they might be used to the presence of humans and tour vehicles in their habitat. This could be an indicator that the area is a popular spot for wildlife viewing and tourism. The passive interaction between the zebras and the tour group allows visitors to safely observe the animals without causing undue stress or disruption to their natural behavior."
+        }
+      ]
+    },
+    {
+      "sample_id": "13734",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 7.43865966796875e-05,
+        "custom_fasttext_core_fasttext_score": 0.00017243623733520508
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 2396
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "13734_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "How many people are riding horses in the image?\n[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "There are two people riding horses in the image."
+        },
+        {
+          "role": "human",
+          "content": "What is the terrain like where the two people are riding horses?"
+        },
+        {
+          "role": "gpt",
+          "content": "The two people are riding horses on a wet, sandy beach. They are also walking through the water at the edge of the beach."
+        },
+        {
+          "role": "human",
+          "content": "What activity are the horse riders doing in the water?"
+        },
+        {
+          "role": "gpt",
+          "content": "The horse riders are walking their horses along the beach, partially through the water, creating a leisurely and scenic ride. This activity offers a unique experience for both the riders and the horses, as they navigate the coastline and enjoy the surrounding landscape."
+        },
+        {
+          "role": "human",
+          "content": "What benefits do horseback riding on the beach provide compared to riding on other terrains?"
+        },
+        {
+          "role": "gpt",
+          "content": "Horseback riding on the beach offers several benefits and a unique experience compared to riding on other terrains:\n\n1. Scenery and ambiance: Beach horseback riding allows riders to enjoy the beautiful ocean views, the sound of waves crashing, and the gentle sea breeze, which creates a calming and refreshing environment.\n\n2. Low impact on joints: Riding on the soft, sandy terrain provides a low-impact experience for both horses and riders. The wet sand offers cushioning that minimizes the strain on the horse's joints and the rider's muscles, making it more comfortable and enjoyable.\n\n3. Strengthening and balance: Riding on an uneven and shifting surface such as a wet, sandy beach challenges the balance and strength of both horse and rider. This activity helps improve their coordination and muscle engagement, which can be beneficial for their overall riding skills.\n\n4. Wildlife and natural encounters: Beach horseback riding may offer opportunities to observe coastal wildlife such as birds, marine creatures, and various habitats. These sightings can enhance the riding experience and create lasting memories.\n\n5. Stress relief and relaxation: The beach's serene environment provides an ideal setting for stress relief and relaxation. Riding horses along the shoreline can have a therapeutic effect by allowing riders to focus on their connection with nature, the gentle rhythm of their horse's movement through the sand, and the soothing sounds of the ocean.\n\nIn conclusion, horseback riding on the beach offers a unique and enjoyable experience, with benefits such as beautiful scenery, low-impact terrain, improved strength and balance, wildlife encounters, and stress relief."
+        }
+      ]
+    },
+    {
+      "sample_id": "20084",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0020035505294799805,
+        "custom_fasttext_core_fasttext_score": 0.0003033876419067383
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 932
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "20084_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Can you elaborate on the elements of the picture provided?\n[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "The image captures a vibrant street scene under a clear blue sky. Dominating the right side of the frame is a traffic light, standing tall on a gray pole. Just below it, a blue and white sign proudly displays the number \"49\" and the words \"Scenic Drive\", indicating the direction to a scenic route.\n\nOn the left side of the image, a white car is in motion, driving on the road that stretches out into the distance. The car's movement adds a dynamic element to the otherwise static scene.\n\nIn the background, several buildings and trees can be seen, providing a sense of depth and context to the location. The buildings, possibly residential or commercial structures, contrast with the natural elements of the trees.\n\nOverall, the image presents a snapshot of everyday life in an urban setting, with elements of nature and man-made structures coexisting harmoniously."
+        }
+      ]
+    },
+    {
+      "sample_id": "20547",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00013709068298339844,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1582
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "20547_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "What type of pizza is shown in the image?\n[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "The image shows a close-up view of a large pepperoni and sausage pizza."
+        },
+        {
+          "role": "human",
+          "content": "Where is the pizza placed?"
+        },
+        {
+          "role": "gpt",
+          "content": "The pizza is placed in a box and is on top of a dining table."
+        },
+        {
+          "role": "human",
+          "content": "What are the two main toppings on the pizza?"
+        },
+        {
+          "role": "gpt",
+          "content": "The two main toppings on the pizza are pepperoni and sausage."
+        },
+        {
+          "role": "human",
+          "content": "Is the pizza already sliced?"
+        },
+        {
+          "role": "gpt",
+          "content": "Yes, the pizza is already sliced in the image."
+        },
+        {
+          "role": "human",
+          "content": "Can you describe the dining experience of eating a freshly baked pizza with pepperoni and sausage?"
+        },
+        {
+          "role": "gpt",
+          "content": "Eating a freshly baked pizza with pepperoni and sausage provides a delightful and delicious dining experience. A piping hot pizza fresh out of the oven tantalizes the senses with its tempting aroma, enticing onlookers to enjoy a slice. The crust is usually crispy on the outside but soft and chewy inside, offering a satisfying texture upon each bite.\n\nAs one picks up a slice, the melting cheese stretches and oozes, creating an inviting appearance. Each morsel of pepperoni and sausage adds a burst of flavor, bringing about a balance of savory and spicy notes. The combination of these toppings provides a satisfying and fulfilling meal, appealing to those who appreciate hearty and flavorsome ingredients.\n\nThe dining experience becomes even more enjoyable when shared with friends and family, as everyone gathers around the table to discuss their day, engage in lively conversations or celebrate special occasions. Enjoying a warm, delectable pizza with loved ones creates a sense of communal bonding and relaxation, elevating the meal beyond mere sustenance to a cherished, shared experience."
+        }
+      ]
+    },
+    {
+      "sample_id": "2579",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0011893510818481445,
+        "custom_fasttext_core_fasttext_score": 0.0006301999092102051
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 663
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "2579_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "What do you see happening in this image?\n[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "The image captures a dynamic scene of three cross-country skiers in action on a snowy trail. The skiers, dressed in vibrant blue and orange jackets, are in the midst of their stride, their ski poles digging into the snow as they propel forward. The trail they're on is flanked by trees on both sides, their branches heavy with snow, creating a picturesque winter landscape. In the distance, a wooden signpost stands sentinel, adding a touch of rustic charm to the scene. The image is taken from a low angle, making the skiers appear larger and more imposing against the backdrop of the snow-covered trail and trees."
+        }
+      ]
+    },
+    {
+      "sample_id": "931",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 9.894371032714844e-06,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1651
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "931_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "What is the man in the image wearing?\n[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "The man in the image is wearing a suit."
+        },
+        {
+          "role": "human",
+          "content": "What is the man in the image doing?"
+        },
+        {
+          "role": "gpt",
+          "content": "The man in the image is talking on his cell phone, possibly laughing while having a conversation."
+        },
+        {
+          "role": "human",
+          "content": "What is the color of the man's shirt?"
+        },
+        {
+          "role": "gpt",
+          "content": "The man is wearing a white shirt."
+        },
+        {
+          "role": "human",
+          "content": "Is the man sitting or standing while talking on his cell phone?"
+        },
+        {
+          "role": "gpt",
+          "content": "The man is standing while talking on his cell phone."
+        },
+        {
+          "role": "human",
+          "content": "Can you describe how the man looks and what this might say about his professional life?"
+        },
+        {
+          "role": "gpt",
+          "content": "The man in the image appears to be well-dressed in a suit and a white shirt, suggesting that he may work in a corporate or professional setting. His attire indicates that he likely holds a position that requires a formal dress code, or he is attending an event or engagement where such attire is appropriate.\n\nThe fact that he is talking on his cell phone and laughing during the conversation might imply that he is engaging in a casual or pleasant conversation with a friend, family member, or colleague. It could also mean that he is discussing work-related matters in an informal manner or talking to a client or business partner with whom he has a friendly relationship. \n\nOverall, the man's appearance and actions can be seen as a representation of the modern professional who balances work and personal life through effective communication and personal connections. His well-groomed and professional attire may reflect his commitment to maintaining a positive image in his career, while his relaxed facial expression and laughter during the phone conversation suggest that he can also enjoy lighthearted moments and maintain genuine connections with others."
+        }
+      ]
+    },
+    {
+      "sample_id": "20166",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0005623698234558105,
+        "custom_fasttext_core_fasttext_score": 4.601478576660156e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 824
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "20166_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "What are the key elements in this picture?\n[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "The image captures a dynamic moment on a tennis court. In the foreground, a female tennis player, dressed in a blue tank top and white skirt, is in the midst of a powerful forehand swing. Her yellow tennis racket is poised to strike the ball, which is not visible in the image. \n\nIn the background, another female tennis player can be seen. She is wearing a purple dress and a white visor, adding a splash of color to the scene. \n\nThe court itself is a vibrant blue, contrasting with the green wall in the background. Prominently displayed on this wall is the Emirates US Open Series logo, indicating the high-profile nature of the match being played. \n\nThe image is a snapshot of intense competition and athleticism, set against the backdrop of a professional tennis match."
+        }
+      ]
+    }
+  ]
+}

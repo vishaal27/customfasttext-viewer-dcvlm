@@ -1,0 +1,1325 @@
+{
+  "tar": "000000.tar",
+  "samples": [
+    {
+      "sample_id": "025270267",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0013730525970458984,
+        "custom_fasttext_core_fasttext_score": 0.00035369396209716797
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 5985
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "text",
+          "content": "Public Utility District, Del Oro seek fix for Donner Lake"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "As delays continue for Donner Lake Water Company, the Truckee Donner Public Utility District is moving forward with plans to acquire Donner Lake's water system and present a financial proposal to area residents."
+        },
+        {
+          "index": 2,
+          "type": "text",
+          "content": "\"I think we need to do everything possible to expedite the Truckee Donner Public Utility District's ability to take over the system,\" said Loretta Lynch, president of the California Public Utility Commission, in a meeting Sept. 7."
+        },
+        {
+          "index": 3,
+          "type": "text",
+          "content": "\"That said, it's also important for Donner Lake to explore all possible options for providing the best service to its customers in the most efficient way possible, including transferring this water company to Truckee Donner Public Utility District.\""
+        },
+        {
+          "index": 4,
+          "type": "text",
+          "content": "---"
+        },
+        {
+          "index": 5,
+          "type": "text",
+          "content": "---"
+        },
+        {
+          "index": 6,
+          "type": "text",
+          "content": "Peter Holzmeister, general manager of the Truckee Donner Public Utility District (TDPUD), met with a consultant Wednesday, Oct. 11 to determine how much time will remain before the assessment district is complete."
+        },
+        {
+          "index": 7,
+          "type": "text",
+          "content": "The assessment district is the financial cost associated with acquiring the water system at Donner Lake and rebuilding the existing infrastructure. It is separate from water rates, which cover the cost of operation and maintenance."
+        },
+        {
+          "index": 8,
+          "type": "text",
+          "content": "---"
+        },
+        {
+          "index": 9,
+          "type": "text",
+          "content": "---"
+        },
+        {
+          "index": 10,
+          "type": "text",
+          "content": "When the assessment district is complete, the TDPUD will hold a special ballot where residents and businesses at Donner Lake can assess the price for having TDPUD acquire the water system. A simple majority will determine whether or not Donner Lake residents desire the TDPUD to continue efforts to acquire the water system."
+        },
+        {
+          "index": 11,
+          "type": "text",
+          "content": "\"In the long run I think we may be presenting a very similar cost to Donner Lake residents [compared to the cost levied by Donner Lake Water Company],\" said Holzmeister."
+        },
+        {
+          "index": 12,
+          "type": "text",
+          "content": "\"So far what [Bob Fortino] has proposed is part of the fix \u2013 replacing corroded pipelines and tanks. TDPUD will go in there, and in a short period of time, replace everything.\""
+        },
+        {
+          "index": 13,
+          "type": "text",
+          "content": "In a letter to area residents, Donner Lake Water Company alleged that TDPUD desires the water rights for Donner Lake to solve Truckee's existing water shortage, which may in turn impose on the service for water customers at Donner Lake."
+        },
+        {
+          "index": 14,
+          "type": "text",
+          "content": "\"Given Truckee's existing water shortage and long-term water needs, we understand TDPUD's interest in acquiring the Donner lake water system,\" wrote Donner Lake Water Company President Bob Fortino. \"But a transfer of those rights to Truckee may not be in the best interest of Donner Lake residents and may itself raise environmental issues that prevent TDPUD from promptly resolving\u2026 water problems.\""
+        },
+        {
+          "index": 15,
+          "type": "text",
+          "content": "But Holzmeister asserts that Fortino's letter contains two inaccurate statements."
+        },
+        {
+          "index": 16,
+          "type": "text",
+          "content": "\"It would be legally impossible to use water from Donner Lake to supply other areas,\" he said. \"The water rights are limited, and in fact Bob Fortino's water rights are limited to a portion of Donner Lake.\""
+        },
+        {
+          "index": 17,
+          "type": "text",
+          "content": "According to Dean Evans, Director of Public Utility Commission's Water Division, Donner Lake Water Company possesses water rights to only 900 acre-feet of Donner Lake."
+        },
+        {
+          "index": 18,
+          "type": "text",
+          "content": "The second statement Holzmeister feels is inaccurate is the assertion that TDPUD would run out of water if Truckee had \"a series of maximum day events (days when there was maximum water usage).\""
+        },
+        {
+          "index": 19,
+          "type": "text",
+          "content": "\"We did have a series of maximum day water usages and never ran out of water,\" Holzmeister said."
+        },
+        {
+          "index": 20,
+          "type": "text",
+          "content": "However, to insure that TDPUD has continued water supply for its existing customers the company will be drilling new test holes for water supply this fall. The company approved the proposal by Nimbus Engineering to do the test holes in its meeting Wednesday, Oct. 4."
+        },
+        {
+          "index": 21,
+          "type": "text",
+          "content": "\"We have hired a consultant to locate better water well sites in Martis Valley. We know there is lots of water out there in the Truckee basin\u2026 we just need to find the right places to drill,\" Holzmeister said."
+        },
+        {
+          "index": 22,
+          "type": "text",
+          "content": "The TDPUD board also approved several action items slated for Donner Lake."
+        },
+        {
+          "index": 23,
+          "type": "text",
+          "content": "\u2014 The board authorized staff to file the proposed Negative Declaration for replacing pipes, storage tanks and plans for a water treatment facility at Donner Lake. The board also authorized staff to file the Environmental Initial Study with the Office of the Nevada County Clerk."
+        },
+        {
+          "index": 24,
+          "type": "text",
+          "content": "\u2014 The board au..."
+        },
+        {
+          "index": 33,
+          "type": "image",
+          "content": "025270267_33.jpg"
+        },
+        {
+          "index": 34,
+          "type": "image",
+          "content": "025270267_34.jpg"
+        },
+        {
+          "index": 42,
+          "type": "image",
+          "content": "025270267_42.jpg"
+        },
+        {
+          "index": 44,
+          "type": "image",
+          "content": "025270267_44.jpg"
+        }
+      ]
+    },
+    {
+      "sample_id": "014120106",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 7.855892181396484e-05,
+        "custom_fasttext_core_fasttext_score": 6.914138793945312e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 3729
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "text",
+          "content": "What's Next\nis a weekly bookish event hosted by Icey Books that helps bloggers/readers decide on their next book to read. If this sounds like something your interested in, then head over to Icey Books and sign-up!\n\n\nHey Guys,\nHappy Thursday!\nI hope everyone is having a wonderful week so far? Check out What's Next in my Reading Pile and if you can help me out by voting on What Next to read, you'd be a BIG help!"
+        },
+        {
+          "index": 1,
+          "type": "image",
+          "content": "014120106_1.jpg"
+        },
+        {
+          "index": 2,
+          "type": "text",
+          "content": "The X-Men meets Ocean's Eleven in this edge-of-your-seat sci-fi adventure about a band of \"super\" criminals.\n\n\n\n\n\nWhen the MK virus swept across the planet, a vaccine was created to stop the epidemic, but it came with some unexpected side effects. A small percentage of the population developed superhero-like powers. Seventeen-year-old Ciere Giba has the handy ability to change her appearance at will. She's what's known as an illusionist...She's also a thief.\n\nAfter a robbery goes awry, Ciere must team up with a group of fellow super-powered criminals on another job that most would consider too reckless. The formula for the vaccine that gave them their abilities was supposedly destroyed years ago. But what if it wasn't?\n\nThe lines between good and bad, us and them, and freedom and entrapment are blurred as Ciere and the rest of her crew become embroiled in a deadly race against the government that could cost them their lives."
+        },
+        {
+          "index": 3,
+          "type": "image",
+          "content": "014120106_3.jpg"
+        },
+        {
+          "index": 4,
+          "type": "text",
+          "content": "In a stunning reimagining of history, debut author Caroline Tung Richmond weaves an incredible story of secrets and honor in a world where Hitler won World War II.\n\nIt's been nearly 80 years since the Allies lost WWII in a crushing defeat against Hitler's genetically engineered super soldiers. America has been carved up by the victors, and 16-year-old Zara lives a life of oppression in the Eastern America Territories. Under the iron rule of the Nazis, the government strives to maintain a master race, controlling everything from jobs to genetics. Despite her mixed heritage and hopeless social standing, Zara dreams of the free America she's only read about in banned books. A revolution is growing, and a rogue rebel group is plotting a deadly coup. Zara might hold the key to taking down the F\u00fchrer for good, but it also might be the very thing that destroys her. Because what she has to offer the rebels is something she's spent her entire life hiding, under threat of immediate execution by the Nazis.\n\nIn this action-packed, heart-stopping novel of a terrifying reality that could have been, Zara must decide just how far she'll go for freedom."
+        },
+        {
+          "index": 5,
+          "type": "image",
+          "content": "014120106_5.jpg"
+        },
+        {
+          "index": 6,
+          "type": "text",
+          "content": "The Girl From The Well"
+        },
+        {
+          "index": 7,
+          "type": "text",
+          "content": "Rin Chupeco"
+        },
+        {
+          "index": 8,
+          "type": "text",
+          "content": "Published: August 5th, 2014"
+        },
+        {
+          "index": 9,
+          "type": "text",
+          "content": "Genres: YA, Horror, Paranormal"
+        },
+        {
+          "index": 10,
+          "type": "text",
+          "content": "You may think me biased, being murdered myself. But my state of being has nothing to do with the curiosity toward my own species, if we can be called such. We do not go gentle, as your poet encourages, into that good night.\n\nA dead girl walks the streets.\n\nShe hunts murderers. Child killers, much like the man who threw her body down a well three hundred years ago.\n\nAnd when a strange boy bearing stranger tattoos moves into the neighborhood so, she discovers, does something else. And soon both will be drawn into the world of eerie doll rituals and dark Shinto exorcisms that will take them from American suburbia to the remote valleys and shrines of Aomori, Japan.\n\nBecause the boy has a terrifying secret - one that would just kill to get out.\n\nThe Girl from the Well is A YA Horror novel pitched as \"Dexter\" meets \"The Grudge\", based on a well-loved Japanese ghost story."
+        },
+        {
+          "index": 11,
+          "type": "text",
+          "content": "S"
+        },
+        {
+          "index": 12,
+          "type": "text",
+          "content": "o, what'cha think of my top 3 choices of the week? If you can help me out, leave a comment voting on which book should come first."
+        },
+        {
+          "index": 13,
+          "type": "text",
+          "content": "Don't forget to link me up to your What's Next or weekly memo and I'll come visit you! :-)"
+        }
+      ]
+    },
+    {
+      "sample_id": "032610448",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00022298097610473633,
+        "custom_fasttext_core_fasttext_score": 0.00041800737380981445
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 2869
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "text",
+          "content": "Q2-12 was a great time to buy."
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "The next 12 months will also be good time to buy I think."
+        },
+        {
+          "index": 2,
+          "type": "text",
+          "content": "California is the bottom of house appreciation this year. Leaders are Las Vegas, Phoenix and Tampa. It smells like 2004-2005. Maybe it's time to buy LV and PHX"
+        },
+        {
+          "index": 3,
+          "type": "text",
+          "content": "\"And at 1.4 percent, San Francisco ranked second to last in terms of year-over-year gains in value across the county, outperforming San Diego and Los Angeles which both recorded gains of 1.3 percent.\""
+        },
+        {
+          "index": 4,
+          "type": "text",
+          "content": "Bay area home prices are in bubble territory. Any economic challenge, and prices would tumble by at least 20-30%. Its already down by 10%. Sell now if you are considering to leave."
+        },
+        {
+          "index": 5,
+          "type": "text",
+          "content": "Are you waiting to buy when it drops 20-30%? Economy is slowing."
+        },
+        {
+          "index": 6,
+          "type": "text",
+          "content": "May be depending on the rent vs buy situation at that time. TBH there are many places with similar relative job opportunities and 5x cheaper houses. With so much gap between Bay Area and others it a matter of time that the pressure will break things apart."
+        },
+        {
+          "index": 7,
+          "type": "text",
+          "content": "For example, Austin"
+        },
+        {
+          "index": 8,
+          "type": "image",
+          "content": "032610448_8.jpg"
+        },
+        {
+          "index": 9,
+          "type": "text",
+          "content": "@manch Listen up"
+        },
+        {
+          "index": 10,
+          "type": "image",
+          "content": "032610448_10.jpg"
+        },
+        {
+          "index": 11,
+          "type": "text",
+          "content": "Persuade your wife to open her eyes and welcome new opportunities elsewhere."
+        },
+        {
+          "index": 12,
+          "type": "text",
+          "content": "You want her to divorce me?"
+        },
+        {
+          "index": 13,
+          "type": "image",
+          "content": "032610448_13.jpg"
+        },
+        {
+          "index": 14,
+          "type": "text",
+          "content": "You never know. They may be s blessing in disguise."
+        },
+        {
+          "index": 15,
+          "type": "text",
+          "content": "Talking about yourself or @manch"
+        },
+        {
+          "index": 16,
+          "type": "image",
+          "content": "032610448_16.jpg"
+        },
+        {
+          "index": 17,
+          "type": "text",
+          "content": "In a hot market, even garbage homes sell like hot cakes. Market is no longer as hot as two years ago is the consensus it seems."
+        },
+        {
+          "index": 18,
+          "type": "text",
+          "content": "I don't know the San Jose zip codes, but\u2026"
+        },
+        {
+          "index": 19,
+          "type": "text",
+          "content": "\u2026there's no way that this 1190 sqft house could appraise over $2m. It's not even a big lot.\n27 days escrow. Cash or 50% down? IMO, someone overpaid. Most closed sales tell a different story."
+        },
+        {
+          "index": 20,
+          "type": "text",
+          "content": "Is Cupertino MVHS neighborhood"
+        },
+        {
+          "index": 21,
+          "type": "image",
+          "content": "032610448_21.jpg"
+        },
+        {
+          "index": 22,
+          "type": "text",
+          "content": "Do you think you sold it for the same price as what this would have fetched in Feb of this year? Or Feb 2018?"
+        },
+        {
+          "index": 23,
+          "type": "text",
+          "content": "If I may ask, since I don't see any txn where you bought it in recent past and then flipped, was this a joint venture with the owner?"
+        },
+        {
+          "index": 24,
+          "type": "text",
+          "content": "so is mine, and a lot of other listings\u2026"
+        },
+        {
+          "index": 25,
+          "type": "text",
+          "content": "Anyway, I see now that the neighbor (same model/ size) in original condition sold for 1.8m, so it starts to make sense. I don't know that particular neighborhood, I will admit it."
+        },
+        {
+          "index": 26,
+          "type": "text",
+          "content": "It could also be that the smaller houses find more demand and price gets pushed up."
+        },
+        {
+          "index": 27,
+          "type": "text",
+          "content": "The following 2 are also MVHS:"
+        },
+        {
+          "index": 28,
+          "type": "text",
+          "content": "https://www.redfin.com/CA/Cupertino/10330-Tula-Ln-95014/home/1754955\nremodeled, 3060 sqft, listed $3m, yesterday price cut to $2.9m."
+        },
+        {
+          "index": 29,
+          "type": "text",
+          "content": "And there was a 3700 sqft house\u2026 had been listed for $3.2m, closed recently for $2.85m:\nhttps://www.redfin.com/CA/Cupertino/20945-Hanford-Dr-95014/home/1216270"
+        },
+        {
+          "index": 30,
+          "type": "text",
+          "content": "Check the listing history: even after an aggressive 300k (!) price drop, they could not get full price."
+        },
+        {
+          "index": 31,
+          "type": "text",
+          "content": "Land price = $300 x 9133 = $2.734M"
+        },
+        {
+          "index": 32,
+          "type": "text",
+          "content": "Land price = $300 x 6155 = $1.847M"
+        },
+        {
+          "index": 33,
+          "type": "text",
+          "content": "awesome\u2026 I will forward a deep link to your comment to my lowballers\u2026 depending on which source to believe, my lot is over 10k sqft, or 9800 sqft\u2026 house is remodeled\u2026 should have no problem fetching $3m then"
+        },
+        {
+          "index": 34,
+          "type": "text",
+          "content": "I'm sending you a PM"
+        }
+      ]
+    },
+    {
+      "sample_id": "022720089",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 5.4836273193359375e-06,
+        "custom_fasttext_core_fasttext_score": 4.1604042053222656e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1944
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "text",
+          "content": "Are you looking for a luxury tanning experience? Kingston Tanning Shop can provide you with an experience you will want to keep coming back for with the state-of-the-art equipment and professional tanning consultants."
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "Kingston is home to top of the range tanning beds; Megasun700 is a powerhouse sunbed that is fitted with SmartSunlight tubes to provide an optimal tan! The bed is also fitted with shoulder and facial tanners to provide a complete tan with an option to turn these off. Tailor your tanning session with 3 tanning settings; Basic, Mediterranean & Caribbean."
+        },
+        {
+          "index": 2,
+          "type": "text",
+          "content": "Another laydown tanning bed the store has to offer is the Megasun 6900; An elegant and ergonomic design is combined with patented \"Intellisun\" technology and a simple user interface to provide an absolutely invigorating and rejuvenating tanning experience.  The bed is fitted with specialist P2 tubes which work to stimulate Vitamin D. The bed is also fitted with high end LED's that boost and activate collagen to renew skin's elasticity."
+        },
+        {
+          "index": 3,
+          "type": "text",
+          "content": "The store has a stand-up tanning bed that offers an all-over tan with 48 body lamps, 3 face tanners and 2 shoulder tanners, this is a favourite at The Tanning Shop. The bed is designed with comfort in mind while experience your luxury tan!"
+        },
+        {
+          "index": 4,
+          "type": "text",
+          "content": "Tanning consultants are professionally trained to ensure responsible tanning. They can recommend each individual customer; equipment to use, session lengths and when to increase session lengths determined by skin type and tanning preferences."
+        },
+        {
+          "index": 5,
+          "type": "image",
+          "content": "022720089_5.jpg"
+        },
+        {
+          "index": 6,
+          "type": "text",
+          "content": "Have you seen the range of lotions Kingston has to offer? A selection of Accelerators, Bronzers & Intensifiers. These lotions come in sachets and bottles; tanning consultants can advise the best lotion for your skin type to ensure optimum tanning results. It's important to remember, using a lotion can enhance tanning results by 60%."
+        },
+        {
+          "index": 7,
+          "type": "text",
+          "content": "A luxury experience from entering to leaving Kingston Tanning Shop"
+        },
+        {
+          "index": 8,
+          "type": "text",
+          "content": "What are you waiting for?"
+        },
+        {
+          "index": 9,
+          "type": "text",
+          "content": "Happy Tanning!"
+        }
+      ]
+    },
+    {
+      "sample_id": "014890412",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.001683950424194336,
+        "custom_fasttext_core_fasttext_score": 9.250640869140625e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 720
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "text",
+          "content": "The Popular Social Christian Party (Spanish: Partido Popular Social Cristiano - PPSC), was a Nicaraguan political party. It was an offshoot of the Social Christian Party formed in the late 1970s when Manolo Morales led schism from the PSC.[1]"
+        },
+        {
+          "index": 1,
+          "type": "image",
+          "content": "014890412_1.jpg"
+        },
+        {
+          "index": 2,
+          "type": "text",
+          "content": "The party supported the FSLN against the Somoza regime, but after Somoza's fall from power they ran against the Sandinistas. The PPSC advocated for mixed economy rather than the fully socialist vision of the FSLN.[1]"
+        },
+        {
+          "index": 3,
+          "type": "text",
+          "content": "The PPSC won 6 seats (out of 90) in the 1984 Legislative elections and 3 seats (out of 110) seats in the 1990 elections. In 1992 the PPSC and the Democratic Party of National Confidence (PDCN) formed the Christian Democratic Union (UDC)."
+        },
+        {
+          "index": 4,
+          "type": "text",
+          "content": "References"
+        },
+        {
+          "index": 5,
+          "type": "text",
+          "content": "Edit"
+        }
+      ]
+    },
+    {
+      "sample_id": "032610232",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.001531362533569336,
+        "custom_fasttext_core_fasttext_score": 0.0010867118835449219
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 870
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "032610232_0.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "I was born in Tucum\u00e1n, Argentina, a city known as \"the garden of the Republic,\" because of its vast natural beauty. That land left a mark on me with its greenness, its silence and its light. I grew up among the mountains, surrounded by yungas, between the leafiness of the jungle and the dryness of the valleys."
+        },
+        {
+          "index": 2,
+          "type": "text",
+          "content": "It was almost without noticing it that the geography of those scenarios started to leave its fingerprints in my subjectivity, shaping my sight."
+        },
+        {
+          "index": 3,
+          "type": "text",
+          "content": "Today, in the distance, the memories of my hometown emerge as flashes that guide my steps."
+        },
+        {
+          "index": 4,
+          "type": "text",
+          "content": "These photographs, part of a project titled The Garden, were taken in Buenos Aires's Botanical Garden, as an attempt to find that light and greenness again. By doing so, I realized that in the end it is always about the same inner landscape that I take with me wherever I go."
+        },
+        {
+          "index": 5,
+          "type": "text",
+          "content": "\u2014 Karina Azaretzky, Buenos Aires, Argentina"
+        },
+        {
+          "index": 6,
+          "type": "image",
+          "content": "032610232_6.jpg"
+        },
+        {
+          "index": 8,
+          "type": "image",
+          "content": "032610232_8.jpg"
+        }
+      ]
+    },
+    {
+      "sample_id": "000170300",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00021630525588989258,
+        "custom_fasttext_core_fasttext_score": 0.0001361370086669922
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 3307
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "text",
+          "content": "Red Fox Hotel, HITEC City, Hyderabad"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "Red Fox Hotel, HITEC City, Hyderabad, Hyderabad"
+        },
+        {
+          "index": 2,
+          "type": "text",
+          "content": "Plot No. 2, HITEC City\n\n,"
+        },
+        {
+          "index": 3,
+          "type": "text",
+          "content": "Hyderabad\n\n,"
+        },
+        {
+          "index": 4,
+          "type": "text",
+          "content": "Andhra Pradesh\n\n,"
+        },
+        {
+          "index": 5,
+          "type": "text",
+          "content": "500081\n\n,"
+        },
+        {
+          "index": 6,
+          "type": "text",
+          "content": "India"
+        },
+        {
+          "index": 7,
+          "type": "text",
+          "content": ",\n\n800-491-6126"
+        },
+        {
+          "index": 8,
+          "type": "text",
+          "content": "3-star hotel with restaurant, near Mindspace IT Park"
+        },
+        {
+          "index": 9,
+          "type": "text",
+          "content": "Free WiFi and free parking"
+        },
+        {
+          "index": 10,
+          "type": "text",
+          "content": "Main amenities"
+        },
+        {
+          "index": 11,
+          "type": "text",
+          "content": "121 guestrooms\nRestaurant and bar/lounge\n24-hour health club\nBusiness center\n24-hour front desk\nAir conditioning\nDaily housekeeping\nFront desk safe\nLaundry service\nMeeting room\nFree newspapers in the lobby\nLuggage storage"
+        },
+        {
+          "index": 12,
+          "type": "text",
+          "content": "Free WiFi and free parking"
+        },
+        {
+          "index": 13,
+          "type": "text",
+          "content": "For families"
+        },
+        {
+          "index": 14,
+          "type": "text",
+          "content": "Rollaway/extra beds (surcharge)\nRefrigerator\nPrivate bathroom\nDaily housekeeping\nLaundry facilities\nCoffee/tea maker"
+        },
+        {
+          "index": 15,
+          "type": "text",
+          "content": "What's around"
+        },
+        {
+          "index": 16,
+          "type": "text",
+          "content": "In HITEC City\nMindspace IT Park (0.5 mi / 0.8 km)\nInorbit Mall (1.1 mi / 1.7 km)\nShilparamam Cultural Village (0.6 mi / 1 km)\nCyber Towers (0.7 mi / 1.1 km)\nSohrabji Godrej Green Business Centre (1.3 mi / 2.2 km)"
+        },
+        {
+          "index": 17,
+          "type": "text",
+          "content": "TripAdvisor Traveller Rating: 4.5"
+        },
+        {
+          "index": 18,
+          "type": "image",
+          "content": "000170300_18.jpg"
+        },
+        {
+          "index": 19,
+          "type": "text",
+          "content": "Red Fox Hotel, HITEC City, Hyderabad, Hyderabad"
+        },
+        {
+          "index": 20,
+          "type": "text",
+          "content": "Hotel Info: 866-539-8117"
+        },
+        {
+          "index": 21,
+          "type": "text",
+          "content": "from $38"
+        },
+        {
+          "index": 22,
+          "type": "text",
+          "content": "Deluxe Room\nStandard Room\nSuperior Room\nExecutive Suite\nStandard Room\nSuperior Room\nBusiness Room\nExecutive Suite"
+        },
+        {
+          "index": 23,
+          "type": "text",
+          "content": "Key facts"
+        },
+        {
+          "index": 24,
+          "type": "text",
+          "content": "Hotel size"
+        },
+        {
+          "index": 25,
+          "type": "text",
+          "content": "This hotel has 121 rooms\nThis hotel is arranged over 11 floors"
+        },
+        {
+          "index": 26,
+          "type": "text",
+          "content": "Arriving/leaving"
+        },
+        {
+          "index": 27,
+          "type": "text",
+          "content": "Check-in time 2 PM-5:30 AM\nCheck-out time is noon"
+        },
+        {
+          "index": 28,
+          "type": "text",
+          "content": "To register at this property, guests who are Indian citizens must provide a valid photo identity card issued by the Government of India; guests who are foreign nationals must present a valid passport and visa.\nTaxes are subject to change based on Goods and Services Tax (GST) implementation. For more details, please contact the property using the information on the reservation confirmation received after booking."
+        },
+        {
+          "index": 29,
+          "type": "text",
+          "content": "Required at check in"
+        },
+        {
+          "index": 30,
+          "type": "text",
+          "content": "Credit card or cash deposit required\n\n\nGovernment-issued photo ID required\n\n\nMinimum check-in age is 18"
+        },
+        {
+          "index": 31,
+          "type": "text",
+          "content": "Travelling with others"
+        },
+        {
+          "index": 32,
+          "type": "text",
+          "content": "Children"
+        },
+        {
+          "index": 33,
+          "type": "text",
+          "content": "Pets"
+        },
+        {
+          "index": 34,
+          "type": "text",
+          "content": "Internet"
+        },
+        {
+          "index": 35,
+          "type": "text",
+          "content": "Free WiFi in public areas\n\n\nFree WiFi in rooms"
+        },
+        {
+          "index": 36,
+          "type": "text",
+          "content": "Transportation"
+        },
+        {
+          "index": 37,
+          "type": "text",
+          "content": "Parking"
+        },
+        {
+          "index": 38,
+          "type": "text",
+          "content": "Check location"
+        },
+        {
+          "index": 39,
+          "type": "text",
+          "content": "In the hotel"
+        },
+        {
+          "index": 40,
+          "type": "text",
+          "content": "Food and drink"
+        },
+        {
+          "index": 41,
+          "type": "text",
+          "content": "Restaurant\nBar/lounge\nRoom service (during limited hours)"
+        },
+        {
+          "index": 42,
+          "type": "text",
+          "content": "Working away"
+        },
+        {
+          "index": 43,
+          "type": "text",
+          "content": "Business center\nConference space size (feet) - 13993\nConference space size (meters) - 1300\nOne meeting room"
+        },
+        {
+          "index": 44,
+          "type": "text",
+          "content": "Services"
+        },
+        {
+          "index": 45,
+          "type": "text",
+          "content": "24-hour front desk\nTours/ticket assistance\nDry cleaning/laundry service\nLaundry facilities\nFree newspapers in lobby\nLuggage storage"
+        },
+        {
+          "index": 46,
+          "type": "text",
+          "content": "Facilities"
+        },
+        {
+          "index": 47,
+          "type": "text",
+          "content": "Number of buildings/towers - 1\nYear Built 2011\nSafe-deposit box at front desk"
+        },
+        {
+          "index": 48,
+          "type": "text",
+          "content": "In the room"
+        },
+        {
+          "index": 49,
+          "type": "text",
+          "content": "Home comforts"
+        },
+        {
+          "index": 50,
+          "type": "text",
+          "content": "In-room climate control (air conditioning)\nAir conditioning\nCoffee/tea maker"
+        },
+        {
+          "index": 51,
+          "type": "text",
+          "content": "Freshen up"
+        },
+        {
+          "index": 52,
+          "type": "text",
+          "content": "Private bathroom\nShower only\nHair dryer (on request)"
+        },
+        {
+          "index": 53,
+          "type": "text",
+          "content": "Be entertained"
+        },
+        {
+          "index": 54,
+          "type": "text",
+          "content": "32-inch LCD TV\nCable TV channels"
+        },
+        {
+          "index": 55,
+          "type": "text",
+          "content": "Food and drink"
+        },
+        {
+          "index": 56,
+          "type": "text",
+          "content": "Refrigerator\nFree bottled water"
+        },
+        {
+          "index": 57,
+          "type": "text",
+          "content": "Also popular with travelers from the USA"
+        },
+        {
+          "index": 58,
+          "type": "text",
+          "content": "Dining"
+        },
+        {
+          "index": 59,
+          "type": "text",
+          "content": "Clever Fox Cafe - This caf\u00e9 serves breakfast, lunch, and dinner. Guests can enjoy drinks at the bar."
+        },
+        {
+          "index": 60,
+          "type": "text",
+          "content": "Red Fox Hotel, HITEC City, Hyderabad, Hyderabad's small print"
+        },
+        {
+          "index": 61,
+          "type": "text",
+          "content": "Also known as"
+        },
+        {
+          "index": 62,
+          "type": "text",
+          "content": "Hotel Red Fox Hyderabad\nHyderabad Red Fox Hotel\nRed Fox Hotel Hyderabad\nRed Fox Hyderabad\nRed Fox Hotel HITEC City Hyderabad\nRed Fox HITEC City Hyderabad"
+        },
+        {
+          "index": 63,
+          "type": "text",
+          "content": "Policies"
+        },
+        {
+          "index": 64,
+          "type": "text",
+          "content": "Only registered guests are allowed in the guestrooms."
+        },
+        {
+          "index": 65,
+          "type": "text",
+          "content": "Optional extras"
+        },
+        {
+          "index": 66,
+          "type": "text",
+          "content": "Rollaway beds are available for INR 1000 per night"
+        },
+        {
+          "index": 67,
+          "type": "text",
+          "content": "We have included all charges provided to us by this hotel. However, charges can vary, for example, based on length of stay or the room you book."
+        },
+        {
+          "index": 68,
+          "type": "text",
+          "content": "Is the description of this hotel not correct? Tell us"
+        }
+      ]
+    },
+    {
+      "sample_id": "025270666",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.02011197805404663,
+        "custom_fasttext_core_fasttext_score": 0.0018916726112365723
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 2655
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "text",
+          "content": "When Esther Wambui's body was discovered packed in an unmarked suitcase, the Directorate of Criminal Investigations (DCI) began an investigation. Her husband is now being treated as a person of interest in the killing, which is being investigated by the DCI."
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "Her husband, Simon Ngigi, 23, told detectives that he always escorted his wife to her place of employment in the morning and that he would pick her up at the Total petrol station on Thika Road in the late afternoon."
+        },
+        {
+          "index": 2,
+          "type": "text",
+          "content": "Mr Ngigi, on the other hand, did not appear to be looking for her at her place of employment when she left the area at 8.30 p.m. on Sunday, January 16, according to surveillance footage. Detectives also questioned him about why he didn't contact the authorities as soon as he became aware that she had vanished from his sight."
+        },
+        {
+          "index": 3,
+          "type": "image",
+          "content": "025270666_3.jpg"
+        },
+        {
+          "index": 4,
+          "type": "text",
+          "content": "Her co-workers, who talked to Nation Africa, claimed that Mr Ngigi was a jealous lover and that the dead was often having difficulties with men. He refuted the charges and stated that they have not had a disagreement since they were married more than six months ago."
+        },
+        {
+          "index": 5,
+          "type": "text",
+          "content": "In an interview with the media house, one of her co-workers revealed that Tuseme tu Bobo (Wambui) was dealing with personal troubles, which made her husband uncomfortable. The co-worker did not want to be identified for fear of being called as a witness."
+        },
+        {
+          "index": 6,
+          "type": "image",
+          "content": "025270666_6.jpg"
+        },
+        {
+          "index": 7,
+          "type": "text",
+          "content": "Source:"
+        },
+        {
+          "index": 8,
+          "type": "text",
+          "content": "https://nation.africa/kenya/news/identity-of-woman-s-body-found-in-suitcase-in-ruiru-unmasked-3688930"
+        },
+        {
+          "index": 9,
+          "type": "text",
+          "content": "Content created and supplied by: WeTalkMedia (via Opera News )"
+        },
+        {
+          "index": 10,
+          "type": "text",
+          "content": "Opera News is a free to use platform and the views and opinions expressed herein are solely those of the author and do not represent, reflect or express the views of Opera News. Any/all written content and images displayed are provided by the blogger/author, appear herein as submitted by the blogger/author and are unedited by Opera News. Opera News does not consent to nor does it condone the posting of any content that violates the rights (including the copyrights) of any third party, nor content that may malign, inter alia, any religion, ethnic group, organization, gender, company, or individual. Opera News furthermore does not condone the use of our platform for the purposes encouraging/endorsing hate speech, violation of human rights and/or utterances of a defamatory nature. If the content contained herein violates any of your rights, including those of copyright, and/or violates any the above mentioned factors, you are requested to immediately notify us using via the following email address operanews-external(at)opera.com and/or report the article using the available reporting functionality built into our Platform See More"
+        }
+      ]
+    },
+    {
+      "sample_id": "001280359",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 3.4928321838378906e-05,
+        "custom_fasttext_core_fasttext_score": 1.2755393981933594e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 6712
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "text",
+          "content": "d-Link DSL-3782 Default Password Login, instructions RouterReset The D-Link DSL - 3782 router has iphone ios needs vpn Gigabit WiFi, manuals and Reset.squidman for Macs After launching your proxy server, cCProxy is simple and iphone ios needs vpn has a free version for Windows computers. You can try. CCProxy is pretty Proxy What To Do Download and install a proxy server on your computer.simply press iphone ios needs vpn the respective WPS buttons on each devices to instantly establish a secure connection to a new device."
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "Iphone ios needs vpn"
+        },
+        {
+          "index": 2,
+          "type": "text",
+          "content": "D-Link DSL-3782 VPN connection issue - TalkTalk Community.\n\nso it is important to learn the process to configure Proxy servers for PS4. Once users iphone ios needs vpn follow these easy steps then there wouldnt be any problem at all To set up a proxy server for PS4 the steps to be followed are 1.or save them to iphone ios needs vpn your device for offline playback. You can show photos on the living room TV while a family member watches a movie on their computer. You can stream media files to multiple devices without interruption,"
+        },
+        {
+          "index": 4,
+          "type": "text",
+          "content": "i'm just here to let you know that, nothing iphone ios needs vpn ever worked. Which described a very simple four-step process that only took a couple of minutes and basically completely uncapped my PSN download speeds. I finally landed on this potential vpn passthrough windows 10 fix from Redditor TheTigerbite,"
+        },
+        {
+          "index": 6,
+          "type": "text",
+          "content": "ICQ: Jabber: Check your IP/DNS: m OpenVPN Service: m Mirrors: vip72.org m ia DO NOT try to use another websites! Your personal VPN provider V.I.P. OpenVPN. DoubleVPN Service Proxy/Socks Service We have a large quantity of online socks and proxy servers - at all times."
+        },
+        {
+          "index": 7,
+          "type": "text",
+          "content": "IPSec-. , , IPSec-. : IPSec-: AH (Authentication Header) / ESP (Encapsulation."
+        },
+        {
+          "index": 8,
+          "type": "text",
+          "content": "Iphone ios needs vpn in India:"
+        },
+        {
+          "index": 9,
+          "type": "text",
+          "content": "if there is an issue the DNS Check Tool will provide more information about the cause of the misconfiguration. I am using Dynamic DNS but DNS Check shows my IP iphone ios needs vpn is not yet Authorized.you can head over to iphone ios needs vpn the. Setting up DNS Proxy Our DNS Proxy requires your Public IP Address to be authorized to access the service. IP Authorization page to configure your access.up to 30 discount for resellers! - This iphone ios needs vpn website is part of m."
+        },
+        {
+          "index": 10,
+          "type": "image",
+          "content": "001280359_10.jpg"
+        },
+        {
+          "index": 11,
+          "type": "text",
+          "content": "automatically the IP address of the PC will be shown. Then type ipconfig/all in the command prompt screen and press enter. B. Note down the IP address because it super vpn mac \u4e0b\u8f7d iphone ios needs vpn will be used later. By doing this the command prompt screen will open."
+        },
+        {
+          "index": 12,
+          "type": "text",
+          "content": "Environmental factors may adversely affect wireless signal range. Wireless range and speed rates are D-Link relative performance measurements based on the wireless range and speed rates of a standard Wireless G product from D-Link. Maximum throughput based on D-Link 802.11ac devices.\n\nICQ: E -mail: only for our customers Socks Service: m Your personal VPN provider V.I.P. OpenVPN. DoubleVPN Service The same price for all our servers! DoubleVPN at price of SingleVPN - Hispeed connections without any traffic limits! - Portable VPN is free on all plans."
+        },
+        {
+          "index": 13,
+          "type": "image",
+          "content": "001280359_13.jpg"
+        },
+        {
+          "index": 14,
+          "type": "image",
+          "content": "001280359_14.jpg"
+        },
+        {
+          "index": 15,
+          "type": "text",
+          "content": "iP Security),, iP-. IPsec,,. IPsec (.)you will need a US PlayStation Network (PSN)) account. Once done, go iphone ios needs vpn to m/psn/ and create your account. Click 'Next' to test the connection. If you don't have one yet, then restart your PS4 device Please Note: To install US applications on your. PS4,plans for 1 and 3 years with free OpenVPN as bonus! Anonymous VPN Service Access through protected https protocol \"All you need to iphone ios needs vpn do for access is to register and pay! News VIP72 celebrates 12th birthday ) Happy New Year 2018!"
+        },
+        {
+          "index": 16,
+          "type": "text",
+          "content": "Pics - Iphone ios needs vpn:"
+        },
+        {
+          "index": 17,
+          "type": "image",
+          "content": "001280359_17.jpg"
+        },
+        {
+          "index": 18,
+          "type": "image",
+          "content": "001280359_18.jpg"
+        },
+        {
+          "index": 19,
+          "type": "text",
+          "content": "registered after '05 november 2014 00:00'. Customers, special promo plans already available Socks Client has been iphone ios needs vpn updated Update is high priority and affect GEO database We offer new prices for all accounts, which registered till that date will be able to use old prices 01.2010 All our customers having paid socks account,lAN1, ).,.. LAN2 (,)this, in turn, uptime basically means the iphone ios needs vpn n..."
+        },
+        {
+          "index": 22,
+          "type": "image",
+          "content": "001280359_22.jpg"
+        },
+        {
+          "index": 24,
+          "type": "image",
+          "content": "001280359_24.jpg"
+        },
+        {
+          "index": 27,
+          "type": "image",
+          "content": "001280359_27.jpg"
+        }
+      ]
+    },
+    {
+      "sample_id": "013920187",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00017184019088745117,
+        "custom_fasttext_core_fasttext_score": 1.7762184143066406e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1809
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "text",
+          "content": "Compare:"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "Amazon Fire Phone"
+        },
+        {
+          "index": 2,
+          "type": "text",
+          "content": "vs"
+        },
+        {
+          "index": 3,
+          "type": "text",
+          "content": "Samsung Galaxy Tab S"
+        },
+        {
+          "index": 4,
+          "type": "text",
+          "content": "Compare the Amazon Fire Phone and Samsung Galaxy Tab S below. We pit the Amazon Fire Phone vs Samsung Galaxy Tab S so that you can see which device matches your needs. Compare specs, features, reviews, pricing, manufacturer, display, color, camera, battery life, plans available, and more to see which is better for you."
+        },
+        {
+          "index": 5,
+          "type": "text",
+          "content": "Remove"
+        },
+        {
+          "index": 6,
+          "type": "image",
+          "content": "013920187_6.jpg"
+        },
+        {
+          "index": 7,
+          "type": "text",
+          "content": "Remove"
+        },
+        {
+          "index": 8,
+          "type": "image",
+          "content": "013920187_8.jpg"
+        },
+        {
+          "index": 9,
+          "type": "text",
+          "content": "Amazon Fire Phone"
+        },
+        {
+          "index": 10,
+          "type": "text",
+          "content": "Samsung Galaxy Tab S"
+        },
+        {
+          "index": 11,
+          "type": "text",
+          "content": "Overview"
+        },
+        {
+          "index": 12,
+          "type": "text",
+          "content": "The Amazon Fire Phone is Amazon's first ever smartphone. This phone has a 4.7 inch HD resolution screen made of Go..."
+        },
+        {
+          "index": 13,
+          "type": "text",
+          "content": "Learn more \u00bb"
+        },
+        {
+          "index": 14,
+          "type": "text",
+          "content": "The Samsung Galaxy Tab S is an Android tablet built with a 10.5-inch Super AMOLED display. From within its surface, the..."
+        },
+        {
+          "index": 15,
+          "type": "text",
+          "content": "Learn more \u00bb"
+        },
+        {
+          "index": 16,
+          "type": "text",
+          "content": "General"
+        },
+        {
+          "index": 17,
+          "type": "text",
+          "content": "Operating System:\n\nAndroid\n\nDevice Type:\n\nSmartphone\n\nPhone Form:\n\nOpen-Faced\n\nPhone Manufacturer:\n\nAmazon\n\nTechnology:\n\nGSM"
+        },
+        {
+          "index": 18,
+          "type": "text",
+          "content": "Operating System:\n\nAndroid\n\nDevice Type:\n\nTablet\n\nPhone Form:\n\n0\n\nPhone Manufacturer:\n\nSamsung\n\nTechnology:\n\n0"
+        },
+        {
+          "index": 19,
+          "type": "text",
+          "content": "Physical"
+        },
+        {
+          "index": 20,
+          "type": "text",
+          "content": "Height:\n\n5.50 Inches\n\nThickness:\n\n0.35 Inches\n\nWeight:\n\n5.64 Ounces\n\nKeyboard:\n\nTouch Only"
+        },
+        {
+          "index": 21,
+          "type": "text",
+          "content": "Height:\n\n9.74 Inches\n\nThickness:\n\n0.26 Inches\n\nWeight:\n\n16.48 Ounces\n\nKeyboard:\n\nTouch Only"
+        },
+        {
+          "index": 22,
+          "type": "text",
+          "content": "Display Size"
+        },
+        {
+          "index": 23,
+          "type": "text",
+          "content": "Display Size:\n\n4.70 Inches\n\nTouchscreen Size:\n\n4.70 Inches"
+        },
+        {
+          "index": 24,
+          "type": "text",
+          "content": "Display Size:\n\n0.00 Inches\n\nTouchscreen Size:\n\n10.50 Inches"
+        },
+        {
+          "index": 25,
+          "type": "text",
+          "content": "Audio/Video"
+        },
+        {
+          "index": 26,
+          "type": "text",
+          "content": "Front Camera MP:\n\n2.10 Megapixels\n\nHearing Aid Compatible:\n\nM4/T4\n\nRear Camera MP:\n\n13.00 Megapixels\n\nVideo:\n\nHD"
+        },
+        {
+          "index": 27,
+          "type": "text",
+          "content": "Front Camera MP:\n\n2.00 Megapixels\n\nHearing Aid Compatible:\n\nNone\n\nRear Camera MP:\n\n8.00 Megapixels\n\nVideo:\n\nArray"
+        },
+        {
+          "index": 28,
+          "type": "text",
+          "content": "Battery"
+        },
+        {
+          "index": 29,
+          "type": "text",
+          "content": "Standby Hours:\n\n285 Hours\n\nTalk Time:\n\n1,320 Minutes\n\nBattery Type:\n\n0 mAh"
+        },
+        {
+          "index": 30,
+          "type": "text",
+          "content": "Standby Hours:\n\nTalk Time:\n\n0 Minutes\n\nBattery Type:\n\n7900 mAh"
+        },
+        {
+          "index": 31,
+          "type": "text",
+          "content": "Memory"
+        },
+        {
+          "index": 32,
+          "type": "text",
+          "content": "Expandable Memory:\n\n0.00 GB\n\nInternal Memory:\n\n32.00 GB"
+        },
+        {
+          "index": 33,
+          "type": "text",
+          "content": "Expandable Memory:\n\n128.00 GB\n\nInternal Memory:\n\n16.00 GB"
+        },
+        {
+          "index": 34,
+          "type": "text",
+          "content": "Showing plans for Samsung Galaxy Tab S"
+        }
+      ]
+    }
+  ]
+}

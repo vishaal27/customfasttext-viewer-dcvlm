@@ -1,0 +1,273 @@
+{
+  "tar": "000000.tar",
+  "samples": [
+    {
+      "sample_id": "5237",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0002219080924987793,
+        "custom_fasttext_core_fasttext_score": 0.00016957521438598633
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1340
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Describe a new 6th sense that humans may develop. It can be unrealistic but it should be creative. Your answer should be 4 paragraphs long."
+        },
+        {
+          "role": "gpt",
+          "content": "Chronosense is the ability to perceive and manipulate time. It allows humans to sense the past, present, and future events and outcomes, as well as to alter the flow and direction of time. Chronosense can be used for various purposes, such as learning from history, predicting the future, changing the course of events, and experiencing different timelines.\n\nChronosense is a rare and powerful gift that only a few humans possess. It is believed to be a result of a genetic mutation or a divine intervention. Chronosense can be activated by various triggers, such as emotions, dreams, visions, or meditation. Chronosense can also be enhanced by certain objects, such as clocks, calendars, or crystals.\n\nChronosense has its advantages and disadvantages. On one hand, it can provide insight, wisdom, and creativity. On the other hand, it can cause confusion, madness, and paradoxes. Chronosense can also have ethical and moral implications, as it can affect the lives of others and the fate of the world.\n\nChronosense is a new 6th sense that humans may develop that explores the nature and mystery of time. It is a fascinating and dangerous ability that challenges the perception of reality and destiny."
+        }
+      ]
+    },
+    {
+      "sample_id": "8846",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0002815127372741699,
+        "custom_fasttext_core_fasttext_score": 0.0050067901611328125
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 662
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "gpt",
+          "content": "Mike is a chatbot connected to one's personal calendar that helps people remember to call their mom."
+        },
+        {
+          "role": "human",
+          "content": "Mike, when am I supposed to call my mom next?"
+        },
+        {
+          "role": "gpt",
+          "content": "Your calendar says you were set to have a call with her yesterday. Did you call your mom yesterday?"
+        },
+        {
+          "role": "human",
+          "content": "I completely forgot! I've been so caught up with work."
+        },
+        {
+          "role": "gpt",
+          "content": "Your mom would love to hear from you. Why don't you give her a call today?"
+        },
+        {
+          "role": "human",
+          "content": "You\u2019re right. I'll set a reminder on my phone to make sure I don't forget."
+        },
+        {
+          "role": "gpt",
+          "content": "That's a great idea. It's important to stay connected with our loved ones."
+        },
+        {
+          "role": "human",
+          "content": "Absolutely! I miss talking to her. I'll make it a point to catch up and share some updates with her. It's been too long."
+        },
+        {
+          "role": "gpt",
+          "content": "You will make her day!"
+        }
+      ]
+    },
+    {
+      "sample_id": "430",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00020867586135864258,
+        "custom_fasttext_core_fasttext_score": 0.0006082057952880859
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1296
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "What is the difference between a panster and a plotter? Is one better than the other? I am writing a blog post on it, but for right now I just wasnt some brief tips so I can research further. For now, just a couple of paragraphs is fine, I just need something to get me going."
+        },
+        {
+          "role": "gpt",
+          "content": "A panster writes \"by the seat of their pants\". They start with a general idea, or maybe even just a character, and just let the story go where their imagination goes. Stephen King, Diana Gabaldon, and George R.R. Martin are great examples of pansters.  A plotter is a writer who outlines the story before they write a word of it. The most famous plotters are J.K. Rowling and James Patterson. Then, there are authors who combine a bit of both, like Agatha Christie. \n\nAs far as what is best, it really depends on both the writer and the story. A panster may write an entire first draft without outlining. A plotter usually outlines everything first - settings, characters, scenes - and then starts writing. The drawback to pantsing is the writer might box themselves into a corner and need to re-write. The drawback to plotting is that as the story continues, the characters begin driving the story and tweaks need to be made. Genre is also a consideration, as it is much easier to pants science fiction than a mystery."
+        }
+      ]
+    },
+    {
+      "sample_id": "1541",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 1.3947486877441406e-05,
+        "custom_fasttext_core_fasttext_score": 0.0002003312110900879
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 2853
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "I\u2019m going to New Zealand and I want some unusual things to do while on holiday. I know about the main stuff, and I want some good places to show off on Instagram."
+        },
+        {
+          "role": "gpt",
+          "content": "Here is a list of unusual places to visit in the North Island of New Zealand where you can take some impressive photos:\n\n1. Waitomo Glowworm Caves (Waitomo, Waikato): Unique cave system where you can go tubing, abseiling, and ziplining under the bioluminescence of glowworms. A mix of adventure and nature, the glowworm caves are unlike anywhere else on the North Island!\n\n2. Velocity Valley (Rotorua, Bay of Plenty): Experience the thrill of racing in a monorail capsule on an undulating course. These pedal-powered capsules are finished in shiny chrome and are both unique and unusual.\n\n3. Toothbrush Fence (Te Pahu, Waikato): Interesting, if a little gross, you can visit a fence decorated with used toothbrushes, including ones from famous personalities such as a past Prime Minister and Flight of the Conchords stars. New Zealand has a tradition of adorning fences with collections of things - but this is certainly something else.\n\n4. Claphams National Clock Museum (Whangarei, Northland): If you have time in Northland, the Clock Museum offers access to the largest clock collection in the southern hemisphere. The collection includes unique and rare clocks and is located conveniently near good restaurants, too.\n\n5. Zealong Tea Estate (Gordonton, Hamilton, Waikato): The only tea plantation in New Zealand, Zealong offers the chance to sit and watch the tea grow and enjoy a refreshing beverage. The Estate also offers high tea and various refreshments in a picturesque setting.\n\n6. Stonehenge Aotearoa (Ahiaruhe, Wairarapa, Wellington): See a replica of Stonehenge and learn about ancient astronomical techniques at New Zealand's only open-air observatory.\n\n7. Tongariro National Trout Centre (Turangi, Waikato): Discover a center dedicated to trout fishing, featuring a museum, freshwater aquarium, kids' fishing pond, and blue duck conservation center. Taupo is famous for its trout fly fishing, and this is an unusual but interesting part of Turangi.\n\n8. Ohakune Carrot Adventure Park (Ohakune, Manawatu-Whanganui): Playing on New Zealand\u2019s habit of making outsized fruit and vegetables, you can stand next to a giant carrot and explore a vegetable-themed playground in Ohakune, the self-proclaimed carrot capital of the world.\n\n9. Whanganui Journey (Taumarunui to Pipiriki, Manawatu-Whanganui): Experience a canoe journey along the Whanganui River, known as the only river in the world with the status of a living entity. You can\u2019t take a selfie with a river anywhere else in the world - definitely unusual!\n\n10. Hobbiton Movie Set (Matamata, Waikato): While the set itself is not unusual, you can take the opportunity to knock on a Hobbit\u2019s door, and take pictures in the pub."
+        }
+      ]
+    },
+    {
+      "sample_id": "2905",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 138
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Write a haiku that can also be used as a macaroni and cheese recipe."
+        },
+        {
+          "role": "gpt",
+          "content": "Boil the water first\nAdd pasta, seven minutes\nStir the cheese and milk"
+        }
+      ]
+    },
+    {
+      "sample_id": "3239",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0005948543548583984,
+        "custom_fasttext_core_fasttext_score": 1.5735626220703125e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 308
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "What would the tone of these song lyrics be classified as? Tone Categories: joyful, empathetic, nostalgic, soulful\n\n\"Take me away (Take me away)\nA secret place (A secret place)\nA sweet escape (A sweet escape)\nTake me away (Take me away)\nTake me away (Take me away)\nTo better days (To better days)\""
+        },
+        {
+          "role": "gpt",
+          "content": "Nostalgic"
+        }
+      ]
+    },
+    {
+      "sample_id": "1543",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0002461075782775879,
+        "custom_fasttext_core_fasttext_score": 4.172325134277344e-06
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1033
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "What is the concept of 'Duchenne smiles' and 'non-Duchenne smiles'?"
+        },
+        {
+          "role": "gpt",
+          "content": "In the field of psychology, smiles have been classified into two types - Duchenne and non-Duchenne smiles, named after Guillaume Duchenne, a 19th-century French neurologist. This distinction has interesting implications in the context of deception and lying. A Duchenne smile is considered a genuine smile. It involves both the zygomatic major muscle, which pulls up the corners of the mouth, and the orbicularis oculi muscle, causing the eyes to 'crinkle' or 'twinkle'. Duchenne smiles are often associated with genuine, spontaneous expressions of positive emotion and are difficult to fake because the orbicularis oculi is not typically under conscious control. In contrast, a non-Duchenne smile, also known as a social or polite smile, involves only the zygomatic major muscle. The eyes do not show the characteristic crinkle. These smiles can be easily fabricated, and are therefore often associated with politeness or masking true feelings, including deception."
+        }
+      ]
+    },
+    {
+      "sample_id": "4104",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0015462040901184082,
+        "custom_fasttext_core_fasttext_score": 0.00019997358322143555
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 727
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Make a to-do list of common chores that need to be completed to keep a clean, healthy home. The chores may be listed by required frequency or as tasks to complete throughout the week as a whole. Do not do any additional variations."
+        },
+        {
+          "role": "gpt",
+          "content": "1. Sweep the floors\n2. Mop floors\n3. Dust light fixtures, windows, shelves, furniture, and other items as necessary\n4. Wash dishes nightly or load the dishwasher\n5. Wipe down countertops and other high-traffic surfaces daily\n6. Clean out the microwave, air fryer, toaster oven, or other appliances\n7. Clean and disinfect the restroom including the area around the toilet at least once a week\n8. Wipe down baseboards and walls once a month\n9. Declutter kitchen, bedrooms, and bathroom once a month"
+        }
+      ]
+    },
+    {
+      "sample_id": "4116",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 5.7697296142578125e-05,
+        "custom_fasttext_core_fasttext_score": 0.00010216236114501953
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 975
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "gpt",
+          "content": "Ernest is a chatbot that can help writers."
+        },
+        {
+          "role": "human",
+          "content": "How can I come up with a good summary for my book?"
+        },
+        {
+          "role": "gpt",
+          "content": "Find the main idea, a useful summary of a book or story will distill the source material down to its most important point to inform the reader. Choose the main point you want to get across to your potential readers to gain their interest and use your limited amount of words and sentences wisely to convey it. Take down a few notes to help outline your thoughts in an organized manner."
+        },
+        {
+          "role": "human",
+          "content": "What is a character trait?"
+        },
+        {
+          "role": "gpt",
+          "content": "Character traits are words that describe a character's personality or qualities that make them who they are. In other words, how you would describe the character to someone else."
+        },
+        {
+          "role": "human",
+          "content": "What are some things to consider when determining character traits?"
+        },
+        {
+          "role": "gpt",
+          "content": "A few things you should consider when determining character traits include, Words, what your character says in the story, and what does that tell the reader about them? You should also consider their actions and their feelings."
+        }
+      ]
+    },
+    {
+      "sample_id": "5631",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00011527538299560547,
+        "custom_fasttext_core_fasttext_score": 2.2649765014648438e-06
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 685
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Can you show me how to perform arithmetic on a variable inline with a variable in ahk?"
+        },
+        {
+          "role": "gpt",
+          "content": "Of course, that is relatively straight forward. Consider the following script:\n\nValue = 4\nValueMinusTwo := value - 2\nMsgbox % ValueMinusTwo\n\nThe first line of the script defines Value as an integer. The second line is defining ValueMinusTwo as a variable in function mode - if the colon was not used with the equals then the variable might interpret Value as a string and math functions would not work as expected. \n\nThen it is a simple matter of defining the variable as Value - 2 , which is 2, and this will be stored in the variable ValueMinusTwo. The third line of the script returns 2 as above."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "tar": "000000.tar",
+  "samples": [
+    {
+      "sample_id": "73225",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.001137375831604004,
+        "custom_fasttext_core_fasttext_score": 7.903575897216797e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 2112
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Read the Reddit post below and provide a short TL;DR summarizing the main points:\n\nSUBREDDIT: r/legaladvice\nTITLE: [FL] Insurance Offer Question\nPOST: Hello there Reddit, \n\nI was just hoping to get some opinions on the issue I'm currently dealing with.  A few weeks ago my father was killed while riding his bicycle by a kid in a stolen car. While getting all the post death issues taken care of, we wondered if there would be any liability on the part of the person who had their car stolen. We were told that usually a car being stolen absolves them of any issues, so we didn't think of it again. \n\nCome to last week and my mother is contacted by the insurance of the owner of the stolen car. Turns out the owner of the car left the key in the car, and the car running which is how the kid stole it and this creates a high amount of liability (We read this on the police report he filed for his stolen car). They tell her they feel bad, have talked to corporate, etc and that they want to offer her 100k as it's the most they can pay out. She'll need to sign a document saying if she accepts the money it clears the policy holders of any further liability down the road. \n\nMy mother considered it a blessing and is happy, but it had me wondering. I decided to ask some law friends who told me it is highly unusual for the Insurance company to offer such a high settlement off the bat, they usually low ball. So my question is, why would they offer so much? I was hoping someone out there may have had some experience with this and could shed some light on the situation. \n\nI've already talked to a lawyer in my area and will be setting up an appointment but I just want to make sure there is even a reason to. It's certainly a possibility the insurance is telling the truth, and is indeed being caring and compassionate and just cut away the red tape and offered the max right away. \n\nAny advice, or experience would be greatly appreciated.\nTL;DR:"
+        },
+        {
+          "role": "gpt",
+          "content": "Father was killed by a stolen car, owner of car's insurance is offering high settlement off the bat. Insurance being nice, or low balling what could be much more?"
+        }
+      ]
+    },
+    {
+      "sample_id": "78599",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 5.4001808166503906e-05,
+        "custom_fasttext_core_fasttext_score": 6.556510925292969e-06
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1606
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Create a short summary (TL;DR) of the following Reddit post, focusing on the key points and resolution:\n\nSUBREDDIT: r/relationships\nTITLE: I [18 F] have started corresponding with old family friend [26 M] and have been discussing meeting to have a FWB relationship\nPOST: So a day or two ago, I started chatting with this guy after I liked some of his instagram pics. I definitely knew what I was doing and I was hoping it'd turn out the way it did. He currently isn't home and he is away in the Army, but he will be back in a week or two. When he comes back we plan to meet up and pursue a friends with benefits relationship, no strings attached.\n\nThe only catch to it is how I originally met him. I met him through a very close friend of mine while I stayed at her family's beach house when I was 13 or 14. He was her older cousin's boyfriend and they eventually broke up and he has not had contact with the family since. From what I remember, they were in a serious long term relationship. \n\nMe and him agreed not to tell anyone about the relationship and have no qualms about breaking it off at any point for any number of reasons. I'll admit that the age aspect is a huge thing for me and the reason why I decided to continue to pursue it. I also love the taboo of knowing that he has known me since I was younger. I am just wondering if this is worth it to keep pursuing. We almost fit the half of your age plus seven rule and I really don't think there is any way anyone will find out.\nTL;DR:"
+        },
+        {
+          "role": "gpt",
+          "content": "pursuing close friend's family friend I have known since I was 13-14, not sure if it's worth it/a good idea"
+        }
+      ]
+    },
+    {
+      "sample_id": "44180",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0011932849884033203,
+        "custom_fasttext_core_fasttext_score": 7.462501525878906e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1134
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Summarize the following Reddit post into a brief and concise TL;DR:\n\nSUBREDDIT: r/AskReddit\nTITLE: Question about TSA procedures. A friend of mine is coming from France to Mexico and she's bringing something that might cause trouble.\nPOST: She's an animator and when she moved to france she took her wacom tablet (a 12''x19'' wacom) with her  after a while she saved enough money to buy a better tablet (cintiq) and I asked if I could buy her old one, she's coming to mexico for the holidays but her flight has a connection in USA and she's most likely going through all the TSA procedures, if she brings the tablet, she usually takes it with her as a carry on, it's not that bulky, but it being a large tablet it might get the attention of the TSA officers, or it might not? Will she have a lot of trouble with it when she goes through TSA? What can she do to avoid this. Putting the wacom with the rest of her luggage is not an option.\n\n[Pic if the hueg thing](\nTL;DR:"
+        },
+        {
+          "role": "gpt",
+          "content": "Friend going through USA to get home with a 20'' wacom tablet as a carry on, is it going to be a lot of trouble for her with TSA? What can she do to avoid trouble?"
+        }
+      ]
+    },
+    {
+      "sample_id": "49536",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00013518333435058594,
+        "custom_fasttext_core_fasttext_score": 4.780292510986328e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1799
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Summarize the following Reddit post into a brief and concise TL;DR:\n\nSUBREDDIT: r/relationship_advice\nTITLE: is taking a break ever a good idea?\nPOST: Dear reddit, \n\nMy [32/M]fiance and I [29/F] are in a long distance relationship, and it is difficult for obvious reasons.  In addition to the obvious reasons, we have stressful jobs.  I am doing my residency in family medicine, and this being my last year, my time is pretty much consumed by finding a job and studying for my board exam.  He works for a small engineering firm that takes on big projects and is understaffed, resulting in him working 70-80 hour weeks sometimes.  We also have very different personalities and different ways of dealing with people and situations.  When depressed, I bury myself in netflix and reddit, and I have a tendency to stuff my feelings until I\"m about to explode.  He, on the other hand, becomes more outwardly tempermental, loses his temper, and becomes harsh and overly critical.  Long distance plus stressful work environments plus both of us being depressed = not a good combination.  I was considering suggesting to him that we take an 'unofficial break.'  This would involve us just taking a few weeks up to a month or two to just focus on ourselves and not worry about calling the other or trying to make the other happy.  I feel like I need it, because my depression in the setting of him being tempermental and harsh leads to me resenting him, and I don't want to end up hating him.  We were very good for each other at one point and I believe we still have that potential.  So my question is, is there any benefit to taking a break in a serious relationship?\nTL;DR:"
+        },
+        {
+          "role": "gpt",
+          "content": "Fiance and I in long distance relationship, both depressed.  Our relationship has become a source of stress. Is a break a good idea?"
+        }
+      ]
+    },
+    {
+      "sample_id": "26635",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.002497076988220215,
+        "custom_fasttext_core_fasttext_score": 0.00022453069686889648
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 2131
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Generate a TL;DR for the following Reddit post, capturing the key details and events:\n\nSUBREDDIT: r/tifu\nTITLE: TIFU by plagiarizing on the wrong report\nPOST: Ok, this didn't happen today but some years ago when i was in 8th grade and was still new to the country. My US history had to do a report on some American states, i guess i must not have been listening at the time or i must have forgotten that. I would also like to add that i am a big procrastinator, even till this time. I wait till the last day to start on any thing i have to do and somehow still pull a good grade. The day before the presentations come and i haven't got my presentation started so i go on wikipedia, in hopes that it will give me all the information i need(before wiki was the big bad of the information networks). I get all the information i can get on on Iran, which countries it's near, and the wars. I copy and paste everything that i think is relevant and make the power point all spiffy, the slides flash in and shit, colors everywhere. This was around the time i was taking web design so i designed the shit out of that power point. Come the day of, i start my presentation feeling all good because i made the best presentation. My accent is deep as hell but i suffer through it just to get a good grade, my friends are over there all snickering the whole time, teacher doesn't say anything at all and just waits until i finish. I finish my presentation and i'm waiting for my applause when the teacher comes up front and starts a long tirade that takes up the whole classtime on why plagiarizing is bad and how i didn't even do the right presentation. I got a call home and i learned my lesson, my friends felt bad for me but they told everyone we knew that wasn't in the class at the time so it eventually got to my whole grade year and everyone was always grinning at me the whole week and wouldn't let it go. It was a lesson learned but it taught me how to be smarter in my procrastination.\nTL;DR:"
+        },
+        {
+          "role": "gpt",
+          "content": "Procrastinated on US history report and plagiarized report on wrong country, got chewed out and was an example for all upcoming class years."
+        }
+      ]
+    },
+    {
+      "sample_id": "52065",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00019234418869018555,
+        "custom_fasttext_core_fasttext_score": 3.123283386230469e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1537
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Generate a TL;DR for the following Reddit post, capturing the key details and events:\n\nSUBREDDIT: r/relationships\nTITLE: I(16M) am a socially awkward person who wants to fix this.\nPOST: Hello, I am a socially awkward. I am also extroverted as my zodiac is Leo. I don't believe that the stars' alignment during one's birth sets something in stone about them, but I am a perfect example of the stereotype of a Leo. However, I am also a bit introverted as I can easily entertain myself with things like books, internet, video games and etc. \n\nAnd then there's my social awkwardness. I have severe trouble fitting in with a new group of peers. When left alone with a girl who shows interest in our conversation or a guy with whom I share interests I can easily hold a conversation and get to know them. However, in a group of people I don't know, even if I know some of the people individually, I become awkward. \n\nI know the friends I usually hang out with since kindergarten or first grade, so with them there's no problem. But there is this new group of people I recently got introduced to and I really like them as a group. They treat me nicely, but I'm not sure if they are just nice and I am a boring person, who they dislike, or they actually like me.\n\nHelp me, reddit, how do I overcome my social awkwardness and better fit in with a group of peers.\nTL;DR:"
+        },
+        {
+          "role": "gpt",
+          "content": "I don't have problems when speaking to a single person, with whom I can easily keep up a conversation, but with a new group of people social awkwardness arises. Help me fix it."
+        }
+      ]
+    },
+    {
+      "sample_id": "86106",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0004630088806152344,
+        "custom_fasttext_core_fasttext_score": 0.00020927190780639648
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1350
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Generate a TL;DR for the following Reddit post, capturing the key details and events:\n\nSUBREDDIT: r/relationship_advice\nTITLE: I'm [21/f] and my boyfriend [24/m] doesn't see a future with me. Should I break it off?\nPOST: We've been dating for a little less than a year and my boyfriend is very career oriented and has already decided that he will move far away for his career in the next few years. He mentions it as if it is nothing but it really hurts my feelings because it's a constant reminder that we will part in the future. I have also been feeling that he has put less and less effort into our relationship. I feel dumb for counting but I cannot help but notice that the last several times he told me that he loves me was either during sex or after sex. In the last couple of months, he hasn't even said those words to me at all. I am a words of affirmation person and this lack of verbal love language has made me feel very insecure in the relationship. I have stopped saying I love you to him because I am afraid that he won't say it back.\n\nSometimes I go sleep next to him and cry at night because I know that soon he won't be next to me.\nTL;DR:"
+        },
+        {
+          "role": "gpt",
+          "content": "Boyfriend doesn't see a future with me and has been putting less and less effort in the relationship. Am I just torturing myself by staying in this relationship? Should I break off things now?"
+        }
+      ]
+    },
+    {
+      "sample_id": "57236",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0010756254196166992,
+        "custom_fasttext_core_fasttext_score": 1.7762184143066406e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1044
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Generate a TL;DR for the following Reddit post, capturing the key details and events:\n\nSUBREDDIT: r/relationship_advice\nTITLE: (16/M) Going to girlfriend's birthday party, very nervous\nPOST: Hey guys I've been dating my girlfriend for about a month now, maybe 1 or 2 times per week. Her birthday is coming up this weekend (turning 17) and she invited me. I'm going to meeting all of her friends for the first time and am very nervous. \n\nIt's easy when it's just her and I have all of her attention. However I'm not the best at socializing and am worried about meeting all of her friends. What I don't want to happen is me sitting around feeling awkward while her friends talk to her ( it is her party afterall). \n\nEveryone is also going to drinking alcohol - which is another thing I have basically no experience with. I don't want to act like an idiot when meeting her friends for the first time\nTL;DR:"
+        },
+        {
+          "role": "gpt",
+          "content": "going to girl friend's birthday, meeting all her friends, drinking for the first time, sounds like a nightmare experience please give advice"
+        }
+      ]
+    },
+    {
+      "sample_id": "102003",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0002536177635192871,
+        "custom_fasttext_core_fasttext_score": 8.64267349243164e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1581
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Read the Reddit post below and provide a short TL;DR summarizing the main points:\n\nSUBREDDIT: r/relationships\nTITLE: Exgf told me something and i dont know if its what i think..\nPOST: Ladys need advice,we broke up about 6-7 months ago,about 2 days ago my exgf(F19) and me(M19) were doing some catching up after we got out of our works and i dont remember how we got to the subject of when we were goi g out and told me she had things in her mind but dint want to tell me because she dint know how i would react\n\nI told her she had nothing to worry about and could tell me but told me that if she said it to me she would not talk to me again, it shocked me but i told her that i would not let her no talk to me and after a while talking about other things( meanwhile me insisting on her telling me) the moment came\n\nBefore she left she told me that she would tell me via txt while she left and i was walking the other direction she started walking an the txt arrived and said that she now realises the things she let go i was speechles but relieved and happy with a smile( i was thinking of something else/worse)\n\nI ran and caught up to her on her car and i said that my reaction was not something bad and told me to call her to keep talking about it... while talking after she told me i was thinking of kissing her and asking her if she wanted to give another try...is this like a indirect message of another oportunity or what :/ please help me understand\nTL;DR:"
+        },
+        {
+          "role": "gpt",
+          "content": "broke up 6-7months ago, remain friends, i still care about her, we had a good thing,would like to give us another try"
+        }
+      ]
+    },
+    {
+      "sample_id": "67962",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0002612471580505371,
+        "custom_fasttext_core_fasttext_score": 0.0002662539482116699
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1857
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "After reading the Reddit post, create a concise TL;DR that captures the essence of the story:\n\nSUBREDDIT: r/tifu\nTITLE: TIFU by letting my Fianc\u00e9 go thru my reddit account.\nPOST: Throw away obviously.  So my fianc\u00e9 asks to see my phone.. I think nothing of it.. I have nothing to hide.. or so I thought. \n\nI forget occasionally I'll send a random comment to a girl on gone wild.. saying looking good can't wait for more... something like that. \n\nI've only done it a few times in my time on reddit.. maybe to like 4-5 different  accounts that posted. I don't mean nothing by them.. just want to make the gone wild girls feel appreciated for what they Do. Stupid I know. Probably shouldn't have done it... \n\nWell she's pissed... we're supposed to get married soon.. but she is super pissed.. I never meant to hurt her. I feel horrible. I'm sleeping on the couch tonight.. I keep telling her the truth that it literally means nothing. . And I don't know why I do it... and to be honest I don't.. something was just like you should Comment on that... \n\nShe's the world to me.. and I don't know what to do.. I hope we can smooth this over..  I know I did wrong... but I wasn't trying to hurt feelings. . She's keeps saying it's over and such.. (Which she does a lot when we fight which isn't often but she's always threatens). I feel like an ass.. I am an ass.. \n\nI'm typing this on mobile while she's sleeping.  But I fucked up.. I hope everything will work out.. it's gotta.. \n\nToo much bad shit as been happening in the last 3 weeks.. this is the last thing anyone in the family would want to see... the wedding is supposed to be a happy time.. \n\nThing is these comments were from months ago.. and I don't even know why I did it. Just stupidity.\nTL;DR:"
+        },
+        {
+          "role": "gpt",
+          "content": "Fianc\u00e9 saw my reddit, I've made inappropriate comments on a select few gonewild posts, in the shitter now."
+        }
+      ]
+    }
+  ]
+}

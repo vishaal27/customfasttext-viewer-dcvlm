@@ -1,0 +1,533 @@
+{
+  "tar": "000000.tar",
+  "samples": [
+    {
+      "sample_id": "10176",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.006957292556762695,
+        "custom_fasttext_core_fasttext_score": 0.0005341172218322754
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 2179
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "10176_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nWhat trick is the <ref>skateboarder</ref><box>[[394, 280, 714, 864]]</box> performing?\nAnswer the question with scene graph."
+        },
+        {
+          "role": "gpt",
+          "content": "The <ref>skateboarder</ref><box>[[394, 280, 714, 864]]</box> appears to be performing a handstand on his <ref>skateboard</ref><box>[[458, 238, 603, 412]]</box>, which is an advanced trick. He is upside down, with his hands on the <pred>pavement</pred><box>[[394, 280, 714, 864]]</box><box>[[165, 686, 831, 999]]</box> and his feet in the air, holding the skateboard. This requires significant balance and skill."
+        },
+        {
+          "role": "human",
+          "content": "What safety gear is the <ref>person</ref><box>[[394, 280, 714, 864]]</box> wearing?\nAnswer the question with grounding."
+        },
+        {
+          "role": "gpt",
+          "content": "The <ref>skateboarder</ref><box>[[394, 280, 714, 864]]</box> is equipped with safety gear, including a <ref>helmet</ref><box>[[394, 280, 714, 864]]</box> on his head and what appear to be <ref>knee pads</ref><box>[[394, 280, 714, 864]]</box> on his knees. This equipment is essential for protecting the rider during falls or when performing tricks."
+        },
+        {
+          "role": "human",
+          "content": "What is the <ref>environment</ref> like where the <ref>skateboarder</ref><box>[[394, 280, 714, 864]]</box> is performing?\nAnswer the question with grounding."
+        },
+        {
+          "role": "gpt",
+          "content": "The <ref>skateboarder</ref><box>[[394, 280, 714, 864]]</box> is in an outdoor environment that includes a <ref>fence</ref><box>[[165, 586, 831, 771]]</box> surrounding the area, a <ref>house</ref><box>[[290, 610, 441, 671]]</box> in the background, and some <ref>trees</ref><box>[[567, 597, 589, 638]]</box>. The <ref>sky</ref><box>[[165, 0, 831, 661]]</box> is visible above, indicating it's a clear day. The <ref>pavement</ref><box>[[165, 686, 831, 999]]</box> suggests that this is a skate park designed for skateboarding activities."
+        },
+        {
+          "role": "human",
+          "content": "Is there anything above the <ref>skateboarder</ref><box>[[394, 280, 714, 864]]</box>?\nAnswer the question with scene graph."
+        },
+        {
+          "role": "gpt",
+          "content": "Yes, the <ref>sky</ref><box>[[165, 0, 831, 661]]</box> is <pred>over</pred><box>[[165, 0, 831, 661]]</box><box>[[394, 280, 714, 864]]</box> the <ref>skateboarder</ref><box>[[394, 280, 714, 864]]</box>, and it appears to be dusk or dawn, given the lighting in the image. There's also a small white dot in the sky, which could be a distant star or planet."
+        }
+      ]
+    },
+    {
+      "sample_id": "1323",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0032247304916381836,
+        "custom_fasttext_core_fasttext_score": 0.00021189451217651367
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 2122
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "1323_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nWhat are the <ref>dogs</ref><box>[[115, 601, 488, 805], [346, 411, 593, 580]]</box> doing in the image?\nAnswer the question with scene graph."
+        },
+        {
+          "role": "gpt",
+          "content": "In the image, one <ref>dog</ref><box>[[115, 601, 488, 805]]</box> is <pred>beside</pred><box>[[115, 601, 488, 805]]</box><box>[[188, 505, 713, 653]]</box> the <ref>bench</ref><box>[[188, 505, 713, 653]]</box>, sitting on the brick sidewalk, while the other <ref>dog</ref><box>[[346, 411, 593, 580]]</box> is <pred>lying on</pred><box>[[346, 411, 593, 580]]</box><box>[[188, 505, 713, 653]]</box> the <ref>bench</ref><box>[[188, 505, 713, 653]]</box>. Both dogs appear to be wearing muzzles."
+        },
+        {
+          "role": "human",
+          "content": "Is there anything <pred>on</pred><box>[[188, 505, 713, 653]]</box> the <ref>bench</ref><box>[[188, 505, 713, 653]]</box> besides the <ref>dog</ref><box>[[346, 411, 593, 580]]</box>?\nAnswer the question with scene graph."
+        },
+        {
+          "role": "gpt",
+          "content": "Yes, there is a <ref>bowl</ref><box>[[632, 511, 691, 535]]</box> <pred>on</pred><box>[[632, 511, 691, 535]]</box><box>[[188, 505, 713, 653]]</box> the <ref>bench</ref><box>[[188, 505, 713, 653]]</box>, positioned beside the <ref>dog</ref><box>[[346, 411, 593, 580]]</box> that is lying on the bench."
+        },
+        {
+          "role": "human",
+          "content": "What is the <ref>sky</ref><box>[[163, 124, 999, 249]]</box> like in this image?\nAnswer the question with scene graph."
+        },
+        {
+          "role": "gpt",
+          "content": "The <ref>sky</ref><box>[[163, 124, 999, 249]]</box> in the image appears to be clear and bright, as there are no visible clouds. It is <pred>over</pred><box>[[163, 124, 999, 249]]</box><box>[[0, 124, 999, 416], [0, 213, 999, 553]]</box> the <ref>tree</ref><box>[[0, 124, 999, 416]]</box> and the <ref>fence</ref><box>[[0, 213, 999, 553]]</box>, suggesting a sunny day."
+        },
+        {
+          "role": "human",
+          "content": "What kind of <ref>leash</ref> are the <ref>dogs</ref><box>[[115, 601, 488, 805], [346, 411, 593, 580]]</box> wearing?\nAnswer the question with grounding."
+        },
+        {
+          "role": "gpt",
+          "content": "The image does not provide a clear view of the leashes to determine their specific type. However, both <ref>dogs</ref><box>[[115, 601, 488, 805], [346, 411, 593, 580]]</box> are wearing muzzles, which are visible in the photograph. The leashes are likely attached to the muzzles or collars, but the details are not discernible."
+        }
+      ]
+    },
+    {
+      "sample_id": "6888",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.01670670509338379,
+        "custom_fasttext_core_fasttext_score": 0.001087188720703125
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1956
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "6888_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nCan you describe the position of the <ref>suitcase</ref><box>[[159, 575, 738, 978]]</box> in relation to the <ref>curtain</ref><box>[[123, 0, 873, 953]]</box>?\nAnswer the question with scene graph."
+        },
+        {
+          "role": "gpt",
+          "content": "The <ref>suitcase</ref><box>[[159, 575, 738, 978]]</box> is positioned <pred>on</pred><box>[[159, 575, 738, 978]]</box><box>[[123, 0, 873, 953]]</box> the <ref>floor</ref><box>[[123, 811, 873, 999]]</box> and is <pred>beside</pred><box>[[159, 575, 738, 978]]</box><box>[[123, 0, 873, 953]]</box> the <ref>curtain</ref><box>[[123, 0, 873, 953]]</box>, which hangs down from above."
+        },
+        {
+          "role": "human",
+          "content": "Is there a hat visible in the image?"
+        },
+        {
+          "role": "gpt",
+          "content": "The image does not provide a clear view of a <ref>hat</ref>, and therefore I cannot confirm its presence. If there is a hat, it would not be within the visible frame based on the information provided."
+        },
+        {
+          "role": "human",
+          "content": "What can you tell about the <ref>curtain</ref><box>[[123, 0, 873, 953]]</box>?\nAnswer the question with grounding."
+        },
+        {
+          "role": "gpt",
+          "content": "The <ref>curtain</ref><box>[[123, 0, 873, 953]]</box> in the image appears to be a large piece of fabric that covers most of the background. It extends from the top of the image down to near the <ref>floor</ref><box>[[123, 811, 873, 999]]</box>, suggesting it is quite tall. The color of the curtain seems to match the <ref>suitcase</ref><box>[[159, 575, 738, 978]]</box>, giving the scene a coordinated look."
+        },
+        {
+          "role": "human",
+          "content": "What does the presence of the <ref>suitcase</ref><box>[[159, 575, 738, 978]]</box> suggest about the scene?\nAnswer the question with grounding."
+        },
+        {
+          "role": "gpt",
+          "content": "The presence of the <ref>suitcase</ref><box>[[159, 575, 738, 978]]</box> in the image suggests that someone may be either preparing for a trip or has just returned from one. Suitcases are typically associated with travel, so its placement in the scene could indicate a transitionary moment, such as packing or unpacking. The suitcase's position on the <ref>floor</ref><box>[[123, 811, 873, 999]]</box> also implies that it is ready to be moved or has just been set down."
+        }
+      ]
+    },
+    {
+      "sample_id": "10794",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0077658891677856445,
+        "custom_fasttext_core_fasttext_score": 0.002263486385345459
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1790
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "10794_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nWhat are the <ref>zebras</ref><box>[[351, 413, 905, 797], [365, 491, 686, 812]]</box> doing in the image?\nAnswer the question with grounding."
+        },
+        {
+          "role": "gpt",
+          "content": "The <ref>zebras</ref><box>[[351, 413, 905, 797], [365, 491, 686, 812]]</box> are standing on the <ref>grass</ref><box>[[0, 536, 999, 833]]</box>. They appear to be close to each other, with one zebra slightly behind the other, suggesting a social or familial bond between them."
+        },
+        {
+          "role": "human",
+          "content": "Is there a <ref>giraffe</ref> in the image?\nAnswer the question with grounding."
+        },
+        {
+          "role": "gpt",
+          "content": "No, there is no <ref>giraffe</ref> in the image. The animals present are two <ref>zebras</ref><box>[[351, 413, 905, 797], [365, 491, 686, 812]]</box>, not giraffes."
+        },
+        {
+          "role": "human",
+          "content": "Can you describe the environment where the <ref>zebras</ref><box>[[351, 413, 905, 797], [365, 491, 686, 812]]</box> are?\nAnswer the question with grounding."
+        },
+        {
+          "role": "gpt",
+          "content": "The <ref>zebras</ref><box>[[351, 413, 905, 797], [365, 491, 686, 812]]</box> are in a savannah-like environment, characterized by a vast expanse of <ref>grass</ref><box>[[0, 536, 999, 833]]</box> with some <ref>trees</ref><box>[[0, 165, 999, 569]]</box> in the background. The grass appears to be relatively dry, which is typical of savannahs during certain times of the year. The trees are sparse and do not form a dense canopy, allowing plenty of sunlight to reach the ground."
+        },
+        {
+          "role": "human",
+          "content": "How many <ref>trees</ref><box>[[0, 165, 999, 569]]</box> can you see in the background?\nAnswer the question with grounding."
+        },
+        {
+          "role": "gpt",
+          "content": "There is a line of <ref>trees</ref><box>[[0, 165, 999, 569]]</box> visible in the background of the image. They are not individually distinguishable due to the distance and perspective, but they form a continuous stretch along the horizon, creating a natural backdrop for the scene with the <ref>zebras</ref><box>[[351, 413, 905, 797], [365, 491, 686, 812]]</box>."
+        }
+      ]
+    },
+    {
+      "sample_id": "9559",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0042688846588134766,
+        "custom_fasttext_core_fasttext_score": 0.0003598928451538086
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 2175
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "9559_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nWhat can you tell me about the <ref>airplane</ref><box>[[53, 194, 930, 703]]</box> in the image?\nAnswer the question with grounding."
+        },
+        {
+          "role": "gpt",
+          "content": "The <ref>airplane</ref><box>[[53, 194, 930, 703]]</box> in the image is a large, twin-engine airliner. It appears to be slightly tilted to one side, which could indicate that it is in the process of making a turn. The aircraft is captured against a clear <ref>sky</ref><box>[[0, 167, 999, 831]]</box>, and it is flying at a high altitude. The livery on the tail suggests that it belongs to Air Canada."
+        },
+        {
+          "role": "human",
+          "content": "How does the <ref>airplane</ref><box>[[53, 194, 930, 703]]</box> stay aloft in the sky?\nAnswer the question with grounding."
+        },
+        {
+          "role": "gpt",
+          "content": "The <ref>airplane</ref><box>[[53, 194, 930, 703]]</box> stays aloft due to the principles of aerodynamics. The wings are designed to create lift as air flows over and under them. The engines provide the necessary thrust to move the airplane forward, and the shape of the wings causes a pressure difference between the top and bottom surfaces, resulting in an upward force. Additionally, the tilt of the airplane suggests that it is maneuvering, which is controlled by the ailerons, elevators, and rudder, allowing it to change direction and altitude while in flight."
+        },
+        {
+          "role": "human",
+          "content": "Is the weather clear for flying in this image?\nAnswer the question with grounding."
+        },
+        {
+          "role": "gpt",
+          "content": "Yes, the weather appears to be clear for flying in this image. The <ref>sky</ref><box>[[0, 167, 999, 831]]</box> is a bright blue, indicative of a sunny day with good visibility, which are ideal conditions for flying."
+        },
+        {
+          "role": "human",
+          "content": "What is the position of the <ref>airplane</ref><box>[[53, 194, 930, 703]]</box> relative to the <ref>sky</ref><box>[[0, 167, 999, 831]]</box>?\nAnswer the question with scene graph."
+        },
+        {
+          "role": "gpt",
+          "content": "The <ref>airplane</ref><box>[[53, 194, 930, 703]]</box> is positioned <pred>over</pred><box>[[0, 167, 999, 831]]</box><box>[[53, 194, 930, 703]]</box> the <ref>sky</ref><box>[[0, 167, 999, 831]]</box>, occupying a significant portion of the image. It is flying at a high altitude, as evidenced by the large amount of sky surrounding it. The perspective of the photo makes it appear as if the airplane is soaring through the air, with the sky serving as the backdrop."
+        }
+      ]
+    },
+    {
+      "sample_id": "9305",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.003776371479034424,
+        "custom_fasttext_core_fasttext_score": 0.0001475811004638672
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 2085
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "9305_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nWhat is the <ref>cat</ref><box>[[432, 405, 870, 983]]</box> doing in the image?\nAnswer the question with scene graph."
+        },
+        {
+          "role": "gpt",
+          "content": "The <ref>cat</ref><box>[[432, 405, 870, 983]]</box> is <pred>lying on</pred><box>[[432, 405, 870, 983]]</box><box>[[666, 308, 873, 631]]</box> a <ref>person's</ref><box>[[666, 308, 873, 631]]</box> lap, and it appears to be facing towards the <ref>television</ref><box>[[155, 17, 718, 367]]</box>, which suggests that it might be watching TV with its owner."
+        },
+        {
+          "role": "human",
+          "content": "Where is the <ref>television</ref><box>[[155, 17, 718, 367]]</box> located in the room?\nAnswer the question with scene graph."
+        },
+        {
+          "role": "gpt",
+          "content": "The <ref>television</ref><box>[[155, 17, 718, 367]]</box> is <pred>mounted on</pred><box>[[155, 17, 718, 367]]</box><box>[[123, 0, 873, 563]]</box> the <ref>wall</ref><box>[[123, 0, 873, 563]]</box> in the room, positioned at a height that is comfortable for viewing from a seated position."
+        },
+        {
+          "role": "human",
+          "content": "Can you describe the interaction between the <ref>cat</ref><box>[[432, 405, 870, 983]]</box> and the <ref>person</ref><box>[[666, 308, 873, 631]]</box>?\nAnswer the question with scene graph."
+        },
+        {
+          "role": "gpt",
+          "content": "The <ref>cat</ref><box>[[432, 405, 870, 983]]</box> and the <ref>person</ref><box>[[666, 308, 873, 631]]</box> seem to be sharing a relaxed moment together, with the <ref>cat</ref><box>[[432, 405, 870, 983]]</box> <pred>lying comfortably on</pred><box>[[432, 405, 870, 983]]</box><box>[[666, 308, 873, 631]]</box> the <ref>person's</ref><box>[[666, 308, 873, 631]]</box> lap. This indicates a bond of trust and companionship between the pet and its owner, as the cat feels secure enough to rest on the person while they both enjoy watching television."
+        },
+        {
+          "role": "human",
+          "content": "Is there any indication of the time of day in the image?\nAnswer the question with grounding."
+        },
+        {
+          "role": "gpt",
+          "content": "The room appears to be <ref>dimly lit</ref><box>[[123, 0, 873, 563]]</box>, which could suggest that it is either evening or night, or that the room's lighting is simply kept low. The exact time of day cannot be determined from the image alone, but the ambiance suggests a time for relaxation and leisure, which is often associated with the evening hours."
+        }
+      ]
+    },
+    {
+      "sample_id": "8596",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.020577311515808105,
+        "custom_fasttext_core_fasttext_score": 0.008877336978912354
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 2346
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "8596_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nHow many <ref>traffic lights</ref><box>[[201, 315, 251, 408], [3, 494, 56, 595], [227, 560, 245, 587], [285, 562, 301, 589], [593, 311, 644, 402], [408, 311, 458, 402], [173, 561, 187, 587]]</box> are visible in the image, and what is their status?\nAnswer the question with grounding."
+        },
+        {
+          "role": "gpt",
+          "content": "There are seven <ref>traffic lights</ref><box>[[201, 315, 251, 408], [3, 494, 56, 595], [227, 560, 245, 587], [285, 562, 301, 589], [593, 311, 644, 402], [408, 311, 458, 402], [173, 561, 187, 587]]</box> visible in the image. All of them are showing red lights, indicating that traffic in their respective directions is required to stop."
+        },
+        {
+          "role": "human",
+          "content": "What is the <ref>truck</ref><box>[[897, 237, 999, 827]]</box> doing in the image?\nAnswer the question with scene graph."
+        },
+        {
+          "role": "gpt",
+          "content": "The <ref>truck</ref><box>[[897, 237, 999, 827]]</box> appears to be <pred>on</pred><box>[[897, 237, 999, 827]]</box><box>[[0, 650, 999, 835]]</box> the <ref>road</ref><box>[[0, 650, 999, 835]]</box>, and given the context of the red traffic lights, it is likely that the truck is either stopping or has already come to a stop at the intersection."
+        },
+        {
+          "role": "human",
+          "content": "Can you describe the surroundings of the <ref>road</ref><box>[[0, 650, 999, 835]]</box>?\nAnswer the question with grounding."
+        },
+        {
+          "role": "gpt",
+          "content": "The <ref>road</ref><box>[[0, 650, 999, 835]]</box> is lined with various elements. There is a <ref>tree</ref><box>[[0, 488, 944, 677]]</box> area to the left, and a patch of <ref>grass</ref><box>[[468, 636, 941, 702]]</box> is visible on the right side of the road. Above, the <ref>sky</ref><box>[[0, 163, 999, 630]]</box> is overcast, with the light suggesting it might be early morning or late afternoon. There's also a section of <ref>pavement</ref><box>[[0, 669, 140, 749]]</box> on the left side, which could be a sidewalk or a part of the road's shoulder."
+        },
+        {
+          "role": "human",
+          "content": "Is there any <ref>vehicle</ref><box>[[730, 644, 821, 677], [897, 237, 999, 827], [135, 608, 472, 686]]</box> other than trucks in the image?\nAnswer the question with grounding."
+        },
+        {
+          "role": "gpt",
+          "content": "Yes, there is a <ref>car</ref><box>[[730, 644, 821, 677]]</box> visible in the image. It is located on the <ref>road</ref><box>[[0, 650, 999, 835]]</box> towards the bottom right corner of the photograph. The car appears to be a smaller vehicle compared to the <ref>trucks</ref><box>[[897, 237, 999, 827], [135, 608, 472, 686]]</box> and is also likely stopped due to the red traffic lights."
+        }
+      ]
+    },
+    {
+      "sample_id": "5186",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.001844167709350586,
+        "custom_fasttext_core_fasttext_score": 0.00012171268463134766
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 2127
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "5186_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nWhat is the <ref>clock</ref><box>[[612, 274, 663, 370]]</box> doing in the image?\nAnswer the question with scene graph."
+        },
+        {
+          "role": "gpt",
+          "content": "The <ref>grandfather clock</ref><box>[[612, 274, 663, 370]]</box> is <pred>attached to</pred><box>[[612, 274, 663, 370]]</box><box>[[0, 124, 999, 613]]</box> the <ref>wall</ref><box>[[0, 124, 999, 613]]</box>, standing upright and serving as a decorative and functional piece in the room. It appears to be a classic design, often found in traditional settings."
+        },
+        {
+          "role": "human",
+          "content": "Can you describe the <ref>stairs</ref><box>[[0, 463, 999, 874]]</box> and their relation to the <ref>rug</ref><box>[[0, 514, 999, 874]]</box>?\nAnswer the question with scene graph."
+        },
+        {
+          "role": "gpt",
+          "content": "The <ref>stairs</ref><box>[[0, 463, 999, 874]]</box> in the image are <pred>over</pred><box>[[0, 463, 999, 874]]</box><box>[[0, 514, 999, 874]]</box> the <ref>rug</ref><box>[[0, 514, 999, 874]]</box>, which suggests that the rug is laid out on the floor at the base of the stairs. The stairs themselves are made of wood with turned balusters and a handrail, and they lead down to the area where the rug is placed."
+        },
+        {
+          "role": "human",
+          "content": "Is there a <ref>television</ref><box>[[337, 386, 388, 466]]</box> in the room, and where is it located?\nAnswer the question with scene graph."
+        },
+        {
+          "role": "gpt",
+          "content": "Yes, there is a <ref>television</ref><box>[[337, 386, 388, 466]]</box> in the room. It is <pred>in front of</pred><box>[[337, 386, 388, 466]]</box><box>[[462, 411, 524, 536]]</box> a <ref>chair</ref><box>[[462, 411, 524, 536]]</box>, which is placed against the <ref>wall</ref><box>[[0, 124, 999, 613]]</box>. The TV is small and seems to be sitting on a piece of furniture or a shelf."
+        },
+        {
+          "role": "human",
+          "content": "What can you tell me about the <ref>table</ref><box>[[243, 400, 511, 650]]</box> in the image?\nAnswer the question with grounding."
+        },
+        {
+          "role": "gpt",
+          "content": "The <ref>table</ref><box>[[243, 400, 511, 650]]</box> in the image appears to be a wooden desk, which has a traditional design with drawers for storage. It is situated in the room such that it is accessible from the area at the bottom of the <ref>stairs</ref><box>[[0, 463, 999, 874]]</box>. The desk is part of the room's furnishings and contributes to the old-time ambiance of the setting."
+        }
+      ]
+    },
+    {
+      "sample_id": "4279",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0012874603271484375,
+        "custom_fasttext_core_fasttext_score": 8.594989776611328e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 2311
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "4279_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nWhat is the color of the <ref>motorcycle</ref><box>[[288, 210, 999, 778]]</box> and does it have any decorations?\nAnswer the question with grounding."
+        },
+        {
+          "role": "gpt",
+          "content": "The <ref>motorcycle</ref><box>[[288, 210, 999, 778]]</box> is primarily black and white and is adorned with several flags attached to it. These decorations give the motorcycle a distinctive and patriotic appearance."
+        },
+        {
+          "role": "human",
+          "content": "Is the <ref>motorcycle</ref><box>[[288, 210, 999, 778]]</box> parked legally?\nAnswer the question with grounding."
+        },
+        {
+          "role": "gpt",
+          "content": "The <ref>motorcycle</ref><box>[[288, 210, 999, 778]]</box> is parked in a spot that is marked with blue lines and a wheelchair symbol, which indicates that it is a handicapped parking spot. Unless the motorcycle owner has the appropriate permit, it would not be legally parked in this designated space."
+        },
+        {
+          "role": "human",
+          "content": "What types of vehicles can you see in the parking lot besides the <ref>motorcycle</ref><box>[[288, 210, 999, 778]]</box>?\nAnswer the question with grounding."
+        },
+        {
+          "role": "gpt",
+          "content": "In addition to the <ref>motorcycle</ref><box>[[288, 210, 999, 778]]</box>, there are several <ref>cars</ref><box>[[51, 207, 362, 283], [421, 230, 541, 266], [1, 233, 251, 402], [340, 244, 432, 282], [429, 249, 575, 282], [387, 258, 443, 278]]</box> and at least two <ref>trucks</ref><box>[[209, 165, 999, 536], [0, 257, 221, 435]]</box> visible in the parking lot. The vehicles are of various sizes and colors, parked on the <ref>road</ref><box>[[0, 213, 999, 831]]</box> surface of the lot."
+        },
+        {
+          "role": "human",
+          "content": "What is the <ref>motorcycle</ref><box>[[288, 210, 999, 778]]</box> positioned in relation to the <ref>black truck</ref><box>[[209, 165, 999, 536]]</box>?\nAnswer the question with scene graph."
+        },
+        {
+          "role": "gpt",
+          "content": "The <ref>motorcycle</ref><box>[[288, 210, 999, 778]]</box> is positioned <pred>in front of</pred><box>[[288, 210, 999, 778]]</box><box>[[209, 165, 999, 536]]</box> the <ref>black truck</ref><box>[[209, 165, 999, 536]]</box>. It appears that the motorcycle is parked closer to the camera's viewpoint, with the truck in the background."
+        },
+        {
+          "role": "human",
+          "content": "Can you see any traffic signs in the image?\nAnswer the question with grounding."
+        },
+        {
+          "role": "gpt",
+          "content": "Yes, there is a <ref>stop sign</ref><box>[[190, 180, 206, 198]]</box> visible in the image. It is located on the right side of the frame, near the <ref>grass</ref><box>[[206, 177, 536, 269]]</box> area and in front of the <ref>building</ref><box>[[0, 165, 379, 255]]</box>."
+        }
+      ]
+    },
+    {
+      "sample_id": "3357",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0003333091735839844,
+        "custom_fasttext_core_fasttext_score": 1.6689300537109375e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 2060
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "3357_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nWhat is the <ref>pizza</ref><box>[[212, 200, 633, 592]]</box> topped with?\nAnswer the question with grounding."
+        },
+        {
+          "role": "gpt",
+          "content": "The <ref>pizza</ref><box>[[212, 200, 633, 592]]</box> in the image is topped with a generous amount of <ref>tomato sauce</ref> and scattered <ref>olives</ref>. It appears to lack cheese, which is typically a key ingredient on pizzas."
+        },
+        {
+          "role": "human",
+          "content": "Where is the <ref>pizza</ref><box>[[212, 200, 633, 592]]</box> located?\nAnswer the question with scene graph."
+        },
+        {
+          "role": "gpt",
+          "content": "The <ref>pizza</ref><box>[[212, 200, 633, 592]]</box> is located <pred>in</pred><box>[[212, 200, 633, 592]]</box><box>[[124, 136, 999, 874]]</box> a <ref>cardboard pizza box</ref><box>[[124, 136, 999, 874]]</box>, which is <pred>over</pred><box>[[124, 136, 999, 874]]</box><box>[[0, 124, 836, 874]]</box> the <ref>floor</ref><box>[[0, 124, 836, 874]]</box>. The box is partially open, revealing the pizza inside."
+        },
+        {
+          "role": "human",
+          "content": "Is there anything else <pred>beside</pred> the <ref>pizza</ref><box>[[212, 200, 633, 592]]</box>?\nAnswer the question with scene graph."
+        },
+        {
+          "role": "gpt",
+          "content": "Yes, there is a <ref>bottle</ref><box>[[10, 136, 124, 275]]</box> <pred>beside</pred><box>[[10, 136, 124, 275]]</box><box>[[212, 200, 633, 592]]</box> the <ref>pizza</ref><box>[[212, 200, 633, 592]]</box>. The bottle is also <pred>beside</pred><box>[[10, 136, 124, 275]]</box><box>[[124, 136, 999, 874]]</box> the <ref>cardboard box</ref><box>[[124, 136, 999, 874]]</box> and is <pred>on</pred><box>[[10, 136, 124, 275]]</box><box>[[0, 124, 836, 874]]</box> the <ref>floor</ref><box>[[0, 124, 836, 874]]</box>."
+        },
+        {
+          "role": "human",
+          "content": "What kind of <ref>floor</ref><box>[[0, 124, 836, 874]]</box> is the <ref>pizza</ref><box>[[212, 200, 633, 592]]</box> on?\nAnswer the question with scene graph."
+        },
+        {
+          "role": "gpt",
+          "content": "The <ref>floor</ref><box>[[0, 124, 836, 874]]</box> in the image appears to be made of tiles, which are commonly found in kitchens or dining areas. The <ref>cardboard pizza box</ref><box>[[124, 136, 999, 874]]</box> with the <ref>pizza</ref><box>[[212, 200, 633, 592]]</box> inside is <pred>over</pred><box>[[124, 136, 999, 874]]</box><box>[[0, 124, 836, 874]]</box> this tiled floor."
+        }
+      ]
+    }
+  ]
+}

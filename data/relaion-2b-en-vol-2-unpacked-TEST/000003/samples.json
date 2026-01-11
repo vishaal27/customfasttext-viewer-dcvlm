@@ -1,0 +1,235 @@
+{
+  "tar": "000003.tar",
+  "samples": [
+    {
+      "sample_id": "000094213",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 7.891654968261719e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 128
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "000094213.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "Take a Hike! : Family Walks in the Rochester Area by Sue Freeman - In Rochester Ny Shopping"
+        }
+      ]
+    },
+    {
+      "sample_id": "000077541",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 86
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "000077541.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "Super Soft Long Sleeve Lounge Henley"
+        }
+      ]
+    },
+    {
+      "sample_id": "000095355",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0029498934745788574,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "tl",
+        "length_chars": 185
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "000095355.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "2012 Used Mercedes Benz C Class C 250 4dr Sedan C250 Sport Rwd At Maaliki Motors Serving Aurora Denver Co Iid 19172984"
+        }
+      ]
+    },
+    {
+      "sample_id": "000095571",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 112
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "000095571.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "Teenage Mutant Ninja Turtles Donatello 1:4 Scale Action Figure"
+        }
+      ]
+    },
+    {
+      "sample_id": "000091868",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 1.430511474609375e-06,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 146
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "000091868.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "YABER Native 1080P 6500 Lumens Projector - affordable projector for day light viewing"
+        }
+      ]
+    },
+    {
+      "sample_id": "000082670",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 91
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "000082670.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "The Boxer Greeting Card"
+        }
+      ]
+    },
+    {
+      "sample_id": "000091856",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 116
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "000091856.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "Nike 6.0 Zoom Mogan 3 Lunarlon White, Black & Red Shoes"
+        }
+      ]
+    },
+    {
+      "sample_id": "000088616",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 9.78708267211914e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 194
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "000088616.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "Multistrand necklace, pearl strand necklace, multi layer necklace, long layered necklace, layered and long, statement necklace"
+        }
+      ]
+    },
+    {
+      "sample_id": "000080758",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 55
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "000080758.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "matchmaker_quote01"
+        }
+      ]
+    },
+    {
+      "sample_id": "000076203",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 6.67572021484375e-06,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 164
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "000076203.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "The picture represent multiple orange plastic bags filled with leaves at the end of our gardening work."
+        }
+      ]
+    }
+  ]
+}

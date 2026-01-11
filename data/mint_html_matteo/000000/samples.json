@@ -1,0 +1,395 @@
+{
+  "tar": "000000.tar",
+  "samples": [
+    {
+      "sample_id": "000140500",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0003994107246398926,
+        "custom_fasttext_core_fasttext_score": 0.003372371196746826
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 8579
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "text",
+          "content": "Questions from the present. Answers from the past.\n\nIn August of 2013, Canadians become aware that the Canadian military had been secretly building and testing a stealth snowmobile in the Canadian Arctic. Named Loki, after the mythological shape-shifting Norse god, the snowmobile has been in testing for some time with over $620,000 spent on its development to date. This has led many critics to question what they believe is an exorbitant cost.\u00a0 However, government officials have pointed out that the research was part of a larger plan to increase Canada\u2019s military presence in the Arctic, which includes the placement of ships, troops, and armed bases throughout Canada\u2019s North.\n\nThese efforts have largely resulted from the government\u2019s recent increase of focus on Arctic sovereignty. The Arctic has become a more pressing public issue as changing weather patterns shorten winters and open up access to shipping through the Northwest Passage. Experts predict that these changing conditions will lead to industry exploration of the oil and gas pockets that lay throughout the Arctic. These issues make the Arctic a vital economic and territorial issue for the Canadian government. Other nations who share the Arctic also see this possible windfall. Russia, in particular, is a growing concern for the Canadian government. Their publicity stunts, such as planting their flag on the seabed of the North Pole, and their military adventures in Europe have only increased the call for a strong Canadian military presence in the Arctic. For these reasons, the Canadian government argues that the cost of a new stealth snowmobile (among other things) is a necessary expense.\n\nStealth snowmobiles aside, Canada\u2019s military interest in the Arctic predates the current government\u2019s efforts. Many interesting and far-fetched ideas have been put forward in order to secure Canada\u2019s Arctic territory over the decades. For years the Arctic was perceived as a strategic barrier more formidable than either the vast Pacific or turbulent Atlantic oceans. Yet there was always a notion that the North could be used as an approach into the heartland of North America, and military and civilian officials have always sought ways to maintain at least partial control over Canada\u2019s northern approaches. The first attempts at this date back to the early 1920s.\n\nWe can trace Canada\u2019s first explorations of Arctic defence back to a report by the Department of the Interior dated January 1920. In the report many concerns were put forward about American and Danish encroachment into the Canadian North from Alaska and Greenland. The report stipulated that it would be in Canada\u2019s immediate interest to develop her sovereign claim rather than risk an American or Danish takeover. The sub-committee responsible for the report suggested that sovereignty in the borderlands with Alaska could best be maintained by the Royal Canadian Mounted Police (RCMP). After all, the men of the RCMP had already developed a presence in the Yukon during the gold rush years.\n\nThe Danish threat originated from Danish controlled Greenland. The sub-committee noted that the Danes were planning several Arctic expeditions into Canada\u2019s North and recommended that the RCMP expand their geographical role by including Mackenzie territory, and the northern fringes of Hudson Bay. Kenneth C. Eyre of King\u2019s College published his PhD thesis on the subject and has noted that, although the department\u2019s report stressed haste in the implementation of its suggestions, the political situation at the time would not allow it. Eyre stated that, \u201cby the time the Report had been fully considered in the Department and the Cabinet, it was mid-1920 and the summer shipping season was too far advanced for Canada to do anything concrete that year.\u201d Due to the changing weather, one idea called for Canada to borrow an airship from the British government. The airship would be loaded with RCMP constables and a season\u2019s worth of supplies and launched from Scotland for a patrol of the north all the way to the pole. If they encountered any Danish or A..."
+        },
+        {
+          "index": 2,
+          "type": "image",
+          "content": "000140500_2.jpg"
+        }
+      ]
+    },
+    {
+      "sample_id": "000100421",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 9.834766387939453e-05,
+        "custom_fasttext_core_fasttext_score": 0.0007144808769226074
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1173
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "000100421_0.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "Stephen King is a rarity: a great writer.\n\nWhich brings me to his own work.\n\nI read Insomnia first and what a book it is.\n\nPosted by Martin Willoughby on Wednesday, March 09, 2011"
+        },
+        {
+          "index": 2,
+          "type": "text",
+          "content": "It must have been Stephen King day Yesterday, what with my discovery that they are making his Dark Tower Series into a trilogy of films (Dark Tower series - make sure you add that to your list of King books to read).\n\nI love Stephen King and have a growing collection of his work. He is one of my favourites, him and Anne Rice, although there are clear differences between styles.\n\n10 March 2011 at 09:08"
+        },
+        {
+          "index": 3,
+          "type": "text",
+          "content": "Rambling Scribbler said...\n\nI've recently read King's \"On Writing\" as well, and I have to agree with you it really is one of the most intelligible guides to writing I have found.\n\nI second DRC's comment saying that you should read the Dark Tower series, because they are amazing. They're quite long, so it's a commitment, but I found it worth the time.\n\nAlong with news that they're making the series into a movie, turns out he's writing a new book to the DT series too, which is a bit surprising considering it's been a while since he wrote the last one, but exciting nonetheless."
+        }
+      ]
+    },
+    {
+      "sample_id": "000120510",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00016671419143676758,
+        "custom_fasttext_core_fasttext_score": 0.00017517805099487305
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 848
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "text",
+          "content": "Fungi for Christmas!\n\nThe image below is my Christmas card to you all. \u00a0I didn't create it - the image has been doing the rounds on a science website, but it is truly a microbiologist's Christmas card."
+        },
+        {
+          "index": 1,
+          "type": "image",
+          "content": "000120510_1.jpg"
+        },
+        {
+          "index": 2,
+          "type": "text",
+          "content": "For those who are interested, the Petri dish was seeded with the following:\n\nTop: Talaromyces stipitatus; Tree: Aspergillus nidulans; Ornaments: Penicillium marneffei; Trunk: Aspergillus terreus\n\nNot all of these are likely to be found in food - \u00a0T. stipitatus\u00a0was isolated from rotting wood and can produce some interesting enzymes that may have application in the\u00a0agri-food industries, P. maneffei can cause human disease, mainly in HIV patients. \u00a0A. nidulans was probably one of the first fungi I studied as a microbiology undergraduate, and has been very important in the study of recombination, DNA repair and experimental evolution."
+        }
+      ]
+    },
+    {
+      "sample_id": "000090440",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 2.5391578674316406e-05,
+        "custom_fasttext_core_fasttext_score": 8.690357208251953e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 895
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "000090440_0.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "We are leaving for our vacation in the morning.\u00a0 We're headed to Williamsburg, VA and I'm a little excited.\nThis card is for Friday's challenge on The Outlawz.\u00a0 It is for Monochromatic in the Blue color family.\u00a0 This is my first \"Boy\" card and I'm happy with how it turned out.\u00a0 I would've liked to have added some kind of fish element but time got away from me and I didn't have time to run to the sporting goods store to look for something.\u00a0 But, I'm sure this will do.\u00a0 My son or my honey usually critiques my cards before I post them and tells me if they look \"OK\" or not and I asked my son before I told him it is supposed to be Monochromatic and he said, \"It sure does look blue\" Lol.\u00a0 I wish I had some net because I bet that would've looked pretty good behind the picture!\u00a0 Maybe I should've waited and gone to the store. darn it.\nHave a wonderful time crafting and being crafty!"
+        }
+      ]
+    },
+    {
+      "sample_id": "000070586",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.002043783664703369,
+        "custom_fasttext_core_fasttext_score": 0.0002651810646057129
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 994
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "000070586_0.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "It's a lovely condiment.\nSpicy and fragrant.\n\nIt's quite easy to cook, because I used canned chickpeas. Cheating...haha."
+        },
+        {
+          "index": 2,
+          "type": "image",
+          "content": "000070586_2.jpg"
+        },
+        {
+          "index": 3,
+          "type": "text",
+          "content": "Punjabi Chole Masala\nRecipe source: Veg Recipes of India"
+        },
+        {
+          "index": 4,
+          "type": "text",
+          "content": "1 can chickpeas /garbanzo beans\n\nChole Masala Mix *\n1 smallish tej patta ( Indian bay leaf )\n3 peppercorns\n1/2 tsp fennel\n1 dried red chilli\n1/2 tsp cinnamon powder ( not cassia cinnamon )\n\n*Toast until fragrant, let cool and grind until fine.\n\n1. Heat a wok/pan on medium heat with 3 Tbsp oil. Put in grated ginger and cook until it is fragrant.\n2. Add in onions and cook until softened and translucent.\n3. Add in tomatoes and 1/4 tsp salt and cook until the tomato turns mushy and the whole thing looks glossy with oil.\n4. Put in masala mix, chilli powder and garam masala and cook for around 10 seconds.\n5. Pour in the whole can of beans (with liquids). Cook until desired consistency. Add more water and seasoning if needed. **\n\n**I added some sugar because it was a bit too spicy for my husband."
+        },
+        {
+          "index": 5,
+          "type": "image",
+          "content": "000070586_5.jpg"
+        }
+      ]
+    },
+    {
+      "sample_id": "000130070",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00010406970977783203,
+        "custom_fasttext_core_fasttext_score": 0.0005077123641967773
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 728
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "text",
+          "content": "I follow a page on FB called Dom's Kitchen (click Here) which is run by Claire and her little son Dom.\u00a0 They post everyday healthy meals and have even come out with a recipe book which has amazing food ideas.\n\nThere are a few things that I've seen on the page that I totally want to make including cheesecake, meatballs and Sauerkraut. Those are all going to be on my list over the next few days.\u00a0 Everything looks soo good and with the added bonus of them all being good for you why wouldn't I want to make them?!\n\nFirst on my list though Sauerkraut.. go check out the page and add yourself to their Dom's club to get amazing food ideas and recipes like the ones below."
+        },
+        {
+          "index": 1,
+          "type": "image",
+          "content": "000130070_1.jpg"
+        },
+        {
+          "index": 2,
+          "type": "image",
+          "content": "000130070_2.jpg"
+        },
+        {
+          "index": 3,
+          "type": "image",
+          "content": "000130070_3.jpg"
+        },
+        {
+          "index": 4,
+          "type": "text",
+          "content": "Posted by Lateisha Smith at 13:32:00"
+        }
+      ]
+    },
+    {
+      "sample_id": "000090082",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.001229405403137207,
+        "custom_fasttext_core_fasttext_score": 5.9485435485839844e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 2467
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "text",
+          "content": "PROVIDENCE, R.I. (Legal Newsline) \u2013 A former Rhode Island state employee won his latest battle in a negligence case based on an April 4 state Supreme Court opinion; but he still has a war to fight.\n\nThe Supreme Court vacated the Superior Court\u2019s approval of a motion for summary judgment in the case of Stephen F. Limoges v. Nalco Co. et al.\n\nLimoges sued Nalco along with Arden Engineering Constructors LLC, and JMB Mechanical Inc. after he was injured on the job. In his complaint Limoges, who worked as the assistant administrator to facilities and operations, said that a pipe that had bromine in the HVAC system burst and created a dangerous chemical spill. Limoges tried to prevent a leak from going further and was contaminated himself.\n\nHe blamed the defendants for the injuries claiming they were all negligent. JMB motioned for a summary judgment for all three counts that were filed against it, and it was granted. Arden then did the same thing. But the process for that defendant went a little differently.\n\nWhen Arden moved for a summary judgment, the plaintiff was not prepared to provide adequate testimony and evidence. So the judge allowed a two-week recess. Upon the return to court, the plaintiff gave an affidavit from an expert that pointed the blame at Arden for the spill.\n\nThe professional highlighted an incident in 2006 in which Arden replaced the \u201cpiping connecting the chemical feed to the chillers,\u201d the opinion stated. The company was accused of doing it incorrectly.\n\nArden attempted to not only shut down the expert\u2019s testimony and point out that they did not have any proof, but tried to discredit their ability to speak on the case. The Superior Court sided with Arden initially. But the Supreme Court vacated that decision under the notion that the Superior Court erred when it granted the summary of judgment under those terms.\n\n\u201cWe reiterate here that \u2018summary judgment is not the moment for the court to make credibility assessments\u2014 a function that should be reserved for the fact-finder at trial,'\u201d the opinion stated.\n\nWhile Limoges was victorious in this round, he still has to prove his case in the trial."
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "Opposition: Opportunity to Work Act would create confusion, opportunities to sue"
+        },
+        {
+          "index": 2,
+          "type": "image",
+          "content": "000090082_2.jpg"
+        },
+        {
+          "index": 3,
+          "type": "text",
+          "content": "Emerson Electric units lose companies' first asbestos trial; Jury orders $300K to meso victim"
+        },
+        {
+          "index": 4,
+          "type": "text",
+          "content": "Latham & Watkins avoids malicious prosecution claim"
+        },
+        {
+          "index": 5,
+          "type": "image",
+          "content": "000090082_5.jpg"
+        },
+        {
+          "index": 6,
+          "type": "text",
+          "content": "Lawsuit accuses \u2018professional spammers\u2019 of sending nearly 600 unsolicited emails"
+        }
+      ]
+    },
+    {
+      "sample_id": "000150042",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0011963844299316406,
+        "custom_fasttext_core_fasttext_score": 0.0021237730979919434
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1391
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "text",
+          "content": "While in\u00a0Paris go to the Passage du Grand Cerf and find a shop called Lil Weasel if you want to buy yarn - made in\u00a0France of course. Going from the 1st District (or Arrondissement) near The Louvre, the Passage is about a half hour walk to the 2nd District."
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "The Passage du Grand\u00a0Nerf\u00a0was created in 1825, among the first shopping malls. Businesses are on the ground floor, storage areas on the second, and apartments are located on the third floor, very pretty & compact.\n\nMostly yarn and buttons are sold at Lil Weasel. Other shops: eyeglasses, antiques, furniture, clothing, plus a cafe. The Passage has grown in popularity - now boasts 25 shops.\nI found pretty yarn and gave my business to the friendly French woman who also spoke English. We had a lovely time chatting. I also bought these Eiffel Tower buttons and plan to use them on a sweater.\n\nFind Lil Weasel on Facebook here: \u00a0https://www.facebook.com/Lil-Weasel-127579470591966"
+        },
+        {
+          "index": 2,
+          "type": "image",
+          "content": "000150042_2.jpg"
+        },
+        {
+          "index": 3,
+          "type": "text",
+          "content": "The interior of the mall is the width of the street with a glass roof."
+        },
+        {
+          "index": 4,
+          "type": "text",
+          "content": "I bought several skeins - though it seems as if there is too much yarn to possibly choose."
+        },
+        {
+          "index": 5,
+          "type": "image",
+          "content": "000150042_5.jpg"
+        },
+        {
+          "index": 6,
+          "type": "text",
+          "content": "Buy a tote bag in the mall - who doesn't need another bag when you are traveling?"
+        },
+        {
+          "index": 7,
+          "type": "image",
+          "content": "000150042_7.jpg"
+        },
+        {
+          "index": 8,
+          "type": "text",
+          "content": "You can spend all day in The Passage! Then walk back to the 1st District and go to the Air France office to get your Boarding Pass printed the day before your flight. They are\u00a0very friendly."
+        },
+        {
+          "index": 9,
+          "type": "image",
+          "content": "000150042_9.jpg"
+        }
+      ]
+    },
+    {
+      "sample_id": "000070461",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00026684999465942383,
+        "custom_fasttext_core_fasttext_score": 4.792213439941406e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1058
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "text",
+          "content": "Posted by Life-As-Mum Monday, 26 August 2013\n\nEnd of summer!\n\n8/26/2013 | 1 Comment\nSummer i nearly ending, The last week of the summer holidays, the week everyone starts going back home and start getting back into routine! Well atleast some/most of you! I am, i can't wait too get back into routine now. Mia is starting part-time school next week. Looking forward for her going there to be with her friends again!"
+        },
+        {
+          "index": 1,
+          "type": "image",
+          "content": "000070461_1.jpg"
+        },
+        {
+          "index": 2,
+          "type": "image",
+          "content": "000070461_2.jpg"
+        },
+        {
+          "index": 3,
+          "type": "text",
+          "content": "Mia has been in her dads since Friday afternoon, coming back tomorrow afternoon. As it is Bank Holiday today and Iwan was off, we decided to go out to a place called Beddgelert. We are quite lucky living where we are, the views are amazing. Beddgelert is only about a 20 minute drive away from us. I wanted to go somewhere Elliw could run about & be more confident on her feet outside. So i thought, this is the place too go! And to top it off, the weather was gorgeous! Couldn't ask for a better day."
+        },
+        {
+          "index": 4,
+          "type": "image",
+          "content": "000070461_4.jpg"
+        },
+        {
+          "index": 5,
+          "type": "image",
+          "content": "000070461_5.jpg"
+        },
+        {
+          "index": 6,
+          "type": "text",
+          "content": "Sorry about all the pictures, i found my charger for my camera today, so i was excited to using it again ha ha!"
+        },
+        {
+          "index": 7,
+          "type": "image",
+          "content": "000070461_7.jpg"
+        }
+      ]
+    },
+    {
+      "sample_id": "000060440",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0012072920799255371,
+        "custom_fasttext_core_fasttext_score": 4.029273986816406e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1458
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "000060440_0.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "After The Protagonist tainted Maero's tattoo ink (which resulted in a toxic burn on the side of Maero's face,) Jessica gets revenge on the Saints by kidnapping Carlos and having him chained to the trailer hitch of a Brotherhood vehicle and driven face-down throughout Stillwater. The Protagonist then beats the information out of Donnie and locates the truck. The Protagonist stops the truck and finds Carlos badly injured. After a failed attempt to free Carlos of his chains, The Protagonist kneels down beside Carlos, takes his hand, and mercifully shoots him in the head, both of them knowing there was nothing else to be done.Red Asphalt is a series of instructional driver's education videos produced by the California Highway Patrol. The films are known for their graphic depictions of fatal car accidents. Horrendously injured and dismembered bodies are shown in the documentary, typically those of negligent drivers. Five volumes in the series have been produced, and some are still shown at some high schools and private driving schools.The film has been criticized for its poor acting and being a \"joyless ride\" of gruesome images and statistics; the paper also called Red Asphalt \"the Reefer Madness of driving: Forget trying to reason with teenagers, just scare 'em.\" And despite the film series' faults, they remain a \"strange and enduring rite of passage,\" that have probably achieved their goals of reminding young drivers to slow down"
+        },
+        {
+          "index": 2,
+          "type": "image",
+          "content": "000060440_2.jpg"
+        },
+        {
+          "index": 3,
+          "type": "image",
+          "content": "000060440_3.jpg"
+        },
+        {
+          "index": 4,
+          "type": "image",
+          "content": "000060440_4.jpg"
+        }
+      ]
+    }
+  ]
+}

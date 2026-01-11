@@ -1,0 +1,221 @@
+{
+  "tar": "000007.tar",
+  "samples": [
+    {
+      "sample_id": "16288",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0002327561378479004,
+        "custom_fasttext_core_fasttext_score": 4.1484832763671875e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 2507
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Here is a review left by a customer on a product. Would you say he was satisfied or dissatisfied? Title: A Charming Little Book Review: This book presents short snippets of cultural information about Germany and Germans. Each topic covers a single page and is written in a brief newspaper article style. I found out a lot of interesting little things. For example, if they put rolls on the table, they aren't free. You pay for every roll that you eat. It's little tidbits like this that make for some very interesting reading.It's a very light read, and you can probably finish it on the plane ride to Germany. The topics are mainly cultural in nature, so you won't find any hard travel advice in this book. I recommend it for those who would like to learn a little more about the people they will visit when they arrive in Germany.\nsatisfied\n------\nHere is a review left by a customer on a product. Would you say he was satisfied or dissatisfied? Title: Prompt delivery Review: I really like the little canister Mighty Mite vacuum by Eureka. It's light weight and does a great job picking up. I've used the vacuum bags I recently purchased from Amazon before and they are very satisfactory. Amazon sent my product within a week after I ordered it.\nsatisfied\n------\nHere is a review left by a customer on a product. Would you say he was satisfied or dissatisfied? Title: please!!! Review: Not only can I not recommend this book, I actually have an extremely negative reaction towards the book. The author, a black female (who is a professor but not a researcher or scholar) actually says thinking racist thoughts is okay as long as one does not act on these thoughts! This is obviously not the way to solve any long term problems.There are also several grammatical errors in the first several pages...\ndissatisfied\n------\nHere is a review left by a customer on a product. Would you say he was satisfied or dissatisfied? Title: Infuriating Review: This is the first time I've been motivated to leave feedback on a product - it is THAT poor. The DVD builder - one of the main reasons I bought the package - is dire. You can't rename chapters (you need to be content with 1, 2, 3 etc). The \"help\" function is farcical, and my PC spent four hours encoding the DVD I wrote, only to give the prompt \"Error\". That's right - no clue on the problem, whether it was a bug, or something I'd done ... just \"error\". The error was mine putting my trust in this shoddy waste of time.Avoid at all costs."
+        },
+        {
+          "role": "gpt",
+          "content": "dissatisfied\n------"
+        }
+      ]
+    },
+    {
+      "sample_id": "14873",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0010544657707214355,
+        "custom_fasttext_core_fasttext_score": 2.2411346435546875e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1866
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Ques: Title: Kindle Verison In Dutch Review: Be forewarned, I purchased the $1 Kindle edition and it was not in English and therefore is not useful to me. Is the review positive or negative?\nAns: Negative\n\nQues: Title: Easy to read and very informative Review: At the time of writing I am a Baptist pastor undertaking sabbatical studies on the background, culture and history of Jesus. This book has been invaluable. Wright gives you all the differing views on various topics and then a personal opinion. This means that you can find out what others have said (and follow this up if you want) as well as helping you to make up your own mind. Buy this book, your life will be better! Is the review positive or negative?\nAns: Positive\n\nQues: Title: Range 1.5 feet Review: Bought the unit for Christmas 09 as a gift for my wife so she could use a TV in her home office. It worked fine across the width of our bedroom. In August 09 it started acting up then just plain would not work. Did a few experiments and found that the base unit still worked but only if the unit was placed within a foot and a half of the cable box. This was not practical and the unit is useless now for our application.MikeG Is the review positive or negative?\nAns: Negative\n\nQues: Title: Olive \"Extra Virgin\" has a nice taste to it. Review: Despite an obvious descendant of Portishead, Olive does possess enough original tracks to keep you interested though the whole disc. A few prominent titles include \"Safer Hands\", \"Killing\", the chart-topping \"You're not alone\", and my favourite, \"Curious\". Although the pop-modern melody is present, this album seems geared toward the darker side of trip-hop, experimenting with deep drum & bass and toned down vocals rather than high pitched beeps and bops. A modest success and a solid recommendation. Is the review positive or negative?\nAns:"
+        },
+        {
+          "role": "gpt",
+          "content": "Positive"
+        }
+      ]
+    },
+    {
+      "sample_id": "24874",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00021964311599731445,
+        "custom_fasttext_core_fasttext_score": 5.602836608886719e-06
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 5731
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Problem: Given the question: Write a multi-choice question for the following article, with the given choices and answer: Article: Before you argue with your boss, check with the boss's secretary to determine his mood. If he ate nails for breakfast, it is not a good idea to ask him for something. Even without the boss's secretary, there are keys to timing: don't approach the boss when he's on deadline; don't go in right before lunch, when he is apt to be distracted and rushed; don't go in just before or after he has taken a vacation. If you're mad, that will only make your boss mad. Calm down first. And don't let a particular concern open the floodgates for all your accumulated frustration. The boss will feel that you think negatively about the company and it is hopeless trying to change your mind. Then, maybe he will dismiss you. Terrible disputes can result when neither the employer nor the employee knows what is the problem the other wants to discuss. Sometimes the fight will go away when the issues are made clear. The employee has to get his point across clearly in order to make the boss understand it. Your boss has enough on his mind without your adding more. If you can't put forward an immediate solution, at least suggest how to approach the problem. People who frequently present problems without solutions to their boss may soon find they can't get past the secretary. To deal effectively with a boss, it's important to consider his goals and pressures. If you can put yourself in the position of being a partner to the boss, then he will be naturally more inclined to work with you to achieve your goals. Options: A you don't go into the boss's office when you are angry B you can present the boss with a problem only. C when you offer advice to your boss, don't think of the troubles he may have. D when you go into the boss's office, keep your voice all the time. Answer: A you don't go into the boss's office when you are angry Question:\n++++++++++++++++++++++++++++++++\nThe answer is:\nFrom the passage, we can infer that  _  .\n\n\nProblem: Given the question: Write a multi-choice question for the following article, with the given choices and answer: Article: There is no excuse for not doing yourassignments . If you can't come to school, you should call your teacher or your classmate and ask about homework. It is yourresponsibility to find out what homework you have missed. It is not the teacher's job to remind you of the missed assignments. You must not be absent on a test day. If you are seriously ill, call and let the teacher know you will not be there for the test. If your teacher allows amake-up test ,you should take the test within one or two days after you return to class. Serious illness is the only reason for missing a test. Be on time! It is impolite to be late. Also, it bothers other students. If you must come in late, be sure to do it quietly. Have your books and papers out of your bag before you come into the room. Then go to your seat and sit down quietly. In the USA, it is not necessary to knock before you enter the classroom. Most teachers will give you a low grade if you are often late. In America, you should call your teacher by his or her last name instead of \" teacher\". Also you should use Mr, Miss, Ms or Mrs before the last name ( such as Mrs Smith or Mr Jones). This is polite. The teacher will tell you the title that he or she likes. It is impolite in the USA to eat, drink or chew gum during class. Don't do these until the break. Also, removing your shoes in the classroom is not polite. Options: A Give an excuse for missing the assignments. B Tell the teacher you can't come to school or do the assignments. C Ask your teacher to remind you of the missed assignments. D Call your teacher or your classmate to find out what assignments were given. Answer: D Call your teacher or your classmate to find out what assignments were given. Question:\n++++++++++++++++++++++++++++++++\nThe answer is:\nWhat should you do if you miss a class?\n\n\nProblem: Given the question: Write a multi-choice question for the followin"
+        }
+      ]
+    },
+    {
+      "sample_id": "24380",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 2.3245811462402344e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1208
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "input with options: Is this product review positive? Title: Fantastic Review: If you lived through the early 60's, you must see this. The scenes are beyond magnificent, and the story is as wonderful as could be. The dry humor had me pounding the chair, which I never do. Answer:\noutput: Yes\n\ninput with options: Is this product review positive? Title: Awesome book for Children & Adults Review: This book looks so real and with the 3D pictures you and your children will feel like they are actually on a Train. This is a great book to look at and read for hours at a time. We notice something different every time we look at it. Answer:\noutput: Yes\n\ninput with options: Is this product review positive? Title: looks cute but not a good buy Review: It broke after 3 set ups... the metal frame is too thin and cannot withstand several uses.... I wish I would have purchased another one.Looks really cute when up but if you can spend an extra few buck, get a better stronger kind. Answer:\noutput: No\n\ninput with options: Is this product review positive? Title: Oxford companion to wine jancis robinson Review: An invaluable guide edited by one of the worlds best, a must for any lover of wine Answer:\noutput:"
+        },
+        {
+          "role": "gpt",
+          "content": "Yes"
+        }
+      ]
+    },
+    {
+      "sample_id": "18121",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0001302957534790039,
+        "custom_fasttext_core_fasttext_score": 5.245208740234375e-06
+      },
+      "meta": {
+        "language": "de",
+        "length_chars": 236
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "The climate of Benalmadena is basically the one of Costa del Sol with 300 sunny days per year.\n\nTranslate to German\n\nGerman:"
+        },
+        {
+          "role": "gpt",
+          "content": "Das Klima in Benalmadena ist im wesentlichen das Klima der Costa del Sol , mit mehr als 300 Sonnentagen im Jahr."
+        }
+      ]
+    },
+    {
+      "sample_id": "16750",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0003241300582885742,
+        "custom_fasttext_core_fasttext_score": 2.4080276489257812e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 2694
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "*Question*\nYou are considering whether to buy a product. You look at the reviews. Would the following review decrease or increase the chances of you buying the product? Review title: I took it back Product review: Blades were no where near sharp. Don't buy this. It's the only kitchen aid purchase I've ever come to regret.\n**Answer**\ndecrease\n\n*Question*\nYou are considering whether to buy a product. You look at the reviews. Would the following review decrease or increase the chances of you buying the product? Review title: sorry i bought it Product review: It is so noisy i can hear it run up stairs. putting water in it it is very hard to do also. I will never buy this product again.\n**Answer**\ndecrease\n\n*Question*\nYou are considering whether to buy a product. You look at the reviews. Would the following review decrease or increase the chances of you buying the product? Review title: Taste of the Cruising Life Style Product review: Length:: 1:50 MinsFeatures skipper Bob Steadman, a retired Hollywood cinematographer with major screen credits including Blue Lagoon and Treasure Island. Bob sails his 1978 Cascade 36 cutter, \"Bettie,\" with help from his first mate, Kaye Nottbush, down the west coast of Mexico and Central America, stopping at numerous known and less known ports of call. They continue through the Panama Canal, cruise the San Blas Islands, visit Columbia and Honduras, and then cross the Caribbean to the Bahamas. \"Bettie\" presents a great look at the cruising lifestyle, including practical information about provisioning, communications, anchoring, and rough weather sailing. For more information, visit www.thesailingchannel.tv/cwb.\n**Answer**\nincrease\n\n*Question*\nYou are considering whether to buy a product. You look at the reviews. Would the following review decrease or increase the chances of you buying the product? Review title: Big Disappointment Product review: I've enjoyed several books by Ms. Coffman was looking forward to a new story by her. I was VERY disappointed with the flat characters and the flat story telling of this book. Maresa is a very hard character to like because of her exceedingly negative and childish personality. Percy is passive and wimpy and you just want to give him a big kick on his butt for letting Maresa run all over him!! And I was overly disappointed with Ms. Coffman's writing! It was almost as if somebody else wrote it and put her name on the cover, because the story did not flow, nor were any of the descriptions and feeling like her other books. Maybe because the publisher is Mira, and it doesn't have the high standards as Avon or Batam, but this was by far the worst book written by her.\n**Answer**"
+        },
+        {
+          "role": "gpt",
+          "content": "decrease"
+        }
+      ]
+    },
+    {
+      "sample_id": "16143",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 66
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "What is an example of a tweet?"
+        },
+        {
+          "role": "gpt",
+          "content": "I just love love love being ignored"
+        }
+      ]
+    },
+    {
+      "sample_id": "35207",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0001849532127380371,
+        "custom_fasttext_core_fasttext_score": 0.00010085105895996094
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 2028
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Question: Here is a review left by a customer on a product. Would you say he was satisfied or dissatisfied? Title: many different careers are possible Review: Some computer gamers would regard a job of writing new games to be a dream situation. But how to get a realistic assessment of your prospects? Gerardi offers some information. He surveys the various types of careers the industry offers. Not all are coding. Some involve management. Some are more towards the creative aspect. Since programming tools have evolved so rapidly that now they can handle a lot of the numerical gruntwork. Freeing up the developer to focus on the plot or key visuals.The book points out that a current game is produced by a team, with very disparate roles within that team. Useful, if you would like to customise your efforts.\nAnswer: satisfied\n\nQuestion: Here is a review left by a customer on a product. Would you say he was satisfied or dissatisfied? Title: ...Eh... Not so much Review: I picked them up for an Xbox 360 since the 360 is notorious for scratching discs, even while the system is stationary. The skins did take the brunt of the console abuse, scratching the skins and not the games. The problem is that there is play in the size of the skin compared to the disc (understandable since you have to squeeze it over the disc.) The problem with the play is it creates an effect like a warped disc, that the laser cannot read through. If you leave the covered disc in the 360 long enough, it heats up enough to smooth the back out a bit. It's just a hassle making it just right so that the game will play. It may work with less data intensive media like CDs.\nAnswer: dissatisfied\n\nQuestion: Here is a review left by a customer on a product. Would you say he was satisfied or dissatisfied? Title: Very Poor. Keeps cutting off Review: Heater do not stay on. This product definitely do not meet my expectation. Love all the honeywell products that is why i thought this one would be great. Unfortunately it was not.\nAnswer:"
+        },
+        {
+          "role": "gpt",
+          "content": "dissatisfied"
+        }
+      ]
+    },
+    {
+      "sample_id": "15888",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0004214644432067871,
+        "custom_fasttext_core_fasttext_score": 8.344650268554688e-06
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 2212
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "input with options: Based on this review, would the user recommend this product? === Review: I used this book for a sophomore level Discrete Math class in the CS program at Park university. It was pretty difficult to understand for everybody in the class including myself and I've had math through Calc III. It was apparently not written for that level student. Answer:\noutput: No\n\ninput with options: Based on this review, would the user recommend this product? === Review: Like other reviewers, I received a counterfeit product. I already own a real one and it was instantly obvious this was a fake. No brand name on product or packaging, light was purple instead of white, top button was smooth instead of ridged, product came in unmarked plastic bag. Also no shipping receipt.Amazon was courteous about return, but why should I have to deal with that? Answer:\noutput: No\n\ninput with options: Based on this review, would the user recommend this product? === Review: If you're looking for an intro to Van the Man, don't start here. There is no Moondance, no And It Stoned Me, no Sweet Thing, no Madame George (at least not the familiar version), no Cypress Avenue, no Domino, no Tupelo Honey, no Wild Night, no Jackie Wilson Said, no Gloria. Essentially, this is an excuse for Bang Records to cash in on Brown-Eyed Girl. These tapes have been reissued over and over again in a million different formats since their original release in 1968. The REAL best of Van Morrison, twenty songs long and containing all of the aforementioned songs but Tupelo Honey plus a few more, makes for a good intro, plus Astral Weeks is nothing short of mindblowing and Moondance is good. Buy those instead. Answer:\noutput: No\n\ninput with options: Based on this review, would the user recommend this product? === Review: I went by the review in this profile claiming that the Music CDRW worked in his phillips home audio CD recorder. I have not had the same luck. I have tried 3 different discs and they all come up with the OPC ERROR. The only RW that I have had luck with is the Memorex Music CDRW, but they don't sell them anymore. The last time i bought them was about 8yrs ago in a 5pack at KMART. Go figure. Answer:\noutput:"
+        },
+        {
+          "role": "gpt",
+          "content": "No"
+        }
+      ]
+    },
+    {
+      "sample_id": "35946",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0005767345428466797,
+        "custom_fasttext_core_fasttext_score": 0.00040465593338012695
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1817
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Title: Don't expect scary.... Review: If someone had told me before I watched The Village that it was not a scary movie, it would have been a better experience for me, but the trailor advertised it as being this incredibly scary movie and it wasn't. The story, though slow-moving, is a good one.I don't want to give away any of the plot to ruin it for people, but I just want to warn people to watch it for the story and not for the scariness. Is this product review negative?\n\nAnswer: Yes\n\n\nTitle: Not so great... Review: I read the two reviews on this timer and thought to myself \" How complicated can it be?\" and bought it. It arrived quickly but when I pulled it out of the box the 0 to 60 minutes label was skewed on the dial and when I tried it to hear what the ringer sounded like: no ringer. It just ticks and stops. I'm sorry I was so lazy and didn't go to the store to buy a timer cause now I've wasted my time anyway. Is this product review negative?\n\nAnswer: Yes\n\n\nTitle: This book doesn't work either! Review: I'm learning that the horribly executed Story Reader concept is frustrating parents everywhere. It appears some books work while others do no. Noah's Ark is one book that DOES NOT WORK. Is this product review negative?\n\nAnswer: Yes\n\n\nTitle: Good Subject, Less-than-Well Written Review: Excellent parts: the Amber Room mystery itself, travels in and around Russian (current & ex-territories), World War II stories.Other than the above, all other seemed unnecessary and boring. I actually picked up this novel cause Dan Brown put his remarks on it. If the Amber Room subject is to be written more adeptly, I think it has a chance to become blockbuster novel and movie, alike. Not the case with this version. Waste of time reading. Sorry, 2 stars only. Is this product review negative?\n\nAnswer:"
+        },
+        {
+          "role": "gpt",
+          "content": "Yes"
+        }
+      ]
+    }
+  ]
+}

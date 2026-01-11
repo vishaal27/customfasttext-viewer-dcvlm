@@ -1,0 +1,225 @@
+{
+  "tar": "000000.tar",
+  "samples": [
+    {
+      "sample_id": "742126",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0004667043685913086,
+        "custom_fasttext_core_fasttext_score": 0.00023812055587768555
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 2864
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Describe the atmosphere at the Satoshi Kon anthology screening at the Japanese American National Museum in Los Angeles."
+        },
+        {
+          "role": "gpt",
+          "content": "What a fascinating event! The Satoshi Kon anthology screening at the Japanese American National Museum in Los Angeles must have been an electrifying experience. Here's how I imagine the atmosphere:\n\nAs attendees gathered at the museum, there was a palpable sense of excitement and anticipation. Fans of Satoshi Kon's work, anime enthusiasts, and cinephiles alike were eager to immerse themselves in the visionary director's surreal and thought-provoking world. The museum's modern architecture and serene surroundings provided a unique contrast to the often unconventional and psychologically complex themes present in Kon's films.\n\nUpon entering the screening room, the audience was greeted by a dimly lit atmosphere, with soft whispers and hushed conversations filling the air. The anticipation was palpable, as fans eagerly awaited the opportunity to experience Kon's critically acclaimed works on the big screen. The room was filled with a diverse crowd, from young adults to older fans, all united by their passion for Kon's innovative storytelling and distinctive visual style.\n\nAs the lights dimmed, and the projector whirred to life, the audience settled in, ready to embark on a journey through Kon's anthology. The air was thick with expectation, as the crowd prepared to delve into the director's exploration of identity, technology, and the human condition.\n\nThroughout the screening, the audience was transfixed, hanging on every frame, every dialogue exchange, and every plot twist. Gasps, whispers, and murmurs of amazement punctuated the silence, as Kon's films wove their spell. The room was alive with the collective energy of the audience, all of whom were fully invested in the cinematic experience.\n\nDuring the intermissions, the atmosphere shifted, as attendees eagerly discussed the films, sharing their thoughts, theories, and reactions with fellow fans. The museum's courtyard, filled with natural light and surrounded by Japanese-inspired landscaping, provided a serene oasis for attendees to process their emotions and reflect on the themes and motifs presented in Kon's works.\n\nAs the evening drew to a close, the audience filed out of the screening room, still buzzing with excitement and intellectual curiosity. The atmosphere remained electric, as fans lingered, reluctant to break the spell of Kon's cinematic world. The Japanese American National Museum, with its rich cultural heritage and commitment to showcasing innovative art, proved the perfect setting for this unforgettable event.\n\nOverall, the atmosphere at the Satoshi Kon anthology screening was one of collective wonder, intellectual curiosity, and a deep appreciation for the director's groundbreaking contributions to the world of anime and cinema."
+        }
+      ]
+    },
+    {
+      "sample_id": "741952",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00020319223403930664,
+        "custom_fasttext_core_fasttext_score": 3.8743019104003906e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 865
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Write a 1-2 sentence preview for an article about the importance of reading in early childhood development, focusing on the skills it builds and benefits it provides for future academic success. Reading in early childhood not only lays the foundation for future academic success, but also builds essential skills such as language development, critical thinking, and empathy, setting children up for a lifetime of learning and achievement."
+        },
+        {
+          "role": "gpt",
+          "content": "Here is a 1-2 sentence preview for the article:\n\n\"Reading in early childhood is a crucial catalyst for future academic success, as it not only fosters a lifelong love of learning but also develops essential skills like language development, critical thinking, and empathy. By instilling a habit of reading in young children, parents and caregivers can set them up for a lifetime of achievement and unlock their full potential.\""
+        }
+      ]
+    },
+    {
+      "sample_id": "822981",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1719
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "What are the highest-grossing, best-reviewed movies of all time?"
+        },
+        {
+          "role": "gpt",
+          "content": "Here are the highest-grossing and best-reviewed movies of all time, based on data from Box Office Mojo and Rotten Tomatoes:\n\n**Highest-Grossing Movies of All Time:**\n\n1. **Avengers: Endgame** (2019) - $2.79 billion\n2. **Avatar** (2009) - $2.78 billion\n3. **Titanic** (1997) - $2.18 billion\n4. **Star Wars: The Force Awakens** (2015) - $2.06 billion\n5. **Avengers: Infinity War** (2018) - $2.05 billion\n6. **The Lion King** (2019) - $1.73 billion\n7. **Jurassic World** (2015) - $1.67 billion\n8. **The Avengers** (2012) - $1.52 billion\n9. **Black Panther** (2018) - $1.35 billion\n10. **The Last Jedi** (2017) - $1.33 billion\n\n**Best-Reviewed Movies of All Time (95% or higher on Rotten Tomatoes):**\n\n1. **Toy Story 2** (1999) - 100%\n2. **The Wizard of Oz** (1939) - 99%\n3. **Casablanca** (1942) - 98%\n4. **The Godfather** (1972) - 97%\n5. **The Godfather: Part II** (1974) - 97%\n6. **The Shawshank Redemption** (1994) - 97%\n7. **The Dark Knight** (2008) - 97%\n8. **12 Angry Men** (1957) - 96%\n9. **Schindler's List** (1993) - 96%\n10. **The Lord of the Rings: The Return of the King** (2003) - 96%\n\n**Movies that Appear on Both Lists:**\n\n1. **The Avengers** (2012) - $1.52 billion (gross) and 92% (Rotten Tomatoes)\n2. **The Avengers: Infinity War** (2018) - $2.05 billion (gross) and 85% (Rotten Tomatoes)\n3. **The Avengers: Endgame** (2019) - $2.79 billion (gross) and 94% (Rotten Tomatoes)\n4. **The Dark Knight** (2008) - $1.005 billion (gross) and 97% (Rotten Tomatoes)\n\nNote: The grossing figures are based on worldwide box office results and have not been adjusted for inflation. The Rotten Tomatoes scores are based on the Critics' Consensus score only."
+        }
+      ]
+    },
+    {
+      "sample_id": "270405",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00015664100646972656,
+        "custom_fasttext_core_fasttext_score": 7.271766662597656e-06
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 2801
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "What is the essence of the American Dream?"
+        },
+        {
+          "role": "gpt",
+          "content": "The American Dream is a concept that has been debated and redefined over time, but its essence can be distilled into a few core ideas. Here are some of the key elements:\n\n1. **Opportunity and upward mobility**: The American Dream promises that anyone, regardless of their background, can achieve success and prosperity through hard work, determination, and initiative. It's the idea that you can improve your socio-economic status and create a better life for yourself and your family.\n2. **Freedom and liberty**: The American Dream is deeply rooted in the principles of freedom and liberty. It's the idea that individuals have the right to pursue their goals and aspirations without undue government interference or oppression.\n3. **Self-reliance and individualism**: The American Dream celebrates the idea of self-reliance and individualism. It's the notion that individuals are responsible for their own success and that they should be able to make their own choices and decisions without relying on others.\n4. **Economic prosperity**: The American Dream is often associated with economic prosperity, which includes owning a home, having a good job, and enjoying a comfortable standard of living.\n5. **Social mobility**: The American Dream implies that individuals can move up the social ladder through education, hard work, and merit. It's the idea that anyone can achieve success, regardless of their birth or circumstances.\n6. **Pursuit of happiness**: The American Dream is also about the pursuit of happiness and fulfillment. It's the idea that individuals should be able to pursue their passions and interests, and find joy and satisfaction in their lives.\n7. **Equality and fairness**: The American Dream is built on the idea of equality and fairness. It's the notion that everyone should have an equal opportunity to succeed, regardless of their race, gender, religion, or background.\n8. **Homeownership and property ownership**: Owning a home and property is often seen as a key aspect of the American Dream, symbolizing independence, stability, and a sense of belonging.\n9. **Education and personal growth**: The American Dream emphasizes the importance of education and personal growth, recognizing that these are essential for achieving success and fulfilling one's potential.\n10. **A sense of community and belonging**: Finally, the American Dream is often associated with a sense of community and belonging. It's the idea that individuals are part of a larger society, and that they should be able to contribute to and benefit from their community.\n\nWhile these elements are not exhaustive, they capture the essence of the American Dream, which is a dynamic and evolving concept that continues to inspire and motivate people around the world."
+        }
+      ]
+    },
+    {
+      "sample_id": "618668",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 3.135204315185547e-05,
+        "custom_fasttext_core_fasttext_score": 0.000156402587890625
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 2913
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "What are some common mistakes that people make when buying a home?"
+        },
+        {
+          "role": "gpt",
+          "content": "When buying a home, it's easy to get caught up in the excitement of finding the perfect property, but it's crucial to avoid common mistakes that can cost you time, money, and stress. Here are some common mistakes to watch out for:\n\n1. **Not getting pre-approved for a mortgage**: Not knowing how much you can afford can lead to disappointment and wasted time. Get pre-approved before starting your home search.\n2. **Not researching the neighborhood**: Failing to research the neighborhood can lead to unpleasant surprises, such as noise pollution, high crime rates, or poor school districts.\n3. **Not inspecting the property thoroughly**: Skipping a home inspection or not taking it seriously can lead to costly surprises down the road. Inspect the property carefully to identify potential issues.\n4. **Not considering additional costs**: In addition to the purchase price, consider ongoing costs like property taxes, insurance, maintenance, and homeowners association (HOA) fees.\n5. **Not negotiating the price**: Failing to negotiate the price can result in overpaying for the property. Research the market value and make a reasonable offer.\n6. **Not reading the fine print**: Carefully review the contract and understand the terms, including contingencies, closing costs, and any hidden fees.\n7. **Not working with a reputable real estate agent**: A good agent can guide you through the process and help you avoid costly mistakes. Research and interview agents before choosing one.\n8. **Not considering resale value**: Think about how easy it will be to sell the property in the future. Consider factors like location, condition, and amenities.\n9. **Not budgeting for renovations**: If you're buying a fixer-upper, budget for renovations and unexpected expenses.\n10. **Not prioritizing your needs**: Make a list of your must-haves and nice-to-haves to ensure you're not compromising on essential features.\n11. **Not checking for any outstanding liens**: Research the property's history to ensure there are no outstanding liens or debts attached to the property.\n12. **Not understanding the type of ownership**: Understand the type of ownership, such as freehold or leasehold, and the implications it has on your property rights.\n13. **Not reviewing the property's history**: Research the property's history, including any past damage, environmental concerns, or structural issues.\n14. **Not considering the commute**: Think about the commute to work, school, and other important locations to ensure it's convenient and manageable.\n15. **Not seeking professional advice**: Don't be afraid to seek advice from professionals, such as a lawyer or financial advisor, if you're unsure about any aspect of the process.\n\nBy being aware of these common mistakes, you can avoid costly errors and ensure a smoother, more successful home-buying experience."
+        }
+      ]
+    },
+    {
+      "sample_id": "41574",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 1.4424324035644531e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 781
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Write a Python function that Compute the sum of squares of first n natural numbers using mathematical formula."
+        },
+        {
+          "role": "gpt",
+          "content": "Here is a Python function that computes the sum of squares of the first `n` natural numbers using the mathematical formula:\n\n```\ndef sum_of_squares(n):\n    return n * (n + 1) * (2 * n + 1) // 6\n```\n\nThis function uses the formula for the sum of squares of the first `n` natural numbers, which is:\n\n1^2 + 2^2 + 3^2 + ... + n^2 = n * (n + 1) * (2 * n + 1) / 6\n\nThe `//` operator is used for integer division, which ensures that the result is an integer.\n\nYou can test this function with a sample input, like this:\n```\nprint(sum_of_squares(5))  # Output: 55\n```\nThis would compute the sum of squares of the first 5 natural numbers, which is 1^2 + 2^2 + 3^2 + 4^2 + 5^2 = 55."
+        }
+      ]
+    },
+    {
+      "sample_id": "228690",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0002970695495605469,
+        "custom_fasttext_core_fasttext_score": 0.00021904706954956055
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 2076
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "What is the Kevin Bacon rule and how did it originate?"
+        },
+        {
+          "role": "gpt",
+          "content": "The Kevin Bacon rule, also known as the \"Six Degrees of Kevin Bacon,\" is a trivia game or parlor game based on the idea that any actor can be linked to Kevin Bacon within six degrees, where a \"degree\" is a shared film appearance. In other words, a chain of no more than six co-actors connects any actor to Kevin Bacon.\n\nThe game originated in the 1990s, and its exact origin is unclear. However, it is often attributed to a 1994 interview with Kevin Bacon himself, where he mentioned that he had worked with everybody in Hollywood or someone who had worked with them.\n\nThe concept gained popularity in the mid-1990s, particularly among college students and film enthusiasts. It was fueled by the rise of the internet, which made it easier to access information about movies and actors.\n\nThe \"six degrees\" concept is based on the idea of the \"six degrees of separation,\" which suggests that any two people on Earth are connected to each other through a chain of no more than six intermediate acquaintances. This idea was first proposed in 1967 by psychologist Stanley Milgram and was popularized by the play and film \"Six Degrees of Separation\" in the 1990s.\n\nIn the context of the Kevin Bacon game, the rules are simple:\n\n1. Choose an actor or actress.\n2. Try to find a chain of co-actors that connects them to Kevin Bacon in as few steps as possible.\n3. A \"degree\" is counted each time you move from one actor to another through a shared film appearance.\n\nFor example, if you choose Tom Hanks, you could connect him to Kevin Bacon like this:\n\nTom Hanks was in Apollo 13 (1995) with Kevin Bacon.\n\nThat's just one degree of separation! If you choose a more obscure actor, you might need to go through several degrees to reach Kevin Bacon. The goal is to find the shortest chain possible.\n\nThe Kevin Bacon rule has become a cultural phenomenon, symbolizing the interconnectedness of the Hollywood film industry. It's a fun and challenging game that continues to entertain movie buffs and trivia enthusiasts around the world."
+        }
+      ]
+    },
+    {
+      "sample_id": "721220",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 4.851818084716797e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 2970
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "What are some common characteristics of Minnesotans?"
+        },
+        {
+          "role": "gpt",
+          "content": "Ya betcha! Minnesotans, also known as Minnesotans or North Stars, are known for their unique cultural identity shaped by the state's Scandinavian and German heritage, as well as its rugged climate and natural beauty. Here are some common characteristics associated with Minnesotans:\n\n1. **Nice and friendly**: Minnesotans are known for their warm hospitality and welcoming nature. They're often eager to chat and make visitors feel at home.\n2. **Polite and courteous**: You'll rarely hear a Minnesotan say \"no\" without adding \"you're welcome\" or \"please.\" They're known for their good manners and respect for others.\n3. **Hardworking and industrious**: Minnesotans are often described as hardworking, diligent, and dedicated to their jobs and communities.\n4. **Down-to-earth and humble**: Minnesotans tend to be unassuming and humble, avoiding boastfulness and preferring to focus on the task at hand rather than seeking recognition.\n5. **Outdoor enthusiasts**: With the state's abundant lakes, forests, and parks, Minnesotans often have a strong appreciation for nature and outdoor activities like fishing, hunting, skiing, and hiking.\n6. **Laid-back and easygoing**: Minnesotans are known for their relaxed attitude and ability to take things in stride, even in the face of harsh winters and other challenges.\n7. **Loyal and community-minded**: Minnesotans often have strong ties to their communities and are committed to supporting local businesses, organizations, and causes.\n8. **Fiscally responsible**: Minnesotans are known for their frugal nature and responsible financial management, which may be influenced by their Scandinavian heritage.\n9. **Educated and informed**: Minnesotans tend to value education and stay informed about current events, politics, and social issues.\n10. **Proud of their heritage**: Minnesotans often take pride in their Scandinavian, German, or other cultural roots, which are reflected in the state's festivals, traditions, and cuisine.\n11. **Adaptable and resilient**: Minnesotans are accustomed to dealing with extreme weather conditions, including subzero temperatures and heavy snowfall, which has taught them to be resourceful and adaptable.\n12. **Sports enthusiasts**: Minnesotans are passionate about their sports teams, including the Vikings (football), Twins (baseball), Timberwolves (basketball), and Wild (hockey).\n13. **Foodies with a twist**: Minnesotans enjoy traditional Scandinavian dishes like lutefisk and lefse, as well as classic American comfort foods like hot dish (casserole) and Juicy Lucy (a burger filled with cheese).\n14. **Quirky sense of humor**: Minnesotans often have a dry, witty sense of humor that's reflected in their love of satire, irony, and self-deprecation.\n\nRemember that these are generalizations, and not every Minnesotan will exhibit all of these characteristics. However, they do provide a flavor of the state's unique cultural identity."
+        }
+      ]
+    },
+    {
+      "sample_id": "884257",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.000496983528137207,
+        "custom_fasttext_core_fasttext_score": 3.802776336669922e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 2150
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "What could be the cause of a dog's paws being extremely sensitive?"
+        },
+        {
+          "role": "gpt",
+          "content": "The poor pup! There are several reasons why a dog's paws might be extremely sensitive. Here are some possible causes:\n\n1. **Paw pad hyperkeratosis**: A condition where the paw pads become thickened and cracked, leading to sensitivity and pain.\n2. **Arthritis**: Joint pain and inflammation can cause dogs to be sensitive in their paws, especially in older dogs.\n3. **Paw injuries or trauma**: Cuts, lacerations, or bruising on the paw pads can cause sensitivity and pain.\n4. **Foreign objects**: Objects like thorns, splinters, or small rocks stuck in the paw pads can cause discomfort and sensitivity.\n5. **Allergies or skin conditions**: Allergies to food, environmental factors, or skin conditions like atopic dermatitis, contact dermatitis, or seborrheic dermatitis can lead to paw sensitivity.\n6. **Interdigital cysts**: Cysts that form between the toes can cause pain and sensitivity in the paws.\n7. **Nail problems**: Overgrown or ingrown nails can put pressure on the paw pads, leading to sensitivity.\n8. **Paw licking or chewing**: Excessive licking or chewing at the paws can cause irritation, leading to sensitivity.\n9. **Neurological issues**: Certain neurological conditions, such as neuropathy or nerve damage, can cause paw sensitivity.\n10. **Hormonal imbalances**: Hormonal changes, like those seen in Cushing's disease, can lead to paw sensitivity.\n11. **Paw pad irritation**: Irritation from substances like salt, ice, or chemicals can cause paw sensitivity.\n12. **Genetic predisposition**: Some breeds, like Greyhounds, are more prone to paw sensitivity due to their genetic makeup.\n\nIf you suspect your dog's paws are extremely sensitive, it's essential to consult with a veterinarian to rule out any underlying medical conditions. Your vet can perform a physical examination, take a complete medical history, and may conduct diagnostic tests to determine the cause of the sensitivity. Treatment will depend on the underlying cause, but may include pain management, antibiotics, anti-inflammatory medications, or changes to your dog's environment and care routine."
+        }
+      ]
+    },
+    {
+      "sample_id": "680312",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0003287792205810547,
+        "custom_fasttext_core_fasttext_score": 0.0008628964424133301
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 670
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "write a short poetry about \" places that I have been\""
+        },
+        {
+          "role": "gpt",
+          "content": "Here's a short poem about \"places that I have been\":\n\nFootprints in the sand, memories in my mind\nOf places I've been, where my heart has left its shine\n\nFrom city streets that never sleep\nTo mountains high, where eagles creep\nI've wandered through the old and new\nCollecting stories, as my journey grew\n\nIn foreign lands, I've heard new tongues\nAnd danced beneath the setting suns\nI've walked the ancient roads of old\nAnd felt the magic, yet untold\n\nFrom bustling markets to quiet shores\nEach place has left its mark, forever more\nIn the tapestry of my soul, they're sewn\nPlaces that I've been, where love has grown."
+        }
+      ]
+    }
+  ]
+}

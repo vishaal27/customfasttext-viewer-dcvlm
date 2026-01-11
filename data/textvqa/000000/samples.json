@@ -1,0 +1,285 @@
+{
+  "tar": "000000.tar",
+  "samples": [
+    {
+      "sample_id": "962",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 2.9802322387695312e-06,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 162
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "962_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nProvide a one-sentence caption for the provided image.\nReference OCR token: OSHAWA, CANADA, 1979"
+        },
+        {
+          "role": "gpt",
+          "content": "A coin stamped with Canada and 1979 is encased in plastic."
+        }
+      ]
+    },
+    {
+      "sample_id": "1434",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0002512335777282715,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 166
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "1434_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nProvide a one-sentence caption for the provided image.\nReference OCR token: LAMES"
+        },
+        {
+          "role": "gpt",
+          "content": "A series of hot air balloons in the sky, one of which is advertising La Mesa."
+        }
+      ]
+    },
+    {
+      "sample_id": "547",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0007685422897338867,
+        "custom_fasttext_core_fasttext_score": 4.363059997558594e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 310
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "547_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nProvide a one-sentence caption for the provided image.\nReference OCR token: L7:07, !ewosqy, so, wjasen, aqnino, eJaweoxy, \"\"Day, Voice, Skuamo7, nT, auoud, NEWS, 88, FotMob4.0, FotMob, qik, Jahejdqaaq, ?, X!O, Mobile, Facebook, 0"
+        },
+        {
+          "role": "gpt",
+          "content": "A HTC cellphone with its screen on is laying side ways on a wooden table."
+        }
+      ]
+    },
+    {
+      "sample_id": "745",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 8.845329284667969e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 184
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "745_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nProvide a one-sentence caption for the provided image.\nReference OCR token: 1, TERESA, HERRERA, TERESA, HERRERA, TROFFQ, TER"
+        },
+        {
+          "role": "gpt",
+          "content": "A boy is taking a picture of Theresa Herra memorial."
+        }
+      ]
+    },
+    {
+      "sample_id": "352",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.009097814559936523,
+        "custom_fasttext_core_fasttext_score": 0.006667196750640869
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 710
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "352_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nWhat's happening in the scene?"
+        },
+        {
+          "role": "gpt",
+          "content": "The image is a political campaign flyer for Cynthia Willard-Lewis, who is running for city council. The flyer, which is black with red and white text, criticizes her record. It alleges that she opposed funding for economic development initiatives and accepted $30,000 in campaign contributions from waste management companies. The flyer is sponsored by the City Council Integrity Committee, and the source of the information is listed as www.louisianatruth.com. The flyer's headline reads, \"ONLY YOUR VOTE AGAINST CYNTHIA WILLARD-LEWIS WILL MAKE OUR MISSION: IMPOSSIBLE.\" The flyer appears to be part of a campaign to persuade voters to vote against Cynthia Willard-Lewis."
+        }
+      ]
+    },
+    {
+      "sample_id": "1237",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0006071329116821289,
+        "custom_fasttext_core_fasttext_score": 4.887580871582031e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 349
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "1237_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nProvide a one-sentence caption for the provided image.\nReference OCR token: PROVIDENCE, PROVIDENCEPARK, PARK, VANCOUVER, UNITED, TIMBERS, WESTERN, ENGLAND, ANDO, CITY, SUNDAY, APRIL, 2PM, SEASON, TICKETS, PRESENTED, HOUSTON, UNITED, KeyBank, +*, Plaza, 1844, SW, MORRISON"
+        },
+        {
+          "role": "gpt",
+          "content": "The facade of Providence Park stadium with a clock and a TImbers game."
+        }
+      ]
+    },
+    {
+      "sample_id": "1253",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 1.1920928955078125e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 172
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "1253_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nProvide a one-sentence caption for the provided image.\nReference OCR token: DALE, MIL, ER, LOPTON, WINFIE, IEL, 33"
+        },
+        {
+          "role": "gpt",
+          "content": "Winfield are playing volley ball against the owls."
+        }
+      ]
+    },
+    {
+      "sample_id": "1472",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 2.3365020751953125e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 206
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "1472_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nProvide a one-sentence caption for the provided image.\nReference OCR token: Cren, rApe, Piemonte, Piemonte, Cor, Cortese, S, Cantine, Lanzaveechi, LUNBA"
+        },
+        {
+          "role": "gpt",
+          "content": "The blue label on the wine was richly colored."
+        }
+      ]
+    },
+    {
+      "sample_id": "223",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 4.38690185546875e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 508
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "223_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nWhat is this photo about'?"
+        },
+        {
+          "role": "gpt",
+          "content": "The image is of a vinyl record cover for Tchaikovsky's Third Symphony in D major. The cover is predominantly white, with a central rectangular image depicting a snowy landscape. The text on the cover is in German and identifies the performing orchestra as the \"Staatsliches Sinfonieorchester der UdSSR\" conducted by \"J\u00fcrgen Swetlanow\". The record label is Eterna. The text and imagery suggest that this is a classical music record, specifically featuring Tchaikovsky's work."
+        }
+      ]
+    },
+    {
+      "sample_id": "340",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.003781437873840332,
+        "custom_fasttext_core_fasttext_score": 0.0002472996711730957
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 650
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "340_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nDescribe the following image."
+        },
+        {
+          "role": "gpt",
+          "content": "The image showcases a six-pack of Shiner Smokehaus beer, a product of Spoetzl Brewery. The packaging is predominantly red and white, featuring a black star as a part of the design. The text on the packaging highlights that this beer is a mesquite smoked Helles style, suggesting a unique flavor profile. The phrases \"The perfect summer bier\" and \"Enjoy Shiner Smokehaus\" are prominently displayed, indicating the brewery's marketing message for this product. Additionally, the packaging suggests that this beer is \"Good for grillin' and for chillin'\", implying it's ideal for both barbecues and casual relaxation."
+        }
+      ]
+    }
+  ]
+}

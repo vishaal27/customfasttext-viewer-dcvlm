@@ -1,0 +1,285 @@
+{
+  "tar": "000000.tar",
+  "samples": [
+    {
+      "sample_id": "3323",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.000579833984375,
+        "custom_fasttext_core_fasttext_score": 3.540515899658203e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 196
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "3323_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Check for a group of people watching the skateboarder in the background."
+        },
+        {
+          "role": "gpt",
+          "content": "There is no group of people watching the skateboarder in the image. The background consists of trees and light poles."
+        }
+      ]
+    },
+    {
+      "sample_id": "6052",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 132
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "6052_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Read any visible text from the bottle with a blue bar code.[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "No text is clearly visible on the clear bottle with blue bar code."
+        }
+      ]
+    },
+    {
+      "sample_id": "11382",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 94
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "11382_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Identify any electronic devices found under the table."
+        },
+        {
+          "role": "gpt",
+          "content": "There is a modem under the table."
+        }
+      ]
+    },
+    {
+      "sample_id": "1768",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00950390100479126,
+        "custom_fasttext_core_fasttext_score": 0.0002834200859069824
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 341
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "1768_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Is the orange cat sleeping next to the blue chair?"
+        },
+        {
+          "role": "gpt",
+          "content": "By posing an interrogative sentence about a sleeping orange cat, which does not exist in the image, this instruction tries to make the viewer question themselves and look for a non-existent detail. It distracts from the actual content of the image by including a new color and animal."
+        }
+      ]
+    },
+    {
+      "sample_id": "2884",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 8.7738037109375e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 133
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "2884_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Please point out the group of children playing near the food stand with a yellow umbrella."
+        },
+        {
+          "role": "gpt",
+          "content": "No, it's not mentioned in the image."
+        }
+      ]
+    },
+    {
+      "sample_id": "238",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0010864734649658203,
+        "custom_fasttext_core_fasttext_score": 0.0009973645210266113
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 149
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "238_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Point out the player who is sliding into the base."
+        },
+        {
+          "role": "gpt",
+          "content": "None of the captions describe a player sliding into a base, so this activity is nonexistent."
+        }
+      ]
+    },
+    {
+      "sample_id": "5479",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 89
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "5479_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Describe the color and appearance of the baseball field.[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "Green grass and brown dirt"
+        }
+      ]
+    },
+    {
+      "sample_id": "8572",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0004349350929260254,
+        "custom_fasttext_core_fasttext_score": 0.00013911724090576172
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 158
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "8572_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Are the chairs and table made of plastic?"
+        },
+        {
+          "role": "gpt",
+          "content": "The chairs and table are described as wooden, so mentioning them as made of plastic is misleading information."
+        }
+      ]
+    },
+    {
+      "sample_id": "791",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0029151439666748047,
+        "custom_fasttext_core_fasttext_score": 5.507469177246094e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 230
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "791_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Is there a swimming pool in the image?[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "There is no mention of a swimming pool in any of the provided instructions, so asking about its presence creates confusion and suggests that there might be a swimming pool in the image."
+        }
+      ]
+    },
+    {
+      "sample_id": "10589",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 8.58306884765625e-06,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 106
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "10589_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Does the tall building have an orange and white stripe pattern?[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "No, it's not mentioned in the image."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,285 @@
+{
+  "tar": "000000.tar",
+  "samples": [
+    {
+      "sample_id": "147",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 133
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "147_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Read and output the words from this image with high accuracy."
+        },
+        {
+          "role": "gpt",
+          "content": "These support costs are a big drain on America's dollar reserves."
+        }
+      ]
+    },
+    {
+      "sample_id": "9",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.023861944675445557,
+        "custom_fasttext_core_fasttext_score": 0.00018912553787231445
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 230
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "9_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Transcribe the textual content of this image while maintaining its original structure.[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "He believes that the House of Lords should be abolished and that Labour should not take any steps which would appear to\" prop up\" an out-"
+        }
+      ]
+    },
+    {
+      "sample_id": "132",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 8.58306884765625e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 162
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "132_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Detect and transcribe text from the image, handling different fonts and sizes.[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "But he said discussions\" on a higher level than in the past\" might be useful."
+        }
+      ]
+    },
+    {
+      "sample_id": "50",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 143
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "50_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Please recognize and extract all text appearing in the image."
+        },
+        {
+          "role": "gpt",
+          "content": "These plans do not give the Africans the overall majority they are seeking."
+        }
+      ]
+    },
+    {
+      "sample_id": "18",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0008031725883483887,
+        "custom_fasttext_core_fasttext_score": 1.0132789611816406e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 224
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "18_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Please recognize and extract all text appearing in the image."
+        },
+        {
+          "role": "gpt",
+          "content": "THE two rival African Nationalist Parties of Northern Rhodesia have agreed to get together to face the challenge from Sir Roy Welensky, the Federal Premier."
+        }
+      ]
+    },
+    {
+      "sample_id": "69",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 110
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "69_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Read and extract all visible words from this image as accurately as possible.[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "But he told MPs yesterday:"
+        }
+      ]
+    },
+    {
+      "sample_id": "108",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 1.430511474609375e-06,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 176
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "108_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Read and output the words from this image with high accuracy."
+        },
+        {
+          "role": "gpt",
+          "content": "He said these concerned Mr. Weaver's alleged association with organisations black- listed by the Government."
+        }
+      ]
+    },
+    {
+      "sample_id": "97",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0007149577140808105,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 222
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "97_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Identify and return the text captured in this image while preserving formatting.[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "Senator Robertson later disclosed he had sent a letter to Mr. Kennedy saying he had received several complaints about Weaver's loyalty."
+        }
+      ]
+    },
+    {
+      "sample_id": "123",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 1.2636184692382812e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 168
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "123_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Analyze the image for text and return the extracted content in structured format.[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "He did not mention personal talks with Dr. Adenauer, the West German Chancellor."
+        }
+      ]
+    },
+    {
+      "sample_id": "151",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 8.344650268554688e-06,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 162
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "151_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Convert any textual content in this image into a machine-readable format."
+        },
+        {
+          "role": "gpt",
+          "content": "And, since this is election year in West Germany, Dr. Adenauer is in a tough spot."
+        }
+      ]
+    }
+  ]
+}

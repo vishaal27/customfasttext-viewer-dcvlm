@@ -1,0 +1,285 @@
+{
+  "tar": "000000.tar",
+  "samples": [
+    {
+      "sample_id": "452",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 84
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "452_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Offer a succinct explanation of the picture presented.[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "man dancing in a parade"
+        }
+      ]
+    },
+    {
+      "sample_id": "30383",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 107
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "30383_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Offer a succinct explanation of the picture presented.[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "\u0432\u0435\u0434\u0438\u0447\u0435\u0441\u043a\u0430\u044f \u043a\u0443\u043b\u044c\u0442\u0443\u0440\u0430, \u0438\u0441\u0442\u043e\u0440\u0438\u044f \u043b\u0430\u0442\u0438\u043d\u0441\u043a\u043e\u0439 \u0430\u043c\u0435\u0440\u0438\u043a\u0438"
+        }
+      ]
+    },
+    {
+      "sample_id": "80263",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 80
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "80263_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Render a clear and concise summary of the photo."
+        },
+        {
+          "role": "gpt",
+          "content": "Mercado nocturno - Kratie"
+        }
+      ]
+    },
+    {
+      "sample_id": "50415",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "ja",
+        "length_chars": 62
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "50415_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Describe the image concisely.[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "\u3010\u5168\u5e97\u6bd4\u8f03\u3011\u6771\u4eac\u90fd\u3067\u4e00\u756a\u30aa\u30b9\u30b9\u30e1\u306e\u7740\u7269\u8cb7\u53d6\u5e97\u306f\u3053\u3053!"
+        }
+      ]
+    },
+    {
+      "sample_id": "180476",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 6.341934204101562e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "vi",
+        "length_chars": 123
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "180476_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Write a terse but informative summary of the picture."
+        },
+        {
+          "role": "gpt",
+          "content": "T\u1ed5 ch\u1ee9c 'Festival V\u0103n h\u00f3a Vi\u1ec7t 2019' t\u1ea1i Ho\u00e0ng th\u00e0nh Th\u0103ng Long"
+        }
+      ]
+    },
+    {
+      "sample_id": "80333",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "zh",
+        "length_chars": 77
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "80333_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Write a terse but informative summary of the picture.[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "\u4e09\u4e9a\u6c14\u6e29\u56de\u5347 \u9e1f\u513f\u5728\u6728\u68c9\u82b1\u679d\u95f4\u98de\u821e"
+        }
+      ]
+    },
+    {
+      "sample_id": "10124",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0007262825965881348,
+        "custom_fasttext_core_fasttext_score": 6.079673767089844e-06
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 179
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "10124_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Provide a brief description of the given image.[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "1581383988 239 Top 5 of the theme parks in Malaysia that we - Top 5 of the theme parks in Malaysia that we recommend to visit"
+        }
+      ]
+    },
+    {
+      "sample_id": "30270",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "es",
+        "length_chars": 134
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "30270_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Offer a succinct explanation of the picture presented."
+        },
+        {
+          "role": "gpt",
+          "content": "Deyanira Mishari, , una l\u00edder ind\u00edgena comunitaria en el Amazonas peruano"
+        }
+      ]
+    },
+    {
+      "sample_id": "190236",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 51
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "190236_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Describe the image concisely."
+        },
+        {
+          "role": "gpt",
+          "content": "Chai Seller.jpg"
+        }
+      ]
+    },
+    {
+      "sample_id": "130593",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 2.300739288330078e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 153
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "130593_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Relay a brief, clear account of the picture shown.[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "Download Buddhist Monk Editorial Stock Image - Image: 25859754. \u0392\u03bf\u03c5\u03b4\u03b9\u03c3\u03c4\u03b9\u03ba\u03cc\u03c2 \u03bc\u03bf\u03bd\u03b1\u03c7\u03cc\u03c2 \u03c3\u03c4\u03bf\u03ba \u03b5\u03b9\u03ba\u03cc\u03bd\u03b5\u03c2"
+        }
+      ]
+    }
+  ]
+}

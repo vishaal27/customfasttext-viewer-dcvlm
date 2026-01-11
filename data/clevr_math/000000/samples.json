@@ -1,0 +1,285 @@
+{
+  "tar": "000000.tar",
+  "samples": [
+    {
+      "sample_id": "13062",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 50
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "13062_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Subtract 1 balls. How many balls are left?[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "2"
+        }
+      ]
+    },
+    {
+      "sample_id": "9664",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 68
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "9664_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Add 1 large green blocks. How many large green blocks exist?[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "1"
+        }
+      ]
+    },
+    {
+      "sample_id": "1581",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 71
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "1581_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Add 1 gray matte objects. How many gray matte objects are left?"
+        },
+        {
+          "role": "gpt",
+          "content": "2"
+        }
+      ]
+    },
+    {
+      "sample_id": "3019",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 74
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "3019_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Add 2 yellow rubber objects. How many yellow rubber objects exist?[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "3"
+        }
+      ]
+    },
+    {
+      "sample_id": "16106",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 52
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "16106_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Subtract 1 blocks. How many blocks are left?"
+        },
+        {
+          "role": "gpt",
+          "content": "1"
+        }
+      ]
+    },
+    {
+      "sample_id": "14713",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 54
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "14713_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Subtract all balls. How many objects are left?"
+        },
+        {
+          "role": "gpt",
+          "content": "5"
+        }
+      ]
+    },
+    {
+      "sample_id": "4741",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 65
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "4741_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Subtract all blue cylinders. How many cylinders are left?"
+        },
+        {
+          "role": "gpt",
+          "content": "2"
+        }
+      ]
+    },
+    {
+      "sample_id": "13471",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 58
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "13471_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Add 4 small spheres. How many small spheres exist?"
+        },
+        {
+          "role": "gpt",
+          "content": "5"
+        }
+      ]
+    },
+    {
+      "sample_id": "10783",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 83
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "10783_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Subtract all yellow balls. Subtract all red cubes. How many balls are left?"
+        },
+        {
+          "role": "gpt",
+          "content": "4"
+        }
+      ]
+    },
+    {
+      "sample_id": "4993",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 58
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "4993_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Subtract all cylinders. How many objects are left?[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "3"
+        }
+      ]
+    }
+  ]
+}

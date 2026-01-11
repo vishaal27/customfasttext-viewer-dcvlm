@@ -1,0 +1,285 @@
+{
+  "tar": "000000.tar",
+  "samples": [
+    {
+      "sample_id": "4444",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 84
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "4444_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Use paper clips to measure the line. The line is about (_) paper clips long.[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "2"
+        }
+      ]
+    },
+    {
+      "sample_id": "3813",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 34
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "3813_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]How many shapes are green?"
+        },
+        {
+          "role": "gpt",
+          "content": "5"
+        }
+      ]
+    },
+    {
+      "sample_id": "3396",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.010299086570739746,
+        "custom_fasttext_core_fasttext_score": 0.0001837611198425293
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 99
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "3396_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "What time is shown? Answer by typing a time word, not a number. It is (_) past eight.[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "quarter"
+        }
+      ]
+    },
+    {
+      "sample_id": "490",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 43
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "490_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "How many finger puppets are there?[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "10"
+        }
+      ]
+    },
+    {
+      "sample_id": "1694",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 41
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "1694_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]How many shapes are on the frame?"
+        },
+        {
+          "role": "gpt",
+          "content": "1"
+        }
+      ]
+    },
+    {
+      "sample_id": "6790",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 84
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "6790_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Use paper clips to measure the line. The line is about (_) paper clips long."
+        },
+        {
+          "role": "gpt",
+          "content": "3"
+        }
+      ]
+    },
+    {
+      "sample_id": "3387",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 9.083747863769531e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 123
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "3387_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Move the ruler to measure the length of the line to the nearest centimeter. The line is about (_) centimeters long.[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "9"
+        }
+      ]
+    },
+    {
+      "sample_id": "3191",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 35
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "3191_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "How many circles are there?[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "7"
+        }
+      ]
+    },
+    {
+      "sample_id": "6293",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 81
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "6293_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "There are 4 snails in the top row. How many snails are in the bottom row?[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "3"
+        }
+      ]
+    },
+    {
+      "sample_id": "4790",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 89
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "4790_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]There are 5 cars in the top ten frame. How many cars are in the bottom ten frame?"
+        },
+        {
+          "role": "gpt",
+          "content": "6"
+        }
+      ]
+    }
+  ]
+}

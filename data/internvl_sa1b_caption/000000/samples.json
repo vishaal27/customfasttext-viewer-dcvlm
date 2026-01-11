@@ -1,0 +1,235 @@
+{
+  "tar": "000000.tar",
+  "samples": [
+    {
+      "sample_id": "0000244_en",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0005730390548706055,
+        "custom_fasttext_core_fasttext_score": 4.5418739318847656e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 653
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "0000244_en.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "The image depicts a bustling street scene with a prominent yellow church featuring twin spires in the background. The church is adorned with a red roof and surrounded by lush green trees. A roundabout with a statue at its center is situated in the foreground, marked by a red and white striped border. Various vehicles, including cars and motorcycles, are navigating the roundabout and the adjacent streets, which are lined with more trees and buildings. A large red banner hangs on a tree on the right side of the image, though the text is not legible. The sky is clear, suggesting a sunny day."
+        }
+      ]
+    },
+    {
+      "sample_id": "0000068_en",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0017572641372680664,
+        "custom_fasttext_core_fasttext_score": 9.894371032714844e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 542
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "0000068_en.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "The image captures a stone tower, with a battlement design, set against a clear blue sky. In the foreground, there is a detailed wooden sculpture resembling a tree with intricate carvings of faces and mythical creatures. Snow lightly dusts the sculpture and the surrounding area. Adjacent to the sculpture is a red Coca-Cola umbrella with the brand's logo, positioned above a table and chairs set for an outdoor caf\u00e9. The scene suggests a cold but sunny day in a park or a tourist area."
+        }
+      ]
+    },
+    {
+      "sample_id": "0000362_en",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0029952526092529297,
+        "custom_fasttext_core_fasttext_score": 0.0001188516616821289
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 508
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "0000362_en.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "The image shows a collection of Magic: The Gathering cards spread out on a dark surface. The cards have a distinct orange border and feature the game's logo prominently in the center. The text \"Magic: The Gathering\" is visible at the top of each card, and the word \"DECKMASTER\" is printed at the bottom. The cards are arranged in various orientations and some overlap others, but the details of the card faces, such as illustrations or text, are not visible in the image."
+        }
+      ]
+    },
+    {
+      "sample_id": "0000024_en",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0007699728012084961,
+        "custom_fasttext_core_fasttext_score": 2.3365020751953125e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 617
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "0000024_en.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "The image depicts a bustling traditional street scene with people walking along a narrow, paved pathway. The architecture is distinctly Japanese, featuring old-style wooden buildings with tiled roofs. Various shops and establishments line the street, some displaying signs in Japanese, indicating their names and types of businesses. The scene is set against a backdrop of hills and greenery, suggesting a mountainous or rural location. The atmosphere appears lively with groups of people, including tourists, some of whom are wearing winter clothing, indicating a cooler climate."
+        }
+      ]
+    },
+    {
+      "sample_id": "0000498_zh",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "zh",
+        "length_chars": 215
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "0000498_zh.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "\u56fe\u50cf\u4e2d\u5c55\u793a\u4e86\u4e00\u5c0a\u7ad9\u7acb\u7684\u96d5\u50cf\uff0c\u96d5\u50cf\u5168\u8eab\u4e3a\u6df1\u84dd\u8272\uff0c\u5934\u90e8\u88ab\u6a21\u7cca\u5904\u7406\u3002\u96d5\u50cf\u8eab\u7a7f\u4f20\u7edf\u7684\u5370\u5ea6\u670d\u9970\uff0c\u4e0a\u8eab\u62ab\u7740\u7eff\u8272\u7684\u5e03\u6599\uff0c\u4e0b\u8eab\u5219\u56f4\u7740\u767d\u8272\u548c\u9ec4\u8272\u76f8\u95f4\u7684\u7eb1\u4e3d\u3002\u96d5\u50cf\u7684\u8116\u5b50\u4e0a\u6302\u7740\u4e00\u4e32\u9ed1\u8272\u7684\u73e0\u5b50\uff0c\u53f3\u624b\u62ff\u7740\u4e00\u6839\u9ed1\u8272\u7684\u6743\u6756\uff0c\u5de6\u624b\u63e1\u7740\u4e00\u4e32\u7c89\u8272\u7684\u82b1\u73af\u3002\u96d5\u50cf\u811a\u8e29\u5728\u4e00\u4e2a\u9ed1\u8272\u7684\u57fa\u5ea7\u4e0a\uff0c\u80cc\u666f\u4e3a\u660e\u4eae\u7684\u9ec4\u8272\u5899\u58c1\uff0c\u5899\u58c1\u4e0a\u6709\u4e00\u4e9b\u88c5\u9970\u6027\u7684\u7eb9\u7406\u3002"
+        }
+      ]
+    },
+    {
+      "sample_id": "0000323_zh",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "zh",
+        "length_chars": 195
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "0000323_zh.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "\u5728\u5915\u9633\u7684\u6620\u7167\u4e0b\uff0c\u4e00\u4e2a\u6237\u5916\u9732\u53f0\u533a\u57df\u663e\u5f97\u683c\u5916\u6e29\u99a8\u3002\u9732\u53f0\u7684\u906e\u9633\u68da\u4e0a\u6302\u7740\u51e0\u76cf\u4e32\u706f\uff0c\u8425\u9020\u51fa\u6d6a\u6f2b\u7684\u6c1b\u56f4\u3002\u5de6\u4fa7\u662f\u4e00\u4e2a\u91d1\u5c5e\u5236\u7684\u623f\u8f66\uff0c\u53f3\u4fa7\u505c\u7740\u4e00\u8f86\u9ed1\u8272\u6c7d\u8f66\u3002\u524d\u666f\u4e2d\u53ef\u4ee5\u770b\u5230\u51e0\u628a\u9ad8\u811a\u6905\u548c\u6728\u8d28\u684c\u5b50\uff0c\u4e00\u4e2a\u4eba\u7ad9\u5728\u4e2d\u95f4\uff0c\u9762\u5411\u8fdc\u5904\u7684\u98ce\u666f\u3002\u8fdc\u5904\u7684\u5929\u7a7a\u88ab\u5915\u9633\u67d3\u6210\u4e86\u6a59\u9ec4\u8272\uff0c\u7ed9\u6574\u4e2a\u573a\u666f\u589e\u6dfb\u4e86\u4e00\u62b9\u6e29\u6696\u7684\u8272\u8c03\u3002"
+        }
+      ]
+    },
+    {
+      "sample_id": "0000250_en",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00012743473052978516,
+        "custom_fasttext_core_fasttext_score": 1.7881393432617188e-06
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 493
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "0000250_en.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "The image features a person in a black military uniform adorned with various medals and insignia, speaking at a podium in front of a backdrop that reads \"1st Division, King's Guard.\" The individual is gesturing with their hands while addressing an audience, and there is a microphone positioned in front of them. The backdrop has a pink pattern, and there are some partially visible golden characters to the left of the text."
+        }
+      ]
+    },
+    {
+      "sample_id": "0000239_en",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 1.5497207641601562e-06,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 472
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "0000239_en.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "The image shows a silver-colored minivan driving on a road, with a clear view of its side profile. The vehicle has tinted windows, a visible side mirror, and five-spoke alloy wheels. In the background, there are several elements including a red truck with people on top, a white building with a glass facade, a tree, and a utility pole with electrical wires above. The sky is partly cloudy, suggesting it is daytime."
+        }
+      ]
+    },
+    {
+      "sample_id": "0000008_en",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0009327530860900879,
+        "custom_fasttext_core_fasttext_score": 6.866455078125e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 468
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "0000008_en.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "The image shows a vibrant bird perched on a cable wire against a blurred background of greenery and soft light. The bird has a bright green body, a yellow breast, and a black mask around its eyes. It is facing to the right with its tail feathers extended. The lighting highlights the bird's colors and creates a contrast with the soft, out-of-focus background, emphasizing the bird as the focal point."
+        }
+      ]
+    },
+    {
+      "sample_id": "0000075_en",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0006986856460571289,
+        "custom_fasttext_core_fasttext_score": 1.5497207641601562e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 545
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "0000075_en.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "The image depicts an opulent, yellow Baroque-style palace with green shutters and white accents. The building features a symmetrical facade with an array of arched windows and doors, and a central staircase leading up to the main entrance. The roof is adorned with statues and decorative elements, and a clock is visible at the center of the upper facade. The palace is framed by a clear blue sky with scattered white clouds, and the foreground shows a spacious, paved courtyard."
+        }
+      ]
+    }
+  ]
+}

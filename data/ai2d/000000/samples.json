@@ -1,0 +1,285 @@
+{
+  "tar": "000000.tar",
+  "samples": [
+    {
+      "sample_id": "693",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 46
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "693_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nWhich label represents volcanic neck?"
+        },
+        {
+          "role": "gpt",
+          "content": "D"
+        }
+      ]
+    },
+    {
+      "sample_id": "773",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0012760162353515625,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 166
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "773_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nIf the small fish population of the given ecosystem was to be removed which organism's population would most likely see a direct decrease as a result?"
+        },
+        {
+          "role": "gpt",
+          "content": "Mackerel"
+        }
+      ]
+    },
+    {
+      "sample_id": "933",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 58
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "933_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nWhich label represents the long , thin antennae ?"
+        },
+        {
+          "role": "gpt",
+          "content": "E"
+        }
+      ]
+    },
+    {
+      "sample_id": "185",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 81
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "185_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nWhat would happen if the snail population would increase?"
+        },
+        {
+          "role": "gpt",
+          "content": "fewer oak leaves"
+        }
+      ]
+    },
+    {
+      "sample_id": "635",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 34
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "635_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nWhat is the embryo stage?"
+        },
+        {
+          "role": "gpt",
+          "content": "C"
+        }
+      ]
+    },
+    {
+      "sample_id": "595",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 87
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "595_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nFrom the above food web diagram, which species provide energy for snakes"
+        },
+        {
+          "role": "gpt",
+          "content": "rodents"
+        }
+      ]
+    },
+    {
+      "sample_id": "323",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 43
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "323_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nWhich letter represents the Earth?"
+        },
+        {
+          "role": "gpt",
+          "content": "A"
+        }
+      ]
+    },
+    {
+      "sample_id": "419",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00013184547424316406,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 102
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "419_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nFrom the above food web diagram, if all the grass were removed which species will starve"
+        },
+        {
+          "role": "gpt",
+          "content": "rabbit"
+        }
+      ]
+    },
+    {
+      "sample_id": "572",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 42
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "572_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nWhat is a predator and prey?"
+        },
+        {
+          "role": "gpt",
+          "content": "spider"
+        }
+      ]
+    },
+    {
+      "sample_id": "845",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 53
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "845_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nWhat is the outermost part of the earth?"
+        },
+        {
+          "role": "gpt",
+          "content": "Crust"
+        }
+      ]
+    }
+  ]
+}

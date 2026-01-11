@@ -1,0 +1,225 @@
+{
+  "tar": "000000.tar",
+  "samples": [
+    {
+      "sample_id": "44658",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1105
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "You are a Python programmer skilled in mathematical modeling. Write a Python program to solve the following problem and display the result:\n\n \"statement 1\": Pavan travelled for 11 hours, \"statement 2\" :Pavan travelled for more than 11 hours, \"options: \" Entailment or contradiction or neutral?"
+        },
+        {
+          "role": "gpt",
+          "content": "Here\u2019s a Python program that solves the problem and prints the result:\n\n```python\ndef compare_statements(hours1, hours2):\n    \"\"\"\n    This function compares two statements about Pavan's travel time and determines whether they are entailment, contradiction, or neutral.\n    \n    Parameters:\n    hours1 (int): The time Pavan travelled in statement 1.\n    hours2 (int): The time Pavan travelled in statement 2.\n    \n    Returns:\n    str: A string indicating whether the statements are entailment, contradiction, or neutral.\n    \"\"\"\n    \n    # Compare the travel times\n    if hours1 == hours2:\n        return \"entailment\"\n    elif hours1 < hours2:\n        return \"contradiction\"\n    else:\n        return \"neutral\"\n\n\nhours1 = 11\nhours2 = 12\n\nprint(compare_statements(hours1, hours2))\n```\n\nFinal Answer: contradiction"
+        }
+      ]
+    },
+    {
+      "sample_id": "47391",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 2.574920654296875e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 2520
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Write a Python program that solves the following math problem step-by-step and outputs the final answer:\n\nCheckMate forecasts that its dividend will grow at 20% per year for the next four years before settling down at a constant 8% forever. Dividend (current year,2016) = $12; expected rate of return = 15%. What is the fair value of the stock now?"
+        },
+        {
+          "role": "gpt",
+          "content": "Here is a Python program that solves this step-by-step:\n\n```python\ndef calculate_stock_value(dividend_growth_rate_short_term, short_term_years, dividend_growth_rate_long_term, current_dividend, expected_rate_of_return):\n    \"\"\"\n    This function calculates the fair value of a stock based on the dividend growth rates, current dividend and expected rate of return.\n    \n    Parameters:\n    dividend_growth_rate_short_term (float): The dividend growth rate for the short term.\n    short_term_years (int): The number of years for the short term.\n    dividend_growth_rate_long_term (float): The dividend growth rate for the long term.\n    current_dividend (float): The current dividend.\n    expected_rate_of_return (float): The expected rate of return.\n    \n    Returns:\n    float: The fair value of the stock.\n    \"\"\"\n    \n    # Calculate the dividends for the short term\n    short_term_dividends = [current_dividend * ((1 + dividend_growth_rate_short_term) ** i) for i in range(1, short_term_years + 1)]\n    \n    # Calculate the present value of the short term dividends\n    short_term_dividends_present_value = sum([dividend / ((1 + expected_rate_of_return) ** i) for i, dividend in enumerate(short_term_dividends, 1)])\n    \n    # Calculate the dividend for the first year of the long term\n    long_term_dividend = current_dividend * ((1 + dividend_growth_rate_short_term) ** short_term_years) * (1 + dividend_growth_rate_long_term)\n    \n    # Calculate the present value of the long term dividends\n    long_term_dividends_present_value = long_term_dividend / (expected_rate_of_return - dividend_growth_rate_long_term) / ((1 + expected_rate_of_return) ** short_term_years)\n    \n    # Calculate the fair value of the stock\n    stock_value = short_term_dividends_present_value + long_term_dividends_present_value\n    \n    return stock_value\n\ndividend_growth_rate_short_term = 0.20\nshort_term_years = 4\ndividend_growth_rate_long_term = 0.08\ncurrent_dividend = 12\nexpected_rate_of_return = 0.15\n\n\nprint(calculate_stock_value(dividend_growth_rate_short_term, short_term_years, dividend_growth_rate_long_term, current_dividend, expected_rate_of_return))\n```\n\nFinal Answer: 273.0"
+        }
+      ]
+    },
+    {
+      "sample_id": "88436",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 1.4185905456542969e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 2165
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "You are an expert Python programmer and statistician. Write a Python program to solve the following probability/statistics problem. Provide step-by-step reasoning and calculate the final answer using Python code:\n\nA contractor undertakes to do a job within 100 days and hires 10 people to do it. After 20 days, he realizes that one fourth of the work is done so he fires 2 people. In how many more days W will the work get over?\nAnswer Choices: (A) 60 (B) W=70 (C) W=75 (D) W=80 (E) W=100"
+        },
+        {
+          "role": "gpt",
+          "content": "This is a Python program that solves the problem step-by-step:\n\n```python\ndef calculate_remaining_days(initial_days, initial_people, days_passed, work_done, people_fired):\n    \"\"\"\n    This function calculates the remaining days to complete a job after a certain amount of work has been done and some people have been fired.\n\n    Parameters:\n    initial_days (int): The initial number of days planned to complete the job.\n    initial_people (int): The initial number of people hired to do the job.\n    days_passed (int): The number of days passed since the start of the job.\n    work_done (float): The fraction of the work that has been done.\n    people_fired (int): The number of people fired.\n\n    Returns:\n    remaining_days (int): The number of additional days needed to complete the job.\n    \"\"\"\n    # Calculate the remaining work to be done.\n    remaining_work = 1 - work_done\n\n    # Calculate the remaining people after firing.\n    remaining_people = initial_people - people_fired\n\n    # Calculate the rate of work per day per person.\n    work_rate = work_done / (initial_people * days_passed)\n\n    # Calculate the remaining days to complete the job.\n    # Remaining days = Remaining work / (Work rate * Remaining people).\n    remaining_days = remaining_work / (work_rate * remaining_people)\n\n    return remaining_days\n\n\ninitial_days = 100\ninitial_people = 10\ndays_passed = 20\nwork_done = 0.25\npeople_fired = 2\nremaining_days = calculate_remaining_days(initial_days, initial_people, days_passed, work_done, people_fired)\n\nanswers = ['A', 'B', 'C', 'D', 'E']\noptions = [60, 70, 75, 80, 100]\nindex = options.index(remaining_days)\n\nprint(answers[index])\n```\n\nFinal Answer: C"
+        }
+      ]
+    },
+    {
+      "sample_id": "31967",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1429
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "You are an expert Python programmer and statistician. Write a Python program to solve the following probability/statistics problem. Provide step-by-step reasoning and calculate the final answer using Python code:\n\na man \u2019 s wages were decreased by 50 % . again , the reduced wages were increased by 50 % . he has a loss of ?"
+        },
+        {
+          "role": "gpt",
+          "content": "Here's a Python program that solves the problem step-by-step:\n\n```python\ndef calculate_loss(initial_wage, first_percentage, second_percentage):\n    \"\"\"\n    This function calculates the loss of a man's wages after they were decreased by a certain percentage and then increased by another percentage.\n    \n    Parameters:\n    initial_wage (float): The initial wage of the man.\n    first_percentage (float): The percentage by which the wages were decreased.\n    second_percentage (float): The percentage by which the reduced wages were increased.\n    \n    Returns:\n    float: The loss of the man's wages in percentage.\n    \"\"\"\n    \n    # Calculate the reduced wage\n    reduced_wage = initial_wage * (1 - first_percentage / 100)\n    \n    # Calculate the increased wage\n    increased_wage = reduced_wage * (1 + second_percentage / 100)\n    \n    # Calculate the loss\n    loss = (initial_wage - increased_wage) / initial_wage * 100\n    \n    return loss\n\n\ninitial_wage = 1\nfirst_percentage = 50\nsecond_percentage = 50\n\nprint(calculate_loss(initial_wage, first_percentage, second_percentage))\n```\n\nFinal Answer: 25"
+        }
+      ]
+    },
+    {
+      "sample_id": "37102",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0005778074264526367,
+        "custom_fasttext_core_fasttext_score": 2.300739288330078e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1363
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "You are a Python programmer skilled in mathematical modeling. Write a Python program to solve the following problem and display the result:\n\nPassage: In the county, the population was spread out with 25.60% under the age of 18, 9.20% from 18 to 24, 32.20% from 25 to 44, 22.30% from 45 to 64, and 10.70% who were 65 years of age or older. The median age was 34 years. For every 100 females there were 103.50 males. For every 100 females age 18 and over, there were 102.80 males. Question: How many percent were not from 45 to 64?"
+        },
+        {
+          "role": "gpt",
+          "content": "Here's a Python program that calculates the solution to this problem:\n\n```python\ndef percent_not_in_age_group(age_45_64):\n    \"\"\"\n    This function calculates the percentage of the population that is not in the age group 45 to 64.\n\n    Parameters:\n    age_45_64 (float): The percentage of the population in the age group 45 to 64.\n\n    Returns:\n    percent_not_in_age_group (float): The percentage of the population that is not in the age group 45 to 64.\n    \"\"\"\n    # The total population is considered as 100%.\n    # So, the percentage of the population that is not in the age group 45 to 64 is 100% - the percentage in the age group 45 to 64.\n    percent_not_in_age_group = 100 - age_45_64\n\n    return percent_not_in_age_group\n\n\nage_45_64 = 22.30\npercent = percent_not_in_age_group(age_45_64)\nprint(percent)\n```\n\nFinal Answer: 77.7"
+        }
+      ]
+    },
+    {
+      "sample_id": "83213",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 2.1457672119140625e-06,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1087
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "You are a Python programmer. Write a Python program that solves the following algebraic/geometrical problem step-by-step and outputs the final answer:\n\nWhat is the maximum number of points that 10 circles of different radii intersect?\nAnswer Choices: (A) 24 (B) 26 (C) 33 (D) 90 (E) 100"
+        },
+        {
+          "role": "gpt",
+          "content": "Here's a Python program that solves this mathematical problem step-by-step:\n\n```python\ndef max_intersect_points(num_of_circles):\n    \"\"\"\n    This function calculates the maximum number of points that a given number of circles of different radii can intersect.\n\n    Parameters:\n    num_of_circles (int): The number of circles.\n\n    Returns:\n    max_points (int): The maximum number of intersection points.\n    \"\"\"\n    # The maximum number of intersection points that can be formed by n circles is n*(n-1).\n    max_points = num_of_circles * (num_of_circles - 1)\n\n    return max_points\n\n\nnum_of_circles = 10\nmax_points = max_intersect_points(num_of_circles)\n\nanswers = ['A', 'B', 'C', 'D', 'E']\noptions = [24, 26, 33, 90, 100]\nindex = options.index(max_points)\n\nprint(answers[index])\n```\n\nFinal Answer: D"
+        }
+      ]
+    },
+    {
+      "sample_id": "31835",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 637
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "You are a Python expert. Write a Python program to solve the following problem and explain the solution:\n\n562 \u00e3 \u2014 99 = ?"
+        },
+        {
+          "role": "gpt",
+          "content": "Here's a Python program that solves the problem and returns the solution:\n\n```python\ndef multiplication(num1, num2):\n    \"\"\"\n    This function performs the multiplication of two numbers.\n    \n    Parameters:\n    num1 (int): The first number.\n    num2 (int): The second number.\n    \n    Returns:\n    int: The product of the multiplication.\n    \"\"\"\n    \n    # Perform the multiplication\n    product = num1 * num2\n    \n    return product\n\n\nnum1 = 562\nnum2 = 99\n\nprint(multiplication(num1, num2))\n```\n\nFinal Answer: 55638"
+        }
+      ]
+    },
+    {
+      "sample_id": "21351",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 927
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "You are a Python expert. Write a Python program to solve the following problem and explain the solution:\n\na train running at the speed of 90 km / hr crosses a pole in 6 seconds . find the length of the train ."
+        },
+        {
+          "role": "gpt",
+          "content": "Here is a Python program that solves this step-by-step:\n\n```python\ndef calculate_length(speed, time):\n    \"\"\"\n    This function calculates the length of a train based on the speed of the train and the time it takes to cross a pole.\n    \n    Parameters:\n    speed (float): The speed of the train in km/hr.\n    time (int): The time in seconds it takes for the train to cross a pole.\n    \n    Returns:\n    float: The length of the train in meters.\n    \"\"\"\n    \n    # Convert speed from km/hr to m/s\n    speed_m_s = speed * 1000 / 3600\n    \n    # Calculate the length of the train\n    length = speed_m_s * time\n    \n    return length\n\n\nspeed = 90\ntime = 6\n\nprint(calculate_length(speed, time))\n```\n\nFinal Answer: 150 meter"
+        }
+      ]
+    },
+    {
+      "sample_id": "6441",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 6.556510925292969e-06,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1875
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "You are an expert Python programmer and statistician. Write a Python program to solve the following probability/statistics problem. Provide step-by-step reasoning and calculate the final answer using Python code:\n\nLuca went to a sandwich shop for lunch. The sandwich he bought was normally $8, but he had a coupon for a quarter of the price off. He then upgraded it with sliced avocado for an extra dollar. After adding a drink and a $3 salad, his total lunch bill was $12. How many dollars did Luca pay for his drink?"
+        },
+        {
+          "role": "gpt",
+          "content": "Here's a Python program that solves the problem step-by-step:\n\n```python\ndef calculate_drink_price(sandwich_price, discount_fraction, avocado_price, salad_price, total_bill):\n    \"\"\"\n    This function calculates the price of the drink based on the price of the sandwich, the discount fraction, the price of the avocado, the price of the salad, and the total bill.\n    \n    Parameters:\n    sandwich_price (float): The price of the sandwich.\n    discount_fraction (float): The fraction of the price that was discounted.\n    avocado_price (float): The price of the avocado.\n    salad_price (float): The price of the salad.\n    total_bill (float): The total bill.\n    \n    Returns:\n    float: The price of the drink.\n    \"\"\"\n    \n    # Calculate the discounted price of the sandwich\n    discounted_sandwich_price = sandwich_price - sandwich_price * discount_fraction\n    \n    # Calculate the total price of the sandwich with avocado\n    total_sandwich_price = discounted_sandwich_price + avocado_price\n    \n    # Calculate the price of the drink\n    drink_price = total_bill - total_sandwich_price - salad_price\n    \n    return drink_price\n\n\nsandwich_price = 8\ndiscount_fraction = 0.25\navocado_price = 1\nsalad_price = 3\ntotal_bill = 12\n\nprint(calculate_drink_price(sandwich_price, discount_fraction, avocado_price, salad_price, total_bill))\n```\n\nFinal Answer: 2"
+        }
+      ]
+    },
+    {
+      "sample_id": "91182",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0004394650459289551,
+        "custom_fasttext_core_fasttext_score": 1.1324882507324219e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1267
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "You are a Python programmer. Write a Python program that calculates the answer to the following problem and prints the result:\n\nA little boy is flying a kite. The string of the kite makes an angle of 30o with the ground. If the height of the kite is h = 24 m, find the length (in meters) of the string that the boy has used.\nAnswer Choices: (A) 56 (B) 28 (C) 48 (D) 24 (E) 26"
+        },
+        {
+          "role": "gpt",
+          "content": "Here's a Python program that solves the problem step-by-step:\n\n```python\nimport math\n\ndef length_of_string(angle, height):\n    \"\"\"\n    This function calculates the length of the string used to fly a kite.\n\n    Parameters:\n    angle (float): The angle that the string makes with the ground (in degrees).\n    height (float): The height of the kite (in meters).\n\n    Returns:\n    length (float): The length of the string (in meters).\n    \"\"\"\n    # Convert the angle from degrees to radians.\n    angle_in_radians = math.radians(angle)\n\n    # Calculate the length of the string.\n    # Length = Height / sin(Angle).\n    length = height / math.sin(angle_in_radians)\n\n    return length\n\n\nangle = 30\nheight = 24\nlength = length_of_string(angle, height)\n\nanswers = ['A', 'B', 'C', 'D', 'E']\noptions = [56, 28, 48, 24, 26]\nindex = options.index(round(length))\n\nprint(answers[index])\n```\n\nFinal Answer: C"
+        }
+      ]
+    }
+  ]
+}

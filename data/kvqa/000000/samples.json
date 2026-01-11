@@ -1,0 +1,805 @@
+{
+  "tar": "000000.tar",
+  "samples": [
+    {
+      "sample_id": "35611",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 1.2636184692382812e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 268
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "35611_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Who is the person in the image?"
+        },
+        {
+          "role": "gpt",
+          "content": "Nicol\u00e1s Terol"
+        },
+        {
+          "role": "human",
+          "content": "Was the person in the image born after the end of World War II?"
+        },
+        {
+          "role": "gpt",
+          "content": "Yes"
+        },
+        {
+          "role": "human",
+          "content": "In which country was the person in the image born?"
+        },
+        {
+          "role": "gpt",
+          "content": "Spain"
+        },
+        {
+          "role": "human",
+          "content": "In which continent was the person in the image born?"
+        },
+        {
+          "role": "gpt",
+          "content": "Europe"
+        },
+        {
+          "role": "human",
+          "content": "Is the person in the image an actor?"
+        },
+        {
+          "role": "gpt",
+          "content": "No"
+        }
+      ]
+    },
+    {
+      "sample_id": "29788",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 2.5272369384765625e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 325
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "29788_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Who is the person in the image?"
+        },
+        {
+          "role": "gpt",
+          "content": "Leonardo Sciascia"
+        },
+        {
+          "role": "human",
+          "content": "For how many years did the person in the image live?"
+        },
+        {
+          "role": "gpt",
+          "content": "68"
+        },
+        {
+          "role": "human",
+          "content": "Was the person in the image born after the end of World War II?"
+        },
+        {
+          "role": "gpt",
+          "content": "No"
+        },
+        {
+          "role": "human",
+          "content": "In which country was the person in the image born?"
+        },
+        {
+          "role": "gpt",
+          "content": "Italy"
+        },
+        {
+          "role": "human",
+          "content": "In which continent was the person in the image born?"
+        },
+        {
+          "role": "gpt",
+          "content": "Europe"
+        },
+        {
+          "role": "human",
+          "content": "Is the person in the image an actor?"
+        },
+        {
+          "role": "gpt",
+          "content": "No"
+        }
+      ]
+    },
+    {
+      "sample_id": "32334",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 2.1576881408691406e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 276
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "32334_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Who is the person in the image?"
+        },
+        {
+          "role": "gpt",
+          "content": "Karel Dobr\u00fd"
+        },
+        {
+          "role": "human",
+          "content": "Was the person in the image born after the end of World War II?"
+        },
+        {
+          "role": "gpt",
+          "content": "Yes"
+        },
+        {
+          "role": "human",
+          "content": "In which country was the person in the image born?"
+        },
+        {
+          "role": "gpt",
+          "content": "Czech Republic"
+        },
+        {
+          "role": "human",
+          "content": "In which continent was the person in the image born?"
+        },
+        {
+          "role": "gpt",
+          "content": "Europe"
+        },
+        {
+          "role": "human",
+          "content": "Is the person in the image an actor?"
+        },
+        {
+          "role": "gpt",
+          "content": "Yes"
+        }
+      ]
+    },
+    {
+      "sample_id": "45472",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 5.161762237548828e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1144
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "45472_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Who is in the left?"
+        },
+        {
+          "role": "gpt",
+          "content": "Susilo Bambang Yudhoyono"
+        },
+        {
+          "role": "human",
+          "content": "Who is in the right?"
+        },
+        {
+          "role": "gpt",
+          "content": "Najib Razak"
+        },
+        {
+          "role": "human",
+          "content": "Who is to the left of Susilo Bambang Yudhoyono?"
+        },
+        {
+          "role": "gpt",
+          "content": "Najib Razak"
+        },
+        {
+          "role": "human",
+          "content": "Who is to the right of Najib Razak?"
+        },
+        {
+          "role": "gpt",
+          "content": "Susilo Bambang Yudhoyono"
+        },
+        {
+          "role": "human",
+          "content": "Who among the people in the image is the eldest?"
+        },
+        {
+          "role": "gpt",
+          "content": "Person in the left"
+        },
+        {
+          "role": "human",
+          "content": "What is the age gap between these two people in image?"
+        },
+        {
+          "role": "gpt",
+          "content": "4 years"
+        },
+        {
+          "role": "human",
+          "content": "Who among the people in the image were born after the end of World War II?"
+        },
+        {
+          "role": "gpt",
+          "content": "Both"
+        },
+        {
+          "role": "human",
+          "content": "How many people in this image were born in Malaysia?"
+        },
+        {
+          "role": "gpt",
+          "content": "1"
+        },
+        {
+          "role": "human",
+          "content": "Were all the people in the image born in the same country?"
+        },
+        {
+          "role": "gpt",
+          "content": "No"
+        },
+        {
+          "role": "human",
+          "content": "How many people in this image were born in Asia?"
+        },
+        {
+          "role": "gpt",
+          "content": "2"
+        },
+        {
+          "role": "human",
+          "content": "Were all the people in the image born in the same continent?"
+        },
+        {
+          "role": "gpt",
+          "content": "Yes"
+        },
+        {
+          "role": "human",
+          "content": "Who among the people in the image studied at the Gadjah Mada University?"
+        },
+        {
+          "role": "gpt",
+          "content": "Person in the right"
+        },
+        {
+          "role": "human",
+          "content": "Who among the people in the image ever married to Rosmah Mansor?"
+        },
+        {
+          "role": "gpt",
+          "content": "Person in the right"
+        },
+        {
+          "role": "human",
+          "content": "How many people in the image belong to Democratic Party?"
+        },
+        {
+          "role": "gpt",
+          "content": "1"
+        },
+        {
+          "role": "human",
+          "content": "Do people in the image belong to the same political party?"
+        },
+        {
+          "role": "gpt",
+          "content": "No"
+        },
+        {
+          "role": "human",
+          "content": "Who is the founder of the political party to which person in the right belongs to?"
+        },
+        {
+          "role": "gpt",
+          "content": "Onn Jaafar"
+        },
+        {
+          "role": "human",
+          "content": "Who is a military officer among the people in the image?"
+        },
+        {
+          "role": "gpt",
+          "content": "Person in the left"
+        },
+        {
+          "role": "human",
+          "content": "Do all the people in the image have a common occupation?"
+        },
+        {
+          "role": "gpt",
+          "content": "Yes"
+        }
+      ]
+    },
+    {
+      "sample_id": "46328",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 7.62939453125e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 891
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "46328_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Who is in the left?[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "Phil Silvers"
+        },
+        {
+          "role": "human",
+          "content": "Who is in the right?"
+        },
+        {
+          "role": "gpt",
+          "content": "Julie Wilson"
+        },
+        {
+          "role": "human",
+          "content": "Who is to the left of Phil Silvers?"
+        },
+        {
+          "role": "gpt",
+          "content": "Julie Wilson"
+        },
+        {
+          "role": "human",
+          "content": "Who is to the right of Julie Wilson?"
+        },
+        {
+          "role": "gpt",
+          "content": "Phil Silvers"
+        },
+        {
+          "role": "human",
+          "content": "Who among the people in the image is the eldest?"
+        },
+        {
+          "role": "gpt",
+          "content": "Person in the left"
+        },
+        {
+          "role": "human",
+          "content": "What is the age gap between these two people in image?"
+        },
+        {
+          "role": "gpt",
+          "content": "13 years"
+        },
+        {
+          "role": "human",
+          "content": "Who among the people in the image lived longest?"
+        },
+        {
+          "role": "gpt",
+          "content": "Person in the right"
+        },
+        {
+          "role": "human",
+          "content": "Who among the people in the image were born after the end of World War II?"
+        },
+        {
+          "role": "gpt",
+          "content": "None"
+        },
+        {
+          "role": "human",
+          "content": "How many people in this image were born in United States of America?"
+        },
+        {
+          "role": "gpt",
+          "content": "2"
+        },
+        {
+          "role": "human",
+          "content": "Were all the people in the image born in the same country?"
+        },
+        {
+          "role": "gpt",
+          "content": "Yes"
+        },
+        {
+          "role": "human",
+          "content": "How many people in this image were born in North America?"
+        },
+        {
+          "role": "gpt",
+          "content": "2"
+        },
+        {
+          "role": "human",
+          "content": "Were all the people in the image born in the same continent?"
+        },
+        {
+          "role": "gpt",
+          "content": "Yes"
+        },
+        {
+          "role": "human",
+          "content": "Who among the people in the image ever married to Jo-Carroll Dennison?"
+        },
+        {
+          "role": "gpt",
+          "content": "Person in the left"
+        },
+        {
+          "role": "human",
+          "content": "Who is a stage actor among the people in the image?"
+        },
+        {
+          "role": "gpt",
+          "content": "Both"
+        },
+        {
+          "role": "human",
+          "content": "Do all the people in the image have a common occupation?"
+        },
+        {
+          "role": "gpt",
+          "content": "Yes"
+        }
+      ]
+    },
+    {
+      "sample_id": "33647",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 7.355213165283203e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 307
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "33647_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Who is the person in the image?[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "Oscar Robertson"
+        },
+        {
+          "role": "human",
+          "content": "Was the person in the image born after the end of World War II?"
+        },
+        {
+          "role": "gpt",
+          "content": "No"
+        },
+        {
+          "role": "human",
+          "content": "In which country was the person in the image born?"
+        },
+        {
+          "role": "gpt",
+          "content": "United States of America"
+        },
+        {
+          "role": "human",
+          "content": "In which continent was the person in the image born?"
+        },
+        {
+          "role": "gpt",
+          "content": "North America"
+        },
+        {
+          "role": "human",
+          "content": "Is the person in the image a basketball player?"
+        },
+        {
+          "role": "gpt",
+          "content": "Yes"
+        }
+      ]
+    },
+    {
+      "sample_id": "15469",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 4.410743713378906e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 353
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "15469_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Who is the person in the image?[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "Rose Leslie"
+        },
+        {
+          "role": "human",
+          "content": "Was the person in the image born after the end of World War II?"
+        },
+        {
+          "role": "gpt",
+          "content": "Yes"
+        },
+        {
+          "role": "human",
+          "content": "In which year did the person in the image start professional activities?"
+        },
+        {
+          "role": "gpt",
+          "content": "2008"
+        },
+        {
+          "role": "human",
+          "content": "In which country was the person in the image born?"
+        },
+        {
+          "role": "gpt",
+          "content": "United Kingdom"
+        },
+        {
+          "role": "human",
+          "content": "In which continent was the person in the image born?"
+        },
+        {
+          "role": "gpt",
+          "content": "Europe"
+        },
+        {
+          "role": "human",
+          "content": "Is the person in the image an actor?"
+        },
+        {
+          "role": "gpt",
+          "content": "Yes"
+        }
+      ]
+    },
+    {
+      "sample_id": "18675",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 3.838539123535156e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 383
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "18675_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Who is the person in the image?[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "Simone Simon"
+        },
+        {
+          "role": "human",
+          "content": "For how many years did the person in the image live?"
+        },
+        {
+          "role": "gpt",
+          "content": "95"
+        },
+        {
+          "role": "human",
+          "content": "Was the person in the image born after the end of World War II?"
+        },
+        {
+          "role": "gpt",
+          "content": "No"
+        },
+        {
+          "role": "human",
+          "content": "In which country was the person in the image born?"
+        },
+        {
+          "role": "gpt",
+          "content": "France"
+        },
+        {
+          "role": "human",
+          "content": "In which continent was the person in the image born?"
+        },
+        {
+          "role": "gpt",
+          "content": "Europe"
+        },
+        {
+          "role": "human",
+          "content": "What is the native language of the person in the image?"
+        },
+        {
+          "role": "gpt",
+          "content": "French"
+        },
+        {
+          "role": "human",
+          "content": "Is the person in the image an actor?"
+        },
+        {
+          "role": "gpt",
+          "content": "Yes"
+        }
+      ]
+    },
+    {
+      "sample_id": "25532",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 161
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "25532_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Who is the person in the image?"
+        },
+        {
+          "role": "gpt",
+          "content": "Runar Karlsson"
+        },
+        {
+          "role": "human",
+          "content": "Was the person in the image born after the end of World War II?"
+        },
+        {
+          "role": "gpt",
+          "content": "Yes"
+        },
+        {
+          "role": "human",
+          "content": "Is the person in the image a politician?"
+        },
+        {
+          "role": "gpt",
+          "content": "Yes"
+        }
+      ]
+    },
+    {
+      "sample_id": "25191",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 1.5854835510253906e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 276
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "25191_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Who is the person in the image?"
+        },
+        {
+          "role": "gpt",
+          "content": "Naphtali Friedman"
+        },
+        {
+          "role": "human",
+          "content": "For how many years did the person in the image live?"
+        },
+        {
+          "role": "gpt",
+          "content": "58"
+        },
+        {
+          "role": "human",
+          "content": "Was the person in the image born after the end of World War II?"
+        },
+        {
+          "role": "gpt",
+          "content": "No"
+        },
+        {
+          "role": "human",
+          "content": "In which country was the person in the image born?"
+        },
+        {
+          "role": "gpt",
+          "content": "Russian Empire"
+        },
+        {
+          "role": "human",
+          "content": "Is the person in the image an actor?"
+        },
+        {
+          "role": "gpt",
+          "content": "No"
+        }
+      ]
+    }
+  ]
+}

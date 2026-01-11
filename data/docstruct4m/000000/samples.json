@@ -1,0 +1,285 @@
+{
+  "tar": "000000.tar",
+  "samples": [
+    {
+      "sample_id": "4020092",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.017411768436431885,
+        "custom_fasttext_core_fasttext_score": 0.00035250186920166016
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 317
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "4020092_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Detect the text in the bounding box <box>[[98,120,707,165]]</box>[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "<ocr> The Trustees have paid close attention to ensure that activities and spending of the charity \n only focus on needs that fall within the guidance issued by the charity commission on public \n benefit. \n Contribution made by volunteers </ocr>"
+        }
+      ]
+    },
+    {
+      "sample_id": "4010970",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 91
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "4010970_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Detect the text in the bounding box <box>[[63,483,503,536]]</box>[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "<ocr> Mr NOU </ocr>"
+        }
+      ]
+    },
+    {
+      "sample_id": "4012590",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00021570920944213867,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "pt",
+        "length_chars": 197
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "4012590_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Locate the postion of the text <ocr> 2008 O Ano em Que Meus Pais Sa\u00edram de F\u00e9rias The Year My Parents Went On Vacation Cao Hamburger Made January Shortlist </ocr>[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "<box>[[7,607,564,618]]</box>"
+        }
+      ]
+    },
+    {
+      "sample_id": "4011227",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.08094346523284912,
+        "custom_fasttext_core_fasttext_score": 0.018917322158813477
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1519
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "4011227_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Give the bounding box of the text <ocr> A forgotten book forces two bitter rivals to work together to avoid the clutches of a ghostly librarian who insists that \"silence is golden\" and punishes anyone who breaks the rule by trapping their sound in a mysterious box. \n 46 7 \"The Tale of the Silent Servant\" Jean-Marie Comeau Wendy Brotherlin November 12, 1994 Betty Ann The Scarecrow \n Two cousins, Anne and Jared, bring a scarecrow to life with a magic spell and use it to do their chores on a farm. At first it's great, their new servant puts up a fence they were supposed to spend the entire day building. But they find that it has its drawbacks when they order it to make a baseball \n dugout and it tears apart their new fence for wood, getting them in trouble. Things get seriously wrong when one of them accidentally orders it to kill. \n 47 8 \"The Tale of the Room for Rent\" Will Dixon Lucy Falcone November 19, 1994 Sam The Pilot Ghost \n Jessie's grandfather wants to earn some extra money, so he decides to rent out the extra room in his house. One night, Jessie sees a man enter the local psychic's house through the ceiling. When she returns home, she's shocked to find that the not only is the room of their house rented out, but the \n new tenant is the ghostly man that she saw. It turns out this man is actually the ghost of a pilot who died in World War II and wants to get revenge on the man, he believes killed him and stole his girlfriend: Jessie's grandfather. </ocr>"
+        },
+        {
+          "role": "gpt",
+          "content": "<box>[[2,415,338,585]]</box>"
+        }
+      ]
+    },
+    {
+      "sample_id": "4012494",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 116
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "4012494_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Locate the postion of the text <ocr> 60.0 \n 50.0 \n 40.0 \n Mexico \n 30.0 </ocr>[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "<box>[[14,968,1118,1663]]</box>"
+        }
+      ]
+    },
+    {
+      "sample_id": "4010741",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 94
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "4010741_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Detect the text in the bounding box <box>[[83,112,97,144]]</box>[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "<ocr> population </ocr>"
+        }
+      ]
+    },
+    {
+      "sample_id": "4020879",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 109
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "4020879_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Recognize the text in the bounding box <box>[[109,251,899,338]]</box>"
+        },
+        {
+          "role": "gpt",
+          "content": "<ocr> 10 650 Nick Anderson </ocr>"
+        }
+      ]
+    },
+    {
+      "sample_id": "4002082",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 99
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "4002082_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Identify the text within the bounding box <box>[[130,318,277,339]]</box>[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "<ocr> FOXLINE </ocr>"
+        }
+      ]
+    },
+    {
+      "sample_id": "4003139",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 3.933906555175781e-06,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 171
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "4003139_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Detect the text in the bounding box <box>[[111,348,627,356]]</box>"
+        },
+        {
+          "role": "gpt",
+          "content": "<ocr> Designated funds comprise amounts set aside by Governors for the purpose ofbursaries. </ocr>"
+        }
+      ]
+    },
+    {
+      "sample_id": "4012792",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 101
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "4012792_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Locate the postion of the text <ocr> FELLOWSHIP COMMUNITY </ocr>"
+        },
+        {
+          "role": "gpt",
+          "content": "<box>[[260,123,485,132]]</box>"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "tar": "000000.tar",
+  "samples": [
+    {
+      "sample_id": "8021",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 1.609325408935547e-05,
+        "custom_fasttext_core_fasttext_score": 6.306171417236328e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1800
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "In what ways can I leverage my passion and skills to create a lucrative enterprise that can sustain a thriving customer base, generate substantial revenue, and remain competitive in the market?"
+        },
+        {
+          "role": "gpt",
+          "content": "There are several ways to leverage your passion and skills to create a successful enterprise. Here are a few:\n\n1. Identify your unique selling proposition: It's essential to identify what makes your business stand out from the crowd. By identifying your unique selling proposition, you can differentiate yourself from competitors and attract customers who are interested in what you offer.\n\n2. Create a clear business plan: A well-written business plan will help you focus on your goals and objectives, identify your target market, and outline your strategy for reaching and retaining customers. Your plan should also include a detailed financial analysis, marketing strategy, and growth plan.\n\n3. Build a strong online presence: A strong online presence can help you reach a broader audience, build a loyal customer base, and establish your brand as an authority in your industry. This includes creating a website, social media profiles, and engaging in online marketing campaigns.\n\n4. Develop partnerships and collaborations: Collaborating with other businesses and organizations in your industry can help you gain exposure and access to new customers. Building partnerships with suppliers, distributors, and other businesses can also help you cut costs and streamline your operations.\n\n5. Continuously learn and innovate: As your business grows and evolves, it's essential to stay up-to-date with industry trends and technologies. Continuously learning and innovating will help you stay competitive and relevant in the market, and it can also help you identify new opportunities for growth and expansion."
+        }
+      ]
+    },
+    {
+      "sample_id": "35704",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 5.5909156799316406e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 11381
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Write a high-quality answer for the given question using only the provided search results (some of which might be irrelevant).\n\nDocument [1] (Title: The Hurricane Heist) In July 2017, the completed film, now titled \"The Hurricane Heist\", was acquired for domestic distribution by Entertainment Studios with an early 2018 release date slated. In the UK, the film will be released by Altitude Film Distribution and will be the second Sky Cinema Original Film. \"The Hurricane Heist\" has grossed $6.1 million in the United States and Canada, and $9.5 million in other territories, for a worldwide total $15.6 million against a production budget of $35 million. In the United States and Canada, \"The Hurricane Heist\" was released on March 9, 2018 alongside \"\", \"Gringo\" and \"A Wrinkle\nDocument [2] (Title: A Wrinkle in Time (2003 film)) Vista Home Entertainment. The special features included deleted scenes, a \"behind the scenes\" segment, and a \"very rare\" interview with Madeleine L'Engle who discusses the novel. The home video rights to the film have since been obtained by Echo Bridge Home Entertainment, which has released the title both as a standalone DVD and as part of several family film bundles. A Wrinkle in Time (2003 film) A Wrinkle in Time is a 2003 Canadian-American made-for-television fantasy film directed by John Kent Harrison from a teleplay by Susan Shilliday based on the 1962 novel of the same name by Madeleine L'Engle.\nDocument [3] (Title: A Wrinkle in Time (2018 film)) A Wrinkle in Time (2018 film) A Wrinkle in Time is a 2018 American science fantasy adventure film directed by Ava DuVernay and written by Jennifer Lee and Jeff Stockwell, based on Madeleine L'Engle's 1962 novel of the same name. Produced by Walt Disney Pictures and Whitaker Entertainment, the story follows a young girl who, with the help of three astral travelers, sets off on a quest to find her missing father. The film stars Oprah Winfrey, Reese Witherspoon, Mindy Kaling, Storm Reid, Gugu Mbatha-Raw, Michael Pe\u00f1a, Zach Galifianakis, and Chris Pine. It is Disney's second film adaptation of L'Engle's\nDocument [4] (Title: Madeleine L'Engle) the Cathedral Church of Saint John the Divine in Manhattan. In 2018, her granddaughters published \"Becoming Madeleine: A Biography of the Author of A Wrinkle in Time by Her Granddaughters\". L'Engle's \"A Wrinkle in Time\" was adapted to a film twice by Disney. A television film, directed by John Kent Harrison, premiered on May 10, 2004. When asked in an interview with \"Newsweek\" if the film \"met her expectations\", L'Engle said, \"I have glimpsed it. . . . I expected it to be bad, and it is.\" A theatrical film, directed by Ava DuVernay, premiered March 9, 2018. L'Engle was\nDocument [5] (Title: A Wrinkle in Time (2018 film)) crew treated to a traditional M\u0101ori powhiri and karakia. Filming wrapped in New Zealand's South Island after two weeks, and DuVernay declared the cast and crew's love for New Zealand in an Instagram post. On September 28, 2017, Ramin Djawadi was announced as the composer for the film, replacing Jonny Greenwood, who was initially chosen to compose, and scored the film. On February 20, 2018, it was announced that the soundtrack would feature appearances from Sade, Sia, Kehlani, Chloe x Halle, Freestyle Fellowship, DJ Khaled, and Demi Lovato. The film was released in the United States on March 9, 2018.\nDocument [6] (Title: A Wrinkle in Time (2018 film)) as part of a double-feature with \"Incredibles 2\". It ended up making $1.7 million (an increase of over 1,600% from the previous weekend), pushing the total U.S. gross to $100 million. Internationally, the film opened in six countries alongside the United States and grossed $6.3 million in its opening weekend, Russia being the largest market with $4.1 million. On review aggregator website Rotten Tomatoes, the film has an approval rating of 41% based on 266 reviews, and an average rating of 5.2/10. The website's critical consensus reads, \"\"A Wrinkle in Time\" is visually gorgeous, big-hearted, and occasionally quite moving; unfortunately,\nDocument [7] (Title"
+        }
+      ]
+    },
+    {
+      "sample_id": "5671",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 182
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Can you assist me in developing a custom library for a specific task in Python?"
+        },
+        {
+          "role": "gpt",
+          "content": "Of course! Can you give me more information about the specific task you want the library to accomplish?"
+        }
+      ]
+    },
+    {
+      "sample_id": "8081",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 2.6106834411621094e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 2092
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Can you provide a detailed review and analysis of the game \"\u8cfd\u99ac\u5a18\" that goes beyond a basic understanding of the game mechanics and requires critical thinking and evaluation?"
+        },
+        {
+          "role": "gpt",
+          "content": "As a language model AI, I don't have personal feelings or opinions. However, I can provide a detailed review of the game \"\u8cfd\u99ac\u5a18\" based on the feedback of its players and game critics.\r\n\r\n\"\u8cfd\u99ac\u5a18\" or \"Umamusume: Pretty Derby\" is a mobile game developed by Cygames. The game features anthropomorphic horse girls who compete in races and follow their dreams of becoming the best horse girl in the world. \r\n\r\nGameplay-wise, \"Umamusume: Pretty Derby\" is a combination of management simulation and turn-based racing game. Players train their horse girls, participate in races, and upgrade their facilities to improve their chances of winning. The game also features a gacha system where players can spend real money to obtain better horse girls, equipment, and items.\r\n\r\nThe game's graphics and presentation are top-notch. The horse girls are beautifully designed and animated, and the racecourses are vivid and colorful. The game's music and sound effects also add to the overall immersive experience.\r\n\r\nOne aspect of the game that stands out is the social interaction between players. Players can join teams, participate in team battles, and chat with other players from around the world. This adds a sense of community to the game and encourages players to keep playing and improving.\r\n\r\nHowever, some players have criticized the game for being too dependent on luck and the gacha system. Obtaining better horse girls and equipment through the gacha system can give players a significant advantage over others, leading to a feeling of inequality and frustration. Some players have also complained about the slow pace of the game, especially in the early stages.\r\n\r\nOverall, \"Umamusume: Pretty Derby\" is a visually stunning and engaging game that offers a unique and entertaining gaming experience. However, its heavy reliance on luck and the gacha system may turn off some players, and its slow pace may not appeal to everyone."
+        }
+      ]
+    },
+    {
+      "sample_id": "9343",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00028401613235473633,
+        "custom_fasttext_core_fasttext_score": 0.0003415346145629883
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 2412
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "How does the Flyweight design pattern function in Java programming, and in particular in the development of mobile applications' user interfaces? Could you give an example of how it could be used to optimize the display of dynamic content on a mobile screen, as well as how it could be incorporated into the lifecycle of the mobile app's UI components?"
+        },
+        {
+          "role": "gpt",
+          "content": "The Flyweight design pattern is used to minimize memory usage by sharing data that is common between multiple objects instead of replicating the same data for each object. This reduces the memory footprint of the program and allows more efficient utilization of resources.\r\n\r\nIn Java programming, the Flyweight design pattern can be implemented by creating a factory class that maintains a pool of shared objects. The factory class provides a method for clients to request an instance of the shared object. If the object exists in the pool, the factory class returns a reference to the existing object. If the object does not exist in the pool, the factory class creates a new object and adds it to the pool before returning a reference to the newly created object.\r\n\r\nIn mobile application development, the Flyweight design pattern can be used to optimize the display of dynamic content on a mobile screen. For example, suppose an application needs to display a list of items that are loaded dynamically from a server. Rather than creating a separate UI element for each item in the list, the application can use the Flyweight design pattern to create a single UI element that is shared between all items in the list. The shared UI element can be modified dynamically to display the data for each item as it is loaded from the server, reducing the memory footprint of the application and improving performance.\r\n\r\nTo incorporate the Flyweight design pattern into the lifecycle of the mobile app's UI components, the application can create a factory class that maintains a pool of shared UI elements. When the application needs to display a new UI element, it can request an instance of the shared UI element from the factory class. The factory class can then modify the shared UI element dynamically to display the data for the new element before returning a reference to the UI element to the application. When the UI element is no longer needed, the application can release it back to the pool maintained by the factory class for reuse by other UI elements."
+        }
+      ]
+    },
+    {
+      "sample_id": "33837",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00010132789611816406,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 19559
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Write a high-quality answer for the given question using only the provided search results (some of which might be irrelevant).\n\nDocument [1] (Title: Mark McGwire) in six straight All-Star Games from 1987 to 1992 despite a brief career decline related to injuries. Another string of six consecutive All-Star appearances followed from 1995 to 2001. Each season from 1996 to 1999, he again led the major leagues in home runs. A part of the 1998 Major League Baseball home run record chase of Roger Maris' 61 with the Cardinals, McGwire set the major league single-season home run record with 70, which Barry Bonds broke three years later with 73. McGwire also led the league in runs batted in, twice in bases on balls and on-base percentage,\nDocument [2] (Title: 2016 St. Louis Cardinals season) respective years, hosted Mark McGwire and Barry Bonds both breaking the individual single-season home run record. The 2016 Cardinals, with 72 home runs at the one-third mark as a team, were 32 ahead of the year before. Through this point, Moss and Hazelbaker both led the 2016 team with three pinch-hit home runs. Both Aledmys D\u00edaz and Seung-Hwan Oh garnered early attention for the National League (NL) Rookie of the Year Award. As of June 6, D\u00edaz was third in the NL in batting at .328 and had hit eight home runs and 30 RBIs. Oh, in his first 31\nDocument [3] (Title: New York Yankees) the 1997 Seattle Mariners. On September 29, 2018 Gleyber Torres hit the Yankees 265th home run of the season which broke the record of the most HR's in a season. The Yankees ended the 2018 season with 267 home runs as well as a record of 100-62. With the Red Sox ending with an MLB best 108 wins. On top of that the Houston Astros ended with 103 wins, which marked the first time that three teams in one league all had 100 or more wins in a season. In the 2018 playoffs, the Yankees fell to the Boston Red\nDocument [4] (Title: Giancarlo Stanton) of 35 games through August 15, Stanton erupted for 23 home runs, including in six games in a row. Only Sammy Sosa (1998) and Barry Bonds (2001) had hit more in a 35-game span. On August 27, Stanton became the first player since Chris Davis in 2013 to hit 50 home runs in one season. Stanton also became the sixth player in MLB history to reach 50 home runs before the end of August. During the August 29 game versus the Washington Nationals, he hit his 18th home run of the month, tying Rudy York for the most home runs\nDocument [5] (Title: Mark McGwire) in a ceremony on the field by the stadium worker who found it. McGwire finished the 1998 season with 70 home runs (including five in his last three games), four ahead of Sosa's 66, a record that was broken three seasons later in 2001 by Barry Bonds with 73. McGwire was honored with the inaugural Babe Ruth Home Run Award for leading MLB in home runs. Although McGwire had the prestige of the home run record, Sammy Sosa (who had fewer HR but more RBI and stolen bases) won the 1998 NL MVP award, as his contributions helped propel the\nDocument [6] (Title: 1998 Major League Baseball home run record chase) month on June 1, and went on to break Rudy York's record with 20 home runs in the month of June, a record that still stands. By the end of his historic month, the outfielder's 33 home runs tied him with Griffey and left him only four behind McGwire's 37. The three remained competitive entering August, a period which saw McGwire go on a season-high eight-game home run drought. After hitting a home run on August 8, McGwire's lead had dwindled to two, his 46 home runs just above Sosa's 44 and Griffey's 41. His relative lull in production continued,\nDocument [7] (Title: Mark Quinn) of the independent Golden Baseball League. In four seasons with the Royals, Quinn batted .282 with 45 home runs, 167 RBI, 153 runs, 72 doubles, five triples, and 17 stolen bases in 293 games. Quinn's 45 career home runs surpassed fellow Royals alumnus Jamie Quirk's total of 43, giving him the second-most home runs all time for a player whose last name begins with a \"Q\". Outfielder Carlos Quentin has 154 career ho"
+        }
+      ]
+    },
+    {
+      "sample_id": "22638",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 1.6689300537109375e-06,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 29666
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Write a high-quality answer for the given question using only the provided search results (some of which might be irrelevant).\n\nDocument [1] (Title: Advanced Science and Technology Institute (Philippines)) Advanced Science and Technology Institute (Philippines) The Advanced Science and Technology Institute is a research and development organization based in the Philippines. It is one of the research and development institutes of the Department of Science and Technology of the Philippine government. Advances in information and communications technology and microelectronics led to the establishment of the Advanced Science and Technology Institute (ASTI) in the 1980s. The National Science and Technology Authority (NSTA) was renamed and reorganized as the Department of Science and Technology (DOST) in 1987 by then President Corazon Aquino. The ASTI itself was established on January 30, 1987,\nDocument [2] (Title: Student Technologists and Entrepreneurs of the Philippines) conferences were conducted immediately in the same school year following the issuance of the Department Order. Under the leadership of Secretary Edilberto de Jesus in the Department of Education and the support of Dr. Fe A. Hidalgo, Undersecretary for Programs and Projects, the First STEP National Skills Competition and Conference on January 29 to February 1, 2003 at the DepEd Ecotech Center, Cebu City, with DepEd Region VII, in cooperation with the DepEd Division of Cebu City and Abellana National School, as host was conducted in compliance with DepEd Memorandum No. 288, s. 2002 dated 13 December 2002. The 1st\nDocument [3] (Title: Science and technology in the Philippines) Science and technology in the Philippines Science and technology in the Philippines represents the wide scientific and technological advances the Philippines has made. The main managing agency responsible for science and technology (S&T) is the Department of Science and Technology (DOST). The science department have consulting agencies for Forestry, Agriculture and Aquaculture, Metal Industry, Nuclear Research, Food and Nutrition, Health, Meteorological and the Volcanology and Seismology. Numerous national scientists have contributed in different fields of science including Fe del Mundo in the field of Pediatrics, Eduardo Quisumbing in the field of Plant taxonomy, Gavino Trono in the field of tropical\nDocument [4] (Title: Philippines) of science and technology. The Department of Science and Technology is the governing agency responsible for the development of coordination of science- and technology-related projects in the Philippines. The National Scientist of the Philippines award is given to individuals who have contributed to different fields of science in the country. Notable Filipino scientists include Maria Orosa, a food technologist famous for her formulated food products like calamansi nip, soyalac and the banana ketchup, and Ramon Barba, a horticulturist known for his method to induce more flowers in mango trees. At least 51 World Intellectual Property Organization medals have been awarded\nDocument [5] (Title: Science and technology in the Philippines) of success, potential of product in the export market, and the its strategic nature. The grants for the research and development programs was included in the Omnibus Investment Law. There were noticeable improvements regarding science and technology as stated in President Fidel Ramos' State of the Nation Address. In his third SONA, there was a significant increase in personnel specializing in the science and technology field. At 1998, the Philippines was estimated to have around 3,000 competent scientists and engineers. Adding to the increase of scientists would be the result of the two newly built Philippine Science High Schools in\nDocument [6] (Title: Philippine Science High School SOCCSKSARGEN Region Campus) school activity this school year 2014-2015. The implementation of this system aims for six (6) aspects: Academic mentoring; Peer counseling to provide emotional support; Monitoring of overall student performances; Spor"
+        }
+      ]
+    },
+    {
+      "sample_id": "38273",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 5.161762237548828e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 24832
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Write a high-quality answer for the given question using only the provided search results (some of which might be irrelevant).\n\nDocument [1] (Title: Goldie & Bear) Goldie & Bear Goldie & Bear is an American animated preschool television series which began on September 12, 2015. The show was created for Disney Junior by Jorge Aguirre and Rick Gitelson. It was directed by Chris Gilligan and produced using CGI animation. It featured songs by Rob Cantor and score by Greg Nicolett and Gregory James Jenkins. Season one was produced by Milk Barn Animation and lasted from September 12, 2015 to August 15, 2016. The show was renewed for a second season in 2016 that premiered on September 18, 2017 and ended on October 1, 2018. On June\nDocument [2] (Title: The Care Bears Adventure in Wonderland) \"The Care Bears Adventure in Wonderland\" were composed and performed by John Sebastian, who performed \"Nobody Cares like a Bear\" in the first \"Care Bears Movie\". For this instalment, Sebastian sang \"Have You Seen This Girl?\" and the \"Wonderland\" song, while singer and songwriter Natalie Cole performed the film's opening song, \"Rise and Shine\". The score was written by Patricia Cullen (who had previously scored the first two films), and orchestrated and conducted by Milton Barnes. Todd Sussman of \"The Miami News\" said, \"A musical score of seven forgettable songs is ornamental and does little to advance the plot. ...\nDocument [3] (Title: Bibbidi-Bobbidi-Boo) Bibbidi-Bobbidi-Boo \"Bibbidi-Bobbidi-Boo\" (also called \"The Magic Song\") is a novelty song, written in 1948 by Al Hoffman, Mack David, and Jerry Livingston. It was introduced in the 1950 film \"Cinderella\", performed by actress Verna Felton. The song is about the Fairy Godmother transforming an orange pumpkin into a white carriage, four brown mice into white horses, a gray horse into a white-haired coachman, and a brown dog into a white-haired footman. The song was nominated for the Academy Award for Best Original Song in 1951 but lost out to \"Mona Lisa\" from \"Captain Carey, U.S.A.\" Disney used the song once\nDocument [4] (Title: The Bear and the Maiden Fair (song)) folk song from Martin's novels, for season three. The recording is played over the end credits of episode three, and the song is sung in the same episode by Brienne's and Jaime's captors, which include musician Gary Lightbody from Snow Patrol in a cameo appearance. Set to music by series composer Ramin Djawadi and arranged by Tad Kubler, the recording was released on a seven-inch record on April 20, 2013. In the \"A Song of Ice and Fire\" novels, \"The Bear and the Maiden Fair\" is a traditional song popular among people of all social classes throughout Westeros. It recounts\nDocument [5] (Title: Thumbelina) and Bear\". In the episode \"Thumbelina's Wild Ride\", Thumbelina (voiced by Debby Ryan with her singing voice provided by Shannon Chan-Kent) is hired to babysit for Goldie and Bear. The two friends are initially put off by her small stature, thinking she's almost helpless. When she tries getting the kids a snack, she falls down the kitchen sink and slides into the river behind the house. Goldie and Bear try to save her, but soon see that Thumbelina is resourceful, agile, and can lift several times her own weight. She saves herself from the river and even rescues the kids\nDocument [6] (Title: Mitchell Kriegman) the Wolf\", and the UNIMA-USA Citation of Excellence for \"Bear in the Big Blue House\", and for \"The Book of Pooh\". \"It's a Big Big World\" (2006) received a Webby award, two Emmy Nominations and two Environmental Media Award nominations. Kriegman is credited on \"Peter and the Wolf\" (1994), a Clarissa narrated version of the Sergei Prokofiev classic, featuring Clarissa & The Straightjackets. His additional songwriting credits are included in the collections: \"Songs from the Book of Pooh\" (2002) with Disney, including the closing theme with Brian Woodbury. For the \"Bear in the Big Blue House\" series, Kriegman's music credits\nDocument [7] (Title: Goldie and the Gingerbreads) song by the heavily promoted Herman's Hermits was r"
+        }
+      ]
+    },
+    {
+      "sample_id": "33801",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 4.172325134277344e-06,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 16232
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Write a high-quality answer for the given question using only the provided search results (some of which might be irrelevant).\n\nDocument [1] (Title: To Say Goodbye) musicians and artists to address, but this song indulges melodrama with no real focus or point.\" He also added that the song felt \"weirdly truncated, as if there\u2019s a third verse missing\". To Say Goodbye \"To Say Goodbye\" is a song written and recorded by American country duo Joey + Rory. It was released in July 2009 as the third single from their debut album, \"The Life of a Song\". Both members of Joey + Rory wrote the song along with Jamie Teachenor. \"To Say Goodbye\" is a piano ballad. In the first verse, the song describes a woman whose\nDocument [2] (Title: It's So Hard to Say Goodbye to Yesterday) Michael Jackson's single \"Black or White\". \"It's So Hard to Say Goodbye to Yesterday\" was included on Boyz II Men's first album, \"Cooleyhighharmony\", its name a reference to the film from which the song originated. The music video for the song featured archive footage of Jim Henson, Sammy Davis Jr. and Gilda Radner, who'd all passed away one to two years before. The song was also featured in the films \"Lethal Weapon 3\" (1992) and as the center of gags in \"Harold & Kumar Escape from Guantanamo Bay\" (2008), and in episodes of the television series \"It's Always Sunny in\nDocument [3] (Title: It's So Hard to Say Goodbye to Yesterday) in an a cappella rendition by contemporary R&B Motown group Boyz II Men 16 years later. Boyz II Men's recording of \"It's So Hard to Say Goodbye to Yesterday\" peaked at number one on the Hot R&B/Hip-Hop Songs on December 21, 1991. Over on non-genre specific charts the song reached number five on the Hot 100 Airplay on December 7, 1991 and number two on the Hot Singles Sales on November 23, 1991 and eventually went on to peak at number two on the \"Billboard\" Hot 100 on December 14, 1991, blocked from the top spot for five weeks by\nDocument [4] (Title: Comment te dire adieu (song)) Yves Jongen a.k.a. Yves Gaillard and Soufiane Amrani \"Amro\". A music video accompanied the song, premiered via YouTube on 29 June 2016. Comment te dire adieu (song) \"Comment te dire adieu\" (English: \"How to Say Goodbye to You\") is a French adaptation of the song \"It Hurts to Say Goodbye\". It was originally recorded by Fran\u00e7oise Hardy in 1968. \"It Hurts to Say Goodbye\" was written by Arnold Goland, probably best known for his co-operation with Phil Spector, and the American producer and songwriter Jacob \"Jack\" Gold (1921-1992). In 1966 it was recorded by Margaret Whiting on her album \"The\nDocument [5] (Title: How Can I Help You Say Goodbye) 1988. After being introduced to Karen Taylor-Good by a mutual friend, he wrote the song with her. Collins said that he and Taylor-Good wrote the song in three hours. How Can I Help You Say Goodbye \"How Can I Help You Say Goodbye\" is a song written by Karen Taylor-Good and Burton Banks Collins. It was first recorded by Patty Loveless for her 1993 album \"Only What I Feel\" and released as the fourth single. A version by Laura Branigan was released later the same year on her final studio album \"Over My Heart\", also being released as a single.\nDocument [6] (Title: Too Hurt to Cry, Too Much in Love to Say Goodbye) different copies of the first single, but the vocal version was the only one releasesd on the second one. Too Hurt to Cry, Too Much in Love to Say Goodbye \"Too Hurt to Cry, Too Much in Love to Say Goodbye\" is a 1963 song and single written and composed by Motown's main production team Holland\u2013Dozier\u2013Holland. Credited to \"the Darnells\" the performers on both sides of the singles were in fact the Andantes (both sides), Holland\u2013Dozier\u2013Holland (B-Side only), Mary Wilson of the Supremes (B-Side), and members of the Marvelettes (A-side only), the Four Tops, and the Temptations (both on the\nDocument [7] (Title: We'll Never Have to Say Goodbye Again) the song at number fourteen on their US Top 100 Singles chart for the week that ended on April 29, 1978. In Canada, \"We'll Never Have to Say Goodbye Again\" peaked on the \"RPM\" Top S"
+        }
+      ]
+    },
+    {
+      "sample_id": "9277",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00016683340072631836,
+        "custom_fasttext_core_fasttext_score": 2.562999725341797e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1978
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "How can specific herbs be used to treat a leaky gut condition effectively?"
+        },
+        {
+          "role": "gpt",
+          "content": "Leaky gut is a condition in which the lining of the intestines becomes damaged, allowing harmful substances such as bacteria, toxins, and undigested food particles to leak into the bloodstream. There are several herbs that can be used to treat a leaky gut condition effectively. Here are some of them:\r\n\r\n1. Slippery elm: Slippery elm is a demulcent herb that forms a protective coating on the lining of the intestines. It can help to soothe inflammation and irritation and reduce the symptoms of leaky gut. Slippery elm can be taken in the form of a tea or a supplement.\r\n\r\n2. Licorice root: Licorice root has anti-inflammatory and antioxidant properties that can help to heal the lining of the intestines. It also helps to stimulate the production of mucus, which can protect the intestinal lining from further damage. Licorice root can be taken in the form of a tea, supplement or capsule.\r\n\r\n3. Marshmallow root: Marshmallow root is another demulcent herb that can help to soothe inflammation and irritation in the intestines. It forms a protective coating on the lining of the intestines and helps to reduce leaky gut symptoms. Marshmallow root can be taken in the form of a tea or supplement.\r\n\r\n4. Aloe vera: Aloe vera has anti-inflammatory and healing properties that can help to reduce inflammation and heal the lining of the intestines. Aloe vera can be taken in the form of a supplement or consumed as a juice.\r\n\r\n5. Ginger: Ginger has anti-inflammatory and antioxidant properties that can help to reduce inflammation and heal the lining of the intestines. It can also help to stimulate digestion and reduce leaky gut symptoms. Ginger can be taken in the form of a tea or supplement.\r\n\r\nIt is important to consult a healthcare provider or a qualified herbalist before using these herbs for treating leaky gut, as they may interact with medications or have side effects for certain individuals."
+        }
+      ]
+    }
+  ]
+}

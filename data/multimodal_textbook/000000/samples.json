@@ -1,0 +1,870 @@
+{
+  "tar": "000000.tar",
+  "samples": [
+    {
+      "sample_id": "40577",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 6982
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "40577_0.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "We can see these text from the image: ```javascript\nimport React from \"react\"\n\nexport default function Card(props) {\n  console.log(props)\n  return (\n    <div className=\"card\">\n      <img src={`../images/${props.img}`} className=\"card--image\" />\n      <div className=\"card--stats\">\n        <img src=\"../images/star.png\" className=\"card--star\" />\n        <span>{props.rating}</span>\n        <span className=\"gray\">{props.reviewCount} \u2022 </span>\n        <span className=\"gray\">{props.country}</span>\n      </div>\n      <p>{props.title}</p>\n      <p><span className=\"bold\">From ${props.price}</span> / person</p>\n    </div>\n  )\n}\n```\n\n```json\n{\n  \"img\": \"katie-zaferes.png\",\n  \"rating\": \"5.0\",\n  \"reviewCount\": 6,\n  \"country\": \"USA\",\n  \"title\": \"Life Lessons with Katie Zaferes\",\n  \"price\": 136\n}\n```.\n Which is why I can then put my JavaScript value? And then I get out of JavaScript and I have my second parentheses to surround it - my country. I can put 'props.country' in this paragraph. We'll put 'props.title'. And right here, for the number, I'm going to leave the dollar sign."
+        },
+        {
+          "index": 2,
+          "type": "image",
+          "content": "40577_2.jpg"
+        },
+        {
+          "index": 3,
+          "type": "text",
+          "content": "We can see these text from the image: ```javascript\nimport React from \"react\"\n\nexport default function Card(props) {\n  console.log(props)\n  return (\n    <div className=\"card\">\n      <img src={`../images/${props.img}`} className=\"card--image\" />\n      <div className=\"card--stats\">\n        <img src=\"../images/star.png\" className=\"card--star\" />\n        <span>{props.rating}</span>\n        <span className=\"gray\">{props.reviewCount} \u2022 </span>\n        <span className=\"gray\">{props.country}</span>\n      </div>\n      <p>{props.title}</p>\n      <span className=\"bold\">From ${props.price}</span> / person\n    </div>\n  )\n}\n```\n\n```json\n{\n  \"img\": \"katie-zaferes.png\",\n  \"rating\": \"5.0\",\n  \"reviewCount\": 6,\n  \"country\": \"USA\",\n  \"title\": \"Life Lessons with Katie Zaferes\",\n  \"price\": 136\n}\n```.\n Because I still want that to exist however the price that I'm passing in is just the number 136 so I will put props price okay moment of truth let me get us a little extra working room here I'll hit refresh and awesome"
+        },
+        {
+          "index": 4,
+          "type": "image",
+          "content": "40577_4.jpg"
+        },
+        {
+          "index": 5,
+          "type": "text",
+          "content": "We can see these text from the image: ```javascript\nimport React from \"react\"\n\nexport default function Card(props) {\n  console.log(props)\n  return (\n    <div className=\"card\">\n      <img src={`./images/${props.img}`} className=\"card--image\" />\n      <div className=\"card--stats\">\n        <img src=\"./images/star.png\" className=\"card--star\" />\n        <span>{props.rating}</span>\n        <span className=\"gray\">({props.reviewCount}) \u2022 </span>\n        <span className=\"gray\">{props.country}</span>\n      </div>\n      <p>{props.title}</p>\n      <p><span className=\"bold\">From ${props.price}</span> / person</p>\n    </div>\n  )\n}\n```.\n Everything looks like it is still working the same. Now it does kind of look like we don't have this space showing up after our dot, but we won't be too concerned about that right now. Okay, last thing, I'm going to clean up my console log up here."
+        },
+        {
+          "index": 6,
+          "type": "image",
+          "content": "40577_6.jpg"
+        },
+        {
+          "index": 8,
+          "type": "text",
+          "content": "We can see these text from the image: ```javascript\nimport React from \"react\"\n\nexport default function Card(props) {\n  return (\n    <div className=\"card\">\n      <img src={`../images/${props.img}`} className=\"card--image\" />\n      <div className=\"card--stats\">\n        <img src=\"../images/star.png\" className=\"card--star\" />\n        <span>{props.rating}</span>\n        <span className=\"gray\">({props.reviewCount}) \u2022 </span>\n        <span className=\"gray\">{props.country}</span>\n      </div>\n      <p>{props.title}</p>\n      <p><span className=\"bold\">From ${props.price}</span> / person</p>\n    </div>\n  )\n}\n```.\n And excellent! We now have a reusable component. As long as every time I create an instance of my card, I pass in these props, I should be able to get different cards showing up in my list. Really great work if you were able to follow along with this entire lesson."
+        },
+        {
+          "index": 10,
+          "type": "text",
+          "content": "We can see these text from the image: ```javascript\nimport React from \"react\"\nimport Navbar from \"./components/Navbar\"\nimport Hero from \"./components/Hero\"\nimport Card from \"./components/Card\"\n\nexport default function App() {\n  return (\n    <Hero />..."
+        },
+        {
+          "index": 11,
+          "type": "image",
+          "content": "40577_11.jpg"
+        },
+        {
+          "index": 13,
+          "type": "image",
+          "content": "40577_13.jpg"
+        },
+        {
+          "index": 14,
+          "type": "image",
+          "content": "40577_14.jpg"
+        },
+        {
+          "index": 16,
+          "type": "image",
+          "content": "40577_16.jpg"
+        }
+      ]
+    },
+    {
+      "sample_id": "42834",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 1.3709068298339844e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 4841
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "42834_0.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "We can see these text from the image: Bellman Equations for random gridworld policy\n\nBackup diagram for \\( v_{\\pi} \\)\n\nActions\n\n\\( v_{\\pi}(s) = \\mathbb{E}_{\\pi}[G_t | S_t = s] \\)\n\\( = \\mathbb{E}_{\\pi}[R_{t+1} + \\gamma G_{t+1} | S_t = s] \\)\n\n2.3 = 0 + 0.9 * ((0.25 * 4.4) + (0.25 * 1.9) + (0.25 * 0.7) + (0.25 * 3.0)) = 2.25 \u2192 2.3.\n We're choosing up, right, down, left all with the same probability of 0.25 as shown here in the calculation. What the Bellman equation will do is it will solve for the expected return of a state. In this case, we're going to look at how."
+        },
+        {
+          "index": 2,
+          "type": "image",
+          "content": "42834_2.jpg"
+        },
+        {
+          "index": 3,
+          "type": "text",
+          "content": "We can see these text from the image: Bellman Equations for random gridworld policy\n\nBackup diagram for \\( v_{\\pi} \\)\n\nActions\n\n\\( v_{\\pi}(s) = \\mathbb{E}_{\\pi}[G_t | S_t = s] \\)\n\\( = \\mathbb{E}_{\\pi}[R_{t+1} + \\gamma G_{t+1} | S_t = s] \\)\n\n2.3 = 0 + 0.9 * ((0.25 * 4.4) + (0.25 * 1.9) + (0.25 * 0.7) + (0.25 * 3.0)) = 2.25 \u2192 2.3.\n It derives 2.3 for this state as a function of the reward for that state plus the discount factor times the expected return of all these subsequent states that it might achieve. So we're going to look at the number of states that it might go to and then the probabilities of it going to those states."
+        },
+        {
+          "index": 4,
+          "type": "image",
+          "content": "42834_4.jpg"
+        },
+        {
+          "index": 5,
+          "type": "text",
+          "content": "We can see these text from the image: Bellman Equations for random gridworld policy\n\nBackup diagram for \\( v_{\\pi} \\)\n\nActions\n\n\\( v_{\\pi}(s) = \\mathbb{E}_{\\pi}[G_t | S_t = s] \\)\n\\( = \\mathbb{E}_{\\pi}[R_{t+1} + \\gamma G_{t+1} | S_t = s] \\)\n\n2.3 = 0 + 0.9 * ((0.25 * 4.4) + (0.25 * 1.9) + (0.25 * 0.7) + (0.25 * 3.0)) = 2.25 \u2192 2.3.\n That state. So when we're in this middle state, we receive zero reward. We only receive reward when we're on A transitioning into A prime or B transitioning into B prime. Or if we fall off of the map, we receive a negative reward. So from here, we look ahead to our subsequent states. We can either go here:"
+        },
+        {
+          "index": 6,
+          "type": "image",
+          "content": "42834_6.jpg"
+        },
+        {
+          "index": 7,
+          "type": "text",
+          "content": "We can see these text from the image: - Bellman Equations for random gridworld policy\n- Backup diagram for \\( v_{\\pi} \\)\n- Actions\n- \\( v_{\\pi}(s) = \\mathbb{E}_{\\pi}[G_t | S_t = s] \\)\n- \\( = \\mathbb{E}_{\\pi}[R_{t+1} + \\gamma G_{t+1} | S_t = s] \\)\n- \\( 2.3 = 0 + 0.9 * ((0.25 * 4.4) + (0.25 * 1.9) + (0.25 * 0.7) + (0.25 * 3.0)) = 2.25 \\rightarrow 2.3 \\).\n Here, here, or here. So from these different states, all with the same probability of 0.25 of transitioning into this state, we have this summation which is our s subscript t plus 1. And then we multiply it by a 0.9 gamma discount factor, and then we"
+        },
+        {
+          "index": 8,
+          "type": "image",
+          "content": "42834_8.jpg"
+        },
+        {
+          "index": 9,
+          "type": "text",
+          "content": "We can see these text from the image: - Bellman Equations for random gridworld policy\n- Backup diagram for \\( v_{\\pi} \\)\n- Actions\n- \\( v_{\\pi}(s) = \\mathbb{E}_{\\pi}[G_t | S_t = s] \\)\n- \\( = \\mathbb{E}_{\\pi}[R_{t+1} + \\gamma G_{t+1} | S_t = s] \\)\n- \\( 2.3 = 0 + 0.9 * ((0.25 * 4.4) + (0.25 * 1.9) + (0.25 * 0.7) + (0.25 * 3.0)) = 2.25 \\rightarrow 2.3 \\).\n Add it to the reward at this state and this gives us our estimate of 2.3 for this state or the value of this state. Using the Bellman equations, looking ahead one step to these subsequent states and using those to evaluate the state at the current step. In the grid world example we're looking at the"
+        },
+        {
+          "index": 10,
+          "type": "image",
+          "content": "42834_10.jpg"
+        },
+        {
+          "index": 11,
+          "type": "text",
+          "content": "We can see these text from the image: - Value Functions \u2192 State-Action (Q) Functions\n- \\( v_{\\text{putt}} \\)\n- \\( q_*(s, \\text{driver}) \\)\n- Actions.\n Estimating the values of each state and then with respect to these different actions of moving up, right, down, or left. But it's also helpful to have an understanding of the difference between value functions and then state-action functions. So, in the example of the golf problem, we have the value function if at all."
+        },
+        {
+          "index": 12,
+          "type": "image",
+          "content": "42834_12.jpg"
+        },
+        {
+          "index": 13,
+          "type": "text",
+          "content": "We can see these text from the image: - Value Functions \u2192 State-Action (Q) Functions\n- \\( v_{\\text{putt}} \\)\n- \\( q_*(s, \\text{driver}) \\)\n- Actions.\n So actually what we take is to put. We have this kind of contour map of our expected rewards at each location on the map. If we compare that to if we have this action of using the driver, we see a different kind of contour map. In this case, it's better to use the putter, but we're still using the driver compared to the putter."
+        },
+        {
+          "index": 14,
+          "type": "text",
+          "content": "So this golf example is really a situati..."
+        },
+        {
+          "index": 15,
+          "type": "image",
+          "content": "42834_15.jpg"
+        }
+      ]
+    },
+    {
+      "sample_id": "60913",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 3443
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "60913_0.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "We can see these text from the image: Pandora\n\nMultiwavelength Characterization of Exoplanets and their Host Stars\n\nElisa Quintana.\n The light from the stars is uniform and constant because you're basically looking at the star before transit and during transit and subtracting the starlight to get the planet's atmosphere. But now that we're looking at really fine detail we do have to take into consideration."
+        },
+        {
+          "index": 5,
+          "type": "text",
+          "content": "We can see these text from the image: Pandora\n\nMultiwavelength Characterization of Exoplanets and their Host Stars\n\nElisa Quintana.\n Stellar activity and that's why we built Pandora. And I just wanted to show this movie - and it's my last slide - just to kind of illustrate. So this is from the Solar Dynamics Observatory mission, SDO, that shows Mercury in transit. You can kind of see it somewhere along there. But this really"
+        },
+        {
+          "index": 9,
+          "type": "text",
+          "content": "We can see these text from the image: The Myth of a Perfect Star\n\nElisa quintana\n\nhttps://distantearths.com/transit-light-curve-effects.\n As we've shown even for the Sun which is a quiet star there's still so much activity and so if you think about it we're trying to measure this tiny atmosphere around this planet but there's so much variation in light coming through that it can essentially contaminate the atmospheric signal we're trying to detect."
+        },
+        {
+          "index": 10,
+          "type": "image",
+          "content": "60913_10.jpg"
+        },
+        {
+          "index": 11,
+          "type": "image",
+          "content": "60913_11.jpg"
+        },
+        {
+          "index": 12,
+          "type": "image",
+          "content": "60913_12.jpg"
+        },
+        {
+          "index": 13,
+          "type": "text",
+          "content": "We can see these text from the image: The Myth of a Perfect Star\n\nElisa quintana\n\nhttps://distantearths.com/transit-light-curve-effect\n\nzoom.\n Of the planet. This is a sort of a new problem that a lot of people have been focusing on lately because when we observe planets with James Webb, and say we discover water in the atmosphere of a new planet, we want to make sure it's water in the atmosphere of that exoplanet and it's not something else."
+        },
+        {
+          "index": 14,
+          "type": "image",
+          "content": "60913_14.jpg"
+        },
+        {
+          "index": 15,
+          "type": "image",
+          "content": "60913_15.jpg"
+        },
+        {
+          "index": 16,
+          "type": "text",
+          "content": "We can see these text from the image: The Myth of a Perfect Star\n\nElisa Quintana\n\nhttps://distantearths.com/transit-light-curve-effect.\n Variation from the star that's contaminating it. So that's what Pandora is doing. The previous slide showed that it's using the same technique that James Webb is going to be using, as well as the same technique that Hubble has used to probe the"
+        },
+        {
+          "index": 17,
+          "type": "image",
+          "content": "60913_17.jpg"
+        },
+        {
+          "index": 18,
+          "type": "text",
+          "content": "We can see these text from the image: Pandora\n\nMultiwavelength Characterization of Exoplanets and their Host Stars\n\nElisa Quintana.\n For atmospheres of giant-sized planets. But instead, you know, Hubble and James Webb have these precious telescope times. And so, they typically will just observe one transit. And you deduce information from that. What Pandora is going to do is observe these transiting exoplanets."
+        },
+        {
+          "index": 19,
+          "type": "image",
+          "content": "60913_19.jpg"
+        },
+        {
+          "index": 20,
+          "type": "text",
+          "content": "We can see these text from the image: Pandora\n\nMultiwavelength Characterization of Exoplanets and their Host Stars\n\nElisa quintana.\n For a really long time, so for 24 hours, to see 10 transits for each exoplanet. And then by doing that, you can get a lot. You can capture all of the information of what's going on with the star and see how much of an effect the stellar activity has. We call it that."
+        },
+        {
+          "index": 23,
+          "type": "text",
+          "content": "We can see these text from the image: Pandora\n\nMultiwavelength Characterization of Exoplanets and their Host Stars\n\nElisa Quintana.\n Contamination is in these measurements and we need to mitigate it so we can be really confident that we're finding these fantastic features in exoplanet atmospheres. So in short the problem we have here is that instead of discovering planets like TESS and"
+        }
+      ]
+    },
+    {
+      "sample_id": "43877",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 1.0251998901367188e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 5901
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "43877_0.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "We can see these text from the image: 1.1 INTRODUCTION\n\nProperty: Any characteristic of a system is called a property.\n\n- Properties are considered to be either intensive or extensive\n\nIntensive properties are those that are independent of the mass of a system, such as temperature, pressure, and density\n\nExtensive properties are those whose values depend on the size\u2014or extent\u2014of the system. Total mass, total volume V, and total momentum are some examples of extensive properties.\n If you're thoroughly versed in the properties of fluids, any fluid dynamics you're doing whether it's research or a project based on fluid mechanics or aerodynamics, you should be well aware of these properties. Right? Yes, like density. I'll be telling you about it. First, make a note of it, and then we'll discuss."
+        },
+        {
+          "index": 2,
+          "type": "image",
+          "content": "43877_2.jpg"
+        },
+        {
+          "index": 3,
+          "type": "text",
+          "content": "We can see these text from the image: 1.1 INTRODUCTION\n\nProperty: Any characteristic of a system is called a property.\n\n- Properties are considered to be either intensive or extensive\n\nIntensive properties are those that are independent of the mass of a system, such as temperature, pressure, and density\n\nExtensive properties are those whose values depend on the size\u2014or extent\u2014of the system. Total mass, total volume V, and total momentum are some examples of extensive properties.\n See, whenever you take any example of one particular room or one suppose control volume I have selected, in this control volume I defend you have the molecules right. That is not a vacuum. Whatever the room is there right now, you are sitting, tell me whether air is there or not. Where you are sitting right now and you are watching these lectures, whether."
+        },
+        {
+          "index": 4,
+          "type": "image",
+          "content": "43877_4.jpg"
+        },
+        {
+          "index": 5,
+          "type": "text",
+          "content": "We can see these text from the image: 1.1 INTRODUCTION\n\nProperty: Any characteristic of a system is called a property.\n\n- Properties are considered to be either intensive or extensive\n\nIntensive properties are those that are independent of the mass of a system, such as temperature, pressure, and density\n\nExtensive properties are those whose values depend on the size\u2014or extent\u2014of the system. Total mass, total volume V, and total momentum are some examples of extensive properties.\n Air is there or not? Atmospheric air? If it is there can you say that it is not a vacuum? Right we have some air some gases molecules are there? Right getting my point if that is there my different right that particular room I have taken and in one segment other segment I have divided that room by some partition wall. Note: The original text seems to be a stream of consciousness with intentional lack of punctuation for effect. It's difficult to refine without changing the intended style. However punctuations have been added for clarity."
+        },
+        {
+          "index": 6,
+          "type": "image",
+          "content": "43877_6.jpg"
+        },
+        {
+          "index": 7,
+          "type": "text",
+          "content": "We can see these text from the image: 1.1 INTRODUCTION\n\nProperty: Any characteristic of a system is called a property.\n\n- Properties are considered to be either intensive or extensive\n\nIntensive properties are those that are independent of the mass of a system, such as temperature, pressure, and density\n\nExtensive properties are those whose values depend on the size\u2014or extent\u2014of the system. Total mass, total volume V, and total momentum are some examples of extensive properties.\n Initially, I have the mass m. When I have divided it equally, right? Initially, this particular room is having some volume V. But right now, I have divided it into V by 2, V by 2. Let's say, for example, if I divide the room into two compartments, whatever the mass will be there, that will be divided or not."
+        },
+        {
+          "index": 8,
+          "type": "image",
+          "content": "43877_8.jpg"
+        },
+        {
+          "index": 9,
+          "type": "text",
+          "content": "We can see these text from the image: 1.1 INTRODUCTION\n\nProperty: Any characteristic of a system is called a property.\n\n- Properties are considered to be either intensive or extensive\n\nIntensive properties are those that are independent of the mass of a system, such as temperature, pressure, and density\n\nExtensive properties are those whose values depend on the size\u2014or extent\u2014of the system. Total mass, total volume V, and total momentum are some examples of extensive properties.\n Tell me guys will that pressure be divided? Whatever the air particles are having, the pressure value let's say P atmosphere, will it be divid..."
+        },
+        {
+          "index": 10,
+          "type": "image",
+          "content": "43877_10.jpg"
+        },
+        {
+          "index": 12,
+          "type": "image",
+          "content": "43877_12.jpg"
+        }
+      ]
+    },
+    {
+      "sample_id": "82536",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 6553
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "82536_0.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "We can see these text from the image: OMICSLOGIC\nBIOINFORMATICS TRAINING\n\nDATA SCIENCE\n\nSelecting a Project for Analysis\n\nSESSION 12 - November 22, 2021.\n Learning about the application of supervised machine learning for classification in this session we will be learning about the application of supervised machine learning for classification."
+        },
+        {
+          "index": 2,
+          "type": "image",
+          "content": "82536_2.jpg"
+        },
+        {
+          "index": 3,
+          "type": "text",
+          "content": "We can see these text from the image: OMICSLOGIC\nBIOINFORMATICS TRAINING\n\nDATA SCIENCE\n\nUse Cases for Clinical Applications of Machine Learning\n\nSESSION 13 - November 29, 2021.\n Learning about the application of supervised machine learning for classification in this session we will be learning about the application of supervised machine learning for classification."
+        },
+        {
+          "index": 4,
+          "type": "image",
+          "content": "82536_4.jpg"
+        },
+        {
+          "index": 6,
+          "type": "text",
+          "content": "We can see these text from the image: OMICSLOGIC\nDATA SCIENCE\n\nUse Cases for\nClinical\nApplications of\nMachine Learning\n\nSESSION 13 - November 29, 2021.\n Learning about the application of supervised machine learning for classification in this session we will be learning about the application of supervised machine learning for classification."
+        },
+        {
+          "index": 8,
+          "type": "text",
+          "content": "We can see these text from the image: - OMICSLOGIC\n- DATA SCIENCE\n- Use Cases for Industry Applications of Machine Learning\n- SESSION 14 - December 6, 2021.\n Learning about the application of supervised machine learning for classification in this session we will be learning about the application of supervised machine learning for classification."
+        },
+        {
+          "index": 10,
+          "type": "text",
+          "content": "We can see these text from the image: OMICSLOGIC\nBIOINFORMATICS TRAINING\n\nDATA SCIENCE\n\nUse Cases for Industry Applications of Machine Learning\n\nSESSION 14 - December 6, 2021\n\nzoom.\n Learning about the application of supervised machine learning for classification in this session we will be learning about the application of supervised machine learning for classification."
+        },
+        {
+          "index": 11,
+          "type": "image",
+          "content": "82536_11.jpg"
+        },
+        {
+          "index": 12,
+          "type": "text",
+          "content": "We can see these text from the image: - Precision Medicine\n  - Analysis of the Changing Immune Response in Cancer\n  - IMMUNOLOGY OF CANCER\n  - Epigenomic Analysis of Primary Human T Cell Differentiation and Autoimmunity Susceptibility\n  - CHRONIC DISEASE\n  - Modeling precision treatment of breast cancer using multiple types of cell lines and therapeutic agents\n\n- Population Health\n  - EBOLA: Deadly mutations!\n  - EPIDEMICS & ANTIVIRALS\n  - Origin and Pathogenesis of the Novel Coronavirus\n  - PANDEMIC ORIGIN AND EVOLUTION\n  - Enterovirus D68 and Acute Flaccid Myelitis in Kids\n  - EMERGING PATHOGENS\n\n- Biotechnology & Agriculture\n  - Crop drought stress and resistance\n  - PRECISION AGRICULTURE\n  - Gymnosporangium clavipes: Adaptation and Toxic Resistance in Pine Pathogens\n  - CLIMATE & ENVIRONMENT\n  - Insect Cell lines Biologics Production: Development, GMP and Manufacturing\n\n- Space & Astrobiology\n  - Attenuation of Antiviral Immune Response under Simulated Microgravity\n  - MICROGRAVITY AND HEALTH\n  - Radiation Threat to Humans in Space\n  - RADIATION & MICROBIOME\n  - EXTRATERRESTRIAL LIFE\n  - GROWING FOOD IN SPACE\n  - LIVING ON THE SPACE STATION\n  - AND MUCH MORE!.\n Learning about the application of supervised machine learning for classification in this session we will be learning about the application of supervised machine learning for classification."
+        },
+        {
+          "index": 13,
+          "type": "image",
+          "content": "82536_13.jpg"
+        },
+        {
+          "index": 14,
+          "type": "text",
+          "content": "We can see these text from the image: - R For Omics Bioinformatics\n- Lessons:\n  - 01 - Loading data in R\n  - 02 - Data visualization in R\n  - 03 - Reading DNA Sequences in R\n  - 04 - DNA Replication & Reverse Complements in R\n- Introductory Course\n  - Loading Structured Data into R\n  - Multi-Dimensional Data Visualisation using R\n  - Reading DNA (ATGC) using R\n  - DNA Replication & Reverse Complements in R\n- Features\n  - Requires No Installation\n  - 1-Click Run- Student Friendly\n  - R for BIG DATA analysis\n  - Get Points: Share your Profile\n- R (Coding) 1: Getting Started with Bioinformatics\n- 4 Lessons\n- Completed 63 times\n- Bioinformatics in R: I'm just getting started!\n- https://learn.omicslogic.com/courses/course/r-coding-1-getting-started-with-bioinformatics.\n Learning about the application of supervised machine learning for classification in this session we will be learning about the application of supervised machine learning fo..."
+        },
+        {
+          "index": 15,
+          "type": "image",
+          "content": "82536_15.jpg"
+        },
+        {
+          "index": 17,
+          "type": "image",
+          "content": "82536_17.jpg"
+        },
+        {
+          "index": 19,
+          "type": "image",
+          "content": "82536_19.jpg"
+        }
+      ]
+    },
+    {
+      "sample_id": "83111",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 2445
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "83111_0.jpg"
+        },
+        {
+          "index": 1,
+          "type": "image",
+          "content": "83111_1.jpg"
+        },
+        {
+          "index": 3,
+          "type": "text",
+          "content": "We can see these text from the image: BRIGHT SIDE.\n How was our universe born? And if this seems hard to answer, then how about this: what was before our universe? While scientists are looking for the answer to the most difficult question in history, let's find out what they've come up with so far."
+        },
+        {
+          "index": 7,
+          "type": "text",
+          "content": "We can see these text from the image: BRIGHT SIDE.\n In the 20th century, we shed light on this mystery, all thanks to this man, Edwin Hubble. One day on Mount Wilson in Southern California, he aimed his telescope at the sky and found out that these random clouds of gas flying everywhere are actually other galaxies - and there are a lot."
+        },
+        {
+          "index": 10,
+          "type": "image",
+          "content": "83111_10.jpg"
+        },
+        {
+          "index": 11,
+          "type": "text",
+          "content": "We can see these text from the image: BRIGHT SIDE.\n Of them. And also, he learned something else; something that changed the world forever. They're moving. So what, you may ask? Well, it meant one very important thing: the universe is expanding. And if it's expanding, then it probably had a beginning somewhere. Right. Now, all we have to do is run time backwards."
+        },
+        {
+          "index": 12,
+          "type": "image",
+          "content": "83111_12.jpg"
+        },
+        {
+          "index": 13,
+          "type": "image",
+          "content": "83111_13.jpg"
+        },
+        {
+          "index": 14,
+          "type": "image",
+          "content": "83111_14.jpg"
+        },
+        {
+          "index": 15,
+          "type": "text",
+          "content": "We can see these text from the image: BRIGHT SIDE.\n And see where the beginning was. It took scientists many more years to come up with a full-fledged theory, the Big Bang Theory. And here it is. Nothing has ever been anywhere because neither when nor where existed. Do you get it? But actually, no. There was one thing."
+        },
+        {
+          "index": 16,
+          "type": "image",
+          "content": "83111_16.jpg"
+        },
+        {
+          "index": 17,
+          "type": "image",
+          "content": "83111_17.jpg"
+        },
+        {
+          "index": 19,
+          "type": "text",
+          "content": "We can see these text from the image: BRIGHT SIDE.\n It was the so-called cosmopolitan, the cosmic singularity; a state of our universe in which it was incredibly small, dense, and very hot. Imagine if our universe was compressed into a small ball. The pressure and temperature inside would be enormous. At some point, it became impossible."
+        },
+        {
+          "index": 23,
+          "type": "text",
+          "content": "We can see these text from the image: BRIGHT SIDE.\n To withstand them. And here comes the Big Bang. It was an outburst of energy and matter that created everything we see now and space, basic physical forces. It also scattered quarks everywhere. These quarks, tiny particles that make up our world."
+        },
+        {
+          "index": 27,
+          "type": "text",
+          "content": "We can see these text from the image: BRIGHT SIDE.\n We were all boiling in an incredibly hot cosmic broth. When it cooled down, gravity began to attract them to each other. They gathered into atoms, then molecules, and then into the first objects, the world stars. And all this happened just some 12 to 14 billion years ago."
+        }
+      ]
+    },
+    {
+      "sample_id": "40765",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 5364
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "40765_0.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "We can see these text from the image: ```javascript\nimport React from \"react\"\n\nexport default function WindowTracker() {\n\n  const [windowWidth, setWindowWidth] = React.useState(window.innerWidth)\n\n  React.useEffect(() => {\n    window.addEventListener(\"resize\", function() {\n      setWindowWidth(window.innerWidth)\n    })\n  }, [])\n\n  return (\n    <h1>Window width: {windowWidth}</h1>\n  )\n}\n```.\n My WindowTracker component, or rather stopping it from rendering, then running my resize event gets us this warning about a memory leak. As a reminder, it's because we set up an event listener on the window, which registered it with our browser."
+        },
+        {
+          "index": 2,
+          "type": "image",
+          "content": "40765_2.jpg"
+        },
+        {
+          "index": 3,
+          "type": "text",
+          "content": "We can see these text from the image: ```javascript\nimport React from \"react\"\n\nexport default function WindowTracker() {\n  const [windowWidth, setWindowWidth] = React.useState(window.innerWidth)\n\n  React.useEffect(() => {\n    window.addEventListener(\"resize\", function() {\n      setWindowWidth(window.innerWidth)\n    })\n  }, [])\n\n  return (\n    <h1>Window width: {windowWidth}</h1>\n  )\n}\n```.\n And even removing the windowTracker component by toggling it off does not automatically remove that event listener. One thing you should always be aware of when interfacing with side effects using useEffect, is any potential consequences that might occur if you don't."
+        },
+        {
+          "index": 4,
+          "type": "image",
+          "content": "40765_4.jpg"
+        },
+        {
+          "index": 5,
+          "type": "text",
+          "content": "We can see these text from the image: ```javascript\nimport React from \"react\"\n\nexport default function WindowTracker() {\n\n  const [windowWidth, setWindowWidth] = React.useState(window.innerWidth)\n\n  React.useEffect(() => {\n    window.addEventListener(\"resize\", function() {\n      setWindowWidth(window.innerWidth)\n    })\n  }, [])\n\n  return (\n    <h1>Window width: {windowWidth}</h1>\n  )\n}\n```.\n Clean up the things that you do in that side effect. This is just one example where we're adding an event listener that is not getting cleaned up when this component unmounts. But there certainly are other instances of this. Let's say, for example, you are:"
+        },
+        {
+          "index": 6,
+          "type": "image",
+          "content": "40765_6.jpg"
+        },
+        {
+          "index": 7,
+          "type": "text",
+          "content": "We can see these text from the image: ```javascript\nimport React from \"react\"\n\nexport default function WindowTracker() {\n\n  const [windowWidth, setWindowWidth] = React.useState(window.innerWidth)\n\n  React.useEffect(() => {\n    window.addEventListener(\"resize\", function() {\n      setWindowWidth(window.innerWidth)\n    })\n  }, [])\n\n  return (\n    <h1>Window width: {windowWidth}</h1>\n  )\n}\n```.\n Creating a WebSocket connection with maybe a chat API, you could have a little chat app that updates your screen automatically every time there's a new chat message on the server. Well, when you create that subscription to the chat API and then try to"
+        },
+        {
+          "index": 8,
+          "type": "image",
+          "content": "40765_8.jpg"
+        },
+        {
+          "index": 9,
+          "type": "text",
+          "content": "We can see these text from the image: ```javascript\nimport React from \"react\"\n\nexport default function WindowTracker() {\n\n  const [windowWidth, setWindowWidth] = React.useState(window.innerWidth)\n\n  React.useEffect(() => {\n    window.addEventListener(\"resize\", function() {\n      setWindowWidth(window.innerWidth)\n    })\n  }, [])\n\n  return (\n    <h1>Window width: {windowWidth}</h1>\n  )\n}\n```.\n When unmounting the component, it's always a good idea to sever the WebSocket connection as a way to clean up the effect you've created in your useEffect. In fact, that's exactly what we're about to learn. This is referred to as cleanup."
+        },
+        {
+          "index": 10,
+          "type": "image",
+          "content": "40765_10.jpg"
+        },
+        {
+          "index": 11,
+          "type": "text",
+          "content": "We can see these text from the image: ```javascript\nimport React from \"react\"\n\nexport default function WindowTracker() {\n  const [windowWidth, setWindowWidth] = React.useState(window.innerWidth)\n\n  React.useEffect(() => {\n    window.addEventListener(\"resize\", function() {\n      setWindowWidth(window.innerWidth)\n    })\n  }, [])\n\n  return (\n    <h1>Window width: {windowWidth}</h1>\n  )\n}\n```.\n Let's talk about useEffect cleanup. Fortunately, it's pretty easy to do. Remember, we have a function as our first parameter to useEffect, but currently we're not actually returning anything from that function. Well, as it turns out, what we can return from useEffect will be treated as a cleanup function."
+        },
+        {
+          "index": 12,
+          "type": "image",
+          "content": "40765_12.jpg"
+        },
+        {
+          "index": 13,
+          "type": "text",
+          "content": "We can see these text from the image: ```javascript\nimport React from \"react\"\n\nexport default function WindowTracker() {\n  const [windowWidth, setWindowWidth] = ..."
+        },
+        {
+          "index": 14,
+          "type": "image",
+          "content": "40765_14.jpg"
+        }
+      ]
+    },
+    {
+      "sample_id": "83566",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 4575
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "83566_0.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "We can see these text from the image: ```javascript\nlet laptop = {\n  cpu: 'i9',\n  ram: 16,\n  brand: 'HP',\n\n  greet: function() {\n    console.log('Hello World');\n  }\n}\n\ngreet();\n```.\n That's it. But what do you think? Will it work? Let's try. So we'll go back here. And let me execute this. I will say node space app.js. So when you hit enter, you can see we got an error."
+        },
+        {
+          "index": 2,
+          "type": "image",
+          "content": "83566_2.jpg"
+        },
+        {
+          "index": 3,
+          "type": "text",
+          "content": "We can see these text from the image: ```javascript\nlet laptop = {\n  cpu: 'i9',\n  ram: 16,\n  brand: 'HP',\n  greet: function() {\n    console.log('Hello World');\n  }\n}\n\ngreet();\n```.\n Now the error here is because we're trying to call this 'greet' function and it's not defined. It is inside this 'laptop' object, right? So basically, this is a method here, not a simple function. It's a method which belongs to the 'laptop' object."
+        },
+        {
+          "index": 4,
+          "type": "image",
+          "content": "83566_4.jpg"
+        },
+        {
+          "index": 5,
+          "type": "text",
+          "content": "We can see these text from the image: ```javascript\nlet laptop = {\n  cpu: 'i9',\n  ram: 16,\n  brand: 'HP',\n  greet: function() {\n    console.log('Hello World');\n  }\n}\n\nlaptop.greet();\n```\n\n```plaintext\nReferenceError: greet is not defined\n```.\n Let's consider an object, in this case, a laptop. We would reference it as laptop.dot.greet. Let me run this code again to demonstrate. As you can see, the output is 'hello world'. This illustrates that a function or method is inherently tied to the object, in this instance, the laptop."
+        },
+        {
+          "index": 7,
+          "type": "text",
+          "content": "We can see these text from the image: ```javascript\nlet laptop = {\n  cpu: 'i9',\n  ram: 16,\n  brand: 'HP',\n\n  greet: function() {\n    console.log('Hello World');\n  }\n}\n\nlaptop.greet();\n```\n\n```bash\nPS C:\\js> node app.js\nHello World\nPS C:\\js>\n```.\n And if you want to call it, you have to use the object name. Now of course with this function you can pass some parameters, you can return some values and we'll see that later. But as of now, we are trying to create a function or a method inside the object."
+        },
+        {
+          "index": 9,
+          "type": "text",
+          "content": "We can see these text from the image: ```javascript\nlet laptop = {\n  cpu: 'i9',\n  ram: 16,\n  brand: 'HP',\n  greet: function() {\n    console.log('Hello World');\n  }\n}\n\nlaptop.greet();\n```\n\n```bash\nPS C:\\js> node app.js\nHello World\nPS C:\\js>\n```.\n And you can get multiple functions here. So you can say greet, you can say get me the values, or you can say calculate the speed of a machine, or do the benchmark, everything. Just add multiple functions. And in this video, we'll talk about this keyword. I know that was pun intended."
+        },
+        {
+          "index": 10,
+          "type": "image",
+          "content": "83566_10.jpg"
+        },
+        {
+          "index": 11,
+          "type": "text",
+          "content": "We can see these text from the image: ```javascript\nlet laptop = {\n  cpu: 'i9',\n  ram: 16,\n  brand: 'HP',\n  greet: function() {\n    console.log('Hello World');\n  }\n}\n\nlaptop.greet();\n```.\n The thing is this is actually a very simple concept but it takes some time for your brain to get used to it so we'll divide this into two parts which means two videos. In the first video we'll talk about what this keyword is."
+        },
+        {
+          "index": 12,
+          "type": "image",
+          "content": "83566_12.jpg"
+        },
+        {
+          "index": 13,
+          "type": "text",
+          "content": "We can see these text from the image: ```javascript\nlet laptop = {\n  cpu: 'i9',\n  ram: 16,\n  brand: 'HP',\n  greet: function() {\n    console.log('Hello World');\n  }\n}\n\nlaptop.greet();\n```.\n In the second video, we'll talk about why it's called 'this' keyword. It will make much more sense then. So, if you remember the last example where we used the 'this' keyword to create an object. That object was a laptop. And as you can see, this laptop has some properties."
+        },
+        {
+          "index": 14,
+          "type": "image",
+          "content": "83566_14.jpg"
+        },
+        {
+          "index": 15,
+          "type": "text",
+          "content": "We can see these text from the image: ```javascript\nlet laptop = {\n  cpu: 'i9',\n  ram: 16,\n  brand: 'HP',\n  greet: function() {\n    console.log('Hello World');\n  }\n}\n\nlaptop.greet();\n```.\n Right now, this property. I mean, we have, let's say, CPU, RAM, and brand. And then we created a method as well. So what is a method? Imagine an object having a property, but it adds a behavior."
+        },
+        {
+          "index": 16,
+          "type": "image",
+          "content": "83566_16.jpg"
+        },
+        {
+          "index": 17,
+          "type": "text",
+          "content": "We can see these text from the image: ```javascript\nlet laptop = {\n  cpu: 'i9',\n  ram: 16,\n  brand: 'HP',\n  greet: function() {\n    console.log('Hello World');\n  }\n}\n\nlaptop.greet();\n```.\n And we can add behavior with the help of functions. That behavior for an object is called a method. Okay, this is a method here. And then we are trying to call that method, right? So this is the simple thing we have done."
+        },
+        {
+          "index": 18,
+          "type": "image",
+          "content": "83566_18.jpg"
+        },
+        {
+          "index": 19,
+          "type": "text",
+          "content": "We can see these text from the image: ```javascript\nlet l..."
+        }
+      ]
+    },
+    {
+      "sample_id": "80958",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 5298
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "80958_0.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "We can see these text from the image: The Thermohaline Circulation\n\nBuoyancy Loss\nThermocline\nBuoyancy Loss\n\nPolar sinking\nAbyss\n\nPolar\nEquator\nPolar\n\nFigure: The deep ocean is ventilated by localized convection at polar latitudes induced by a loss of buoyancy (due to cooling and/or salt input). Compensating upwelling is thought to occur on a large-scale.\n\nPaul Ullrich\nThe Thermohaline Circulation\nSpring 2020.\n A more homogeneous density profile and hence a propensity in the subpolar regions for deep convective events to occur. This deep convection is compensated for by a slow rising motion or upwelling that occurs through the extent of the oceans. An idealized depiction of the circulation."
+        },
+        {
+          "index": 2,
+          "type": "image",
+          "content": "80958_2.jpg"
+        },
+        {
+          "index": 3,
+          "type": "text",
+          "content": "We can see these text from the image: The Thermohaline Circulation\n\nFigure: The deep ocean is ventilated by localized convection at polar latitudes induced by a loss of buoyancy (due to cooling and/or salt input). Compensating upwelling is thought to occur on a large-scale.\n\nPaul Ullrich\nThe Thermohaline Circulation\nSpring 2020.\n The issue that arises is shown here. On the left-hand side, we have the equatorial regions. On the right-hand side, we have the polar regions. Heating from solar insulation occurs primarily in the equatorial and subtropical regions. Whereas cooling occurs in the subpolar and polar regions. This means that we have a surplus of"
+        },
+        {
+          "index": 4,
+          "type": "image",
+          "content": "80958_4.jpg"
+        },
+        {
+          "index": 5,
+          "type": "text",
+          "content": "We can see these text from the image: The Thermohaline Circulation\n\nFigure: The deep ocean is ventilated by localized convection at polar latitudes induced by a loss of buoyancy (due to cooling and/or salt input). Compensating upwelling is thought to occur on a large-scale.\n\nPaul Ullrich\nThe Thermohaline Circulation\nSpring 2020.\n There's an excess of energy in the subtropics and a deficit of energy in the polar regions. In order to compensate for this, we must have a surface flow that's then responsible for transporting warm ocean waters from the equatorial regions towards the polar regions. Because of buoyancy loss in the polar"
+        },
+        {
+          "index": 6,
+          "type": "image",
+          "content": "80958_6.jpg"
+        },
+        {
+          "index": 7,
+          "type": "text",
+          "content": "We can see these text from the image: The Thermohaline Circulation\n\nFigure: The deep ocean is ventilated by localized convection at polar latitudes induced by a loss of buoyancy (due to cooling and/or salt input). Compensating upwelling is thought to occur on a large-scale.\n\nPaul Ullrich\nThe Thermohaline Circulation\nSpring 2020.\n Regions we must then have sinking waters ocean that occurs here. This then drives a deep underlying oceanic current. These oceanic currents then recirculate back towards the equatorial regions where large scale upwelling is then responsible for completing the circuit and bringing that water back to the surface."
+        },
+        {
+          "index": 9,
+          "type": "text",
+          "content": "We can see these text from the image: Thermohaline Circulation\n\nDeep water formation\n\nDeep water formation\n\nSurface current\n\nDeep current\n\nPacific Ocean\n\nAtlantic Ocean\n\nIndian Ocean\n\nDeep water formation\n\nPractical salinity unit\n\n31 34 36 39\n\n(1 psu = 1 gram of salt per kilogram of water)\n\nSource: NASA\n\nPaul Ullrich\n\nThe Thermohaline Circulation\n\nSpring 2020.\n Because of the buoyancy loss that occurs in these subpolar regions, we end up driving large-scale oceanic currents that have global extent. Here we see a depiction of those currents, with red lines showing surface currents or surface transport of warm water through the ocean basins and the blue lines indicating cooler deeper waters."
+        },
+        {
+          "index": 10,
+          "type": "image",
+          "content": "80958_10.jpg"
+        },
+        {
+          "index": 11,
+          "type": "text",
+          "content": "We can see these text from the image: Thermohaline Circulation\n\nDeep water formation\n\nDeep water formation\n\nSurface current\n\nDeep current\n\nPacific Ocean\n\nAtlantic Ocean\n\nIndian Ocean\n\nDeep water formation\n\nPractical salinity unit\n\n31 34 36 39\n\n(1 psu = 1 gram of salt per kilogram of water)\n\nSource: NASA\n\nPaul Ullrich\n\nThe Thermohaline Circulation\n\nSpring 2020.\n Lines showing deep water and deep-water transport. We see that only in three regions do we have deep water formation. That is where these warm surface currents sink to depth in order to push the deep ocean currents throughout the ocean. However, we do have upwelling where these deep-ocean"
+        },
+        {
+          "index": 12,
+          "type": "image",
+          "content": "80958_12.jpg"
+        },
+        {
+          "index": 13,
+          "type": "text",
+          "content": "We can see these text from the image: Thermohaline Circulation\n\nDeep water formation\n\nSurface current\n\nD..."
+        },
+        {
+          "index": 14,
+          "type": "image",
+          "content": "80958_14.jpg"
+        },
+        {
+          "index": 15,
+          "type": "image",
+          "content": "80958_15.jpg"
+        }
+      ]
+    },
+    {
+      "sample_id": "61297",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 4776
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "61297_0.jpg"
+        },
+        {
+          "index": 1,
+          "type": "image",
+          "content": "61297_1.jpg"
+        },
+        {
+          "index": 7,
+          "type": "text",
+          "content": "We can see these text from the image: ```java\nthis.lessonService = lessonService;\n\n@GetMapping(\"/\")\npublic ResponseEntity<List<CourseDTO>> courseIndex(Principal principal) {\n    List<Course> courses = courseService.getAllCourses();\n\n    List<CourseDTO> responseCourses = courses.stream().map(\n        (course) -> {\n            CourseDTO responseCourse = new CourseDTO(course.getIdentifier(), course.getTitle(), course.getTeacher());\n            responseCourse.setLessons(lessonService.getAllLessonsByCourseIdentifier(course.getIdentifier()));\n\n            return responseCourse;\n        }).collect(Collectors.toList());\n\n    return new ResponseEntity<>(responseCourses, HttpStatus.OK);\n}\n\n@GetMapping(\"/{identifier}\")\npublic ResponseEntity<CourseDTO> courseDetails(@PathVariable String identifier) {\n    Course course = courseService.getCourseByIdentifier(identifier);\n}\n```.\n And we will add a check here. We will say if principle is not null then response course dot set enrolled inside. We will say we will need another service private final course enrollment service course enrollment service. And we will say course enrollment service yes that's a lot of quality to be honest course enrollment service. Yeah so inside set enrolled."
+        },
+        {
+          "index": 10,
+          "type": "image",
+          "content": "61297_10.jpg"
+        },
+        {
+          "index": 11,
+          "type": "image",
+          "content": "61297_11.jpg"
+        },
+        {
+          "index": 12,
+          "type": "text",
+          "content": "We can see these text from the image: ```java\npublic ResponseEntity<List<CourseDTO>> courseIndex(Principal principal) {\n    List<Course> courses = courseService.getAllCourses();\n\n    List<CourseDTO> responseCourses = courses.stream().map(\n        (course) -> {\n            CourseDTO responseCourse = new CourseDTO(course.getIdentifier(), course.getTitle(), course.getTeacher());\n            responseCourse.setLessons(lessonService.getAllLessonsByCourseIdentifier(course.getIdentifier()));\n\n            if (principal != null) {\n                responseCourse.setEnrolled(courseEnrolmentService);\n            }\n\n            return responseCourse;\n        }\n    ).collect(Collectors.toList());\n\n    return new ResponseEntity<>(responseCourses, HttpStatus.OK);\n}\n\n@GetMapping(\"/{identifier}\")\npublic ResponseEntity<CourseDTO> courseDetails(@PathVariable String identifier) {\n    Course course = courseService.getCourseByIdentifier(identifier);\n\n    CourseDTO responseCourse = new CourseDTO(course.getIdentifier(), course.getTitle(), course.getTeacher());\n    responseCourse.setLessons(lessonService.getAllLessonsByCourseIdentifier(course.getIdentifier()));\n}\n```.\n We will say course enrollment service dot get enrollment status and principal dot get name and course dot get identifier. So we are checking whether the user has enrolled in the course or not. Now why are we checking if principal is null or not? I hope you remember that in our course index, anyone can see the list of our"
+        },
+        {
+          "index": 13,
+          "type": "image",
+          "content": "61297_13.jpg"
+        },
+        {
+          "index": 14,
+          "type": "image",
+          "content": "61297_14.jpg"
+        },
+        {
+          "index": 15,
+          "type": "image",
+          "content": "61297_15.jpg"
+        },
+        {
+          "index": 16,
+          "type": "text",
+          "content": "We can see these text from the image: ```java\nresponseCourse.setLessons(lessonService.getAllLessonsByCourseIdentifier(course.getIdentifier()));\n\nif (principal != null) {\n    responseCourse.setEnrolled(courseEnrolmentService.getEnrolmentStatus(principal.getName(), course.getIdentifier()));\n}\n\nreturn responseCourse;\n\n}.collect(Collectors.toList());\n\nreturn new ResponseEntity<>(responseCourses, HttpStatus.OK);\n\n@GetMapping(\"/{identifier}\")\npublic ResponseEntity<CourseDTO> courseDetails(@PathVariable String identifier) {\n    Course course = courseService.getCourseByIdentifier(identifier);\n\n    CourseDTO responseCourse = new CourseDTO(course.getIdentifier(), course.getTitle(), course.getTeacher());\n    responseCourse.setLessons(lessonService.getAllLessonsByCourseIdentifier(course.getIdentifier()));\n\n    return new ResponseEntity<>(responseCourse, HttpStatus.OK);\n}\n```.\n Courses because it's an open directory. So in case we do not get any principal or authenticated user, we will just set it to false. Set enroll. And if we get a principal, we will set it to whatever the database returns. So I will rerun the application and show you how it works."
+        },
+        {
+          "index": 17,
+          "type": "image",
+          "content": "61297_17.jpg"
+        },
+        {
+          "index": 20,
+          "type": "text",
+          "content": "We can see these text from the image: GET http://localhost:8080/api/v1/courses/.\n Let's quickly switch to Insomnia and get all courses. So as you can see, it says enrolled false in all of these because I am not logged ..."
+        }
+      ]
+    }
+  ]
+}

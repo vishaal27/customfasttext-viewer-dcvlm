@@ -1,0 +1,285 @@
+{
+  "tar": "000000.tar",
+  "samples": [
+    {
+      "sample_id": "10375",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 77
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "10375_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nWhich method has the highest precision at a recall of 0.2?"
+        },
+        {
+          "role": "gpt",
+          "content": "BGRU+STP+TL"
+        }
+      ]
+    },
+    {
+      "sample_id": "13638",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 4.363059997558594e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 259
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "13638_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Which method has the highest rank correlation for the \"hidden1\" layer in the Fashion MNIST dataset with absolute values?\n[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "The method with the highest rank correlation for the \"hidden1\" layer in the Fashion MNIST dataset with absolute values is Gradient."
+        }
+      ]
+    },
+    {
+      "sample_id": "15066",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00028127431869506836,
+        "custom_fasttext_core_fasttext_score": 4.553794860839844e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 235
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "15066_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nWhat is the main message of the image?"
+        },
+        {
+          "role": "gpt",
+          "content": "The image shows an example of generated headlines on the LCSTS test set. The headlines are about a student who was caught cheating on the college entrance exam and who then hit the teacher."
+        }
+      ]
+    },
+    {
+      "sample_id": "11385",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0040988922119140625,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 139
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "11385_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nWhich of the three models, NaiveNN, FANN, and DAS, is most likely to generate negative sentiment trigrams about beauty products?"
+        },
+        {
+          "role": "gpt",
+          "content": "DAS"
+        }
+      ]
+    },
+    {
+      "sample_id": "9961",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 5.2094459533691406e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 238
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "9961_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "What is the relationship between proxy task accuracy and inference latency?\n[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "There is a positive correlation between proxy task accuracy and inference latency. This means that models with higher accuracy tend to have higher latency."
+        }
+      ]
+    },
+    {
+      "sample_id": "10507",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 94
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "10507_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Which dataset has the highest accuracy for democratic pooling with \u03b3 = 0?\n[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "Stanford Cars"
+        }
+      ]
+    },
+    {
+      "sample_id": "9684",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 99
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "9684_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "What is the size of the output of the first Res-block in the inference model?\n[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "32 x 512 x 512"
+        }
+      ]
+    },
+    {
+      "sample_id": "12166",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 2.2649765014648438e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 197
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "12166_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nWhat is the difference between the two sets of prototypes?"
+        },
+        {
+          "role": "gpt",
+          "content": "The first set of prototypes are extended with the phrases \"oh more\" and \"I think more\", while the second set of prototypes are not."
+        }
+      ]
+    },
+    {
+      "sample_id": "7410",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 78
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "7410_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Which algorithm performs the best on the SparseAnt task?\n[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "Si-interact-JS"
+        }
+      ]
+    },
+    {
+      "sample_id": "7275",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 133
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "7275_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nWhat does the color of the lines in the figure represent?"
+        },
+        {
+          "role": "gpt",
+          "content": "The color of the lines in the figure represents the different tasks."
+        }
+      ]
+    }
+  ]
+}

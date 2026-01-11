@@ -1,0 +1,285 @@
+{
+  "tar": "000000.tar",
+  "samples": [
+    {
+      "sample_id": "268",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0010704994201660156,
+        "custom_fasttext_core_fasttext_score": 3.790855407714844e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1796
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "268_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]If the length of the AD side is 14, the perimeter of the ABD triangle is 42, the area of the magenta semi-circle is 76.93, the ACFGH shape is a rectangle where an equilateral triangle has been removed from one side of it, the perimeter of the ACFGH shape is 78, the CFIJK shape is a combination of a rectangle and an equilateral triangle, the length of the FI side is 6 and the area of the CFIJK shape is 96, compute the area of the ABC right triangle. Assume $\\pi=3.14$. Round computations to 2 decimal places."
+        },
+        {
+          "role": "gpt",
+          "content": "The area of the magenta semi-circle is 76.93 so the length of the BD diameter can be computed as $\\sqrt{\\frac{8 * 76.93}{\\pi}} = \\sqrt{\\frac{615.44}{3.14}} = \\sqrt{196.0} = 14$. The lengths of the AD and BD sides of the ABD triangle are 14 and 14 and the perimeter is 42, so the lengths of the AB side equals $42 - 14 - 14 = 14$. The area of the CFIJK shape is 96 and the length of the FI side of its rectangle is 6, so $OtherSide * 6 + \\frac{\\sqrt{3}}{4} * 6^2 = 96$, so $OtherSide * 6 = 96 - \\frac{\\sqrt{3}}{4} * 6^2 = 96 - \\frac{1.73}{4} * 36 = 96 - 0.43 * 36 = 96 - 15.48 = 80.52$. Therefore, the length of the CF side is $\\frac{80.52}{6} = 13.42$. The side of the equilateral triangle in the ACFGH shape is equal to the side of the rectangle with length 13.42 and the shape has two rectangle sides with equal but unknown lengths, one rectangle side with length 13.42, and two triangle sides with length 13.42. The perimeter of the shape is 78 so $2 * OtherSide + 3 * 13.42 = 78$. So $2 * OtherSide = 78 - 40.26 = 37.74$ and the length of the AC side is $\\frac{37.74}{2} = 18.87$. The lengths of the AB and AC sides of the ABC triangle are 14 and 18.87, so the area of the triangle is $\\frac{14 * 18.87}{2} = \\frac{264.18}{2} = 132.09$. Therefore the final answer is 132.09."
+        }
+      ]
+    },
+    {
+      "sample_id": "255",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00905996561050415,
+        "custom_fasttext_core_fasttext_score": 0.0004705190658569336
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 572
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "255_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]If the degree of the BAC angle is $3x + 40$, the degree of the BCA angle is $2x + 15$ and the degree of the CBA angle is $2x + 55$, compute the degree of the CBA angle. Round computations to 2 decimal places and round the value of the variable \"x\" to the nearest natural number."
+        },
+        {
+          "role": "gpt",
+          "content": "The three degrees of the ABC triangle are $3x + 40$, $2x + 15$ and $2x + 55$. Therefore, $3x + 40 + 2x + 15 + 2x + 55 = 180$, so $7x + 110 = 180$, so $7x = 70$, so $x = \\frac{70}{7} = 10$. The degree of the CBA angle equals $2x + 55 = 2 * 10 + 55 = 75$. Therefore the final answer is 75."
+        }
+      ]
+    },
+    {
+      "sample_id": "131",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0009607076644897461,
+        "custom_fasttext_core_fasttext_score": 2.7418136596679688e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 725
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "131_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]If the red shape is a rectangle where an equilateral triangle has been removed from one side of it and the perimeter of the red shape is 114, compute the length of the side of the red shape marked with question mark. Round computations to 2 decimal places."
+        },
+        {
+          "role": "gpt",
+          "content": "The side of the equilateral triangle in the red shape is equal to the side of the rectangle with length 22 and the shape has two rectangle sides with equal but unknown lengths, one rectangle side with length 22, and two triangle sides with length 22. The perimeter of the shape is 114 so $2 * OtherSide + 3 * 22 = 114$. So $2 * OtherSide = 114 - 66 = 48$ and the length of the side marked with letter \"?\" is $\\frac{48}{2} = 24$. Therefore the final answer is 24."
+        }
+      ]
+    },
+    {
+      "sample_id": "137",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0013139843940734863,
+        "custom_fasttext_core_fasttext_score": 6.008148193359375e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1197
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "137_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]If the ABCD shape is a rectangle where a semi-circle has been removed from one side of it, the length of the AB side is 14, the perimeter of the BFGC rectangle is 54, the length of the BH side is 15 and the length of the FH side is 6, compute the area of the ABCD shape. Assume $\\pi=3.14$. Round computations to 2 decimal places."
+        },
+        {
+          "role": "gpt",
+          "content": "The lengths of the BH and FH sides of the BFH triangle are 15 and 6, so the length of the hypotenuse (the BF side) is $\\sqrt{15^2 + 6^2} = \\sqrt{225 + 36} = \\sqrt{261} = 16.16$. The perimeter of the BFGC rectangle is 54 and the length of its BF side is 16.16, so the length of the BC side is $\\frac{54}{2} - 16.16 = 27.0 - 16.16 = 10.84$. To compute the area of the ABCD shape, we can compute the area of the rectangle and subtract the area of the semi-circle. The lengths of the AB and the BC sides are 14 and 10.84, so the area of the rectangle is $14 * 10.84 = 151.76$. The diameter of the semi-circle is the same as the side of the rectangle with length 10.84, so $area = \\frac{3.14 * 10.84^2}{8} = \\frac{3.14 * 117.51}{8} = \\frac{368.98}{8} = 46.12$. Therefore, the area of the ABCD shape is $151.76 - 46.12 = 105.64$. Therefore the final answer is 105.64."
+        }
+      ]
+    },
+    {
+      "sample_id": "222",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.005177974700927734,
+        "custom_fasttext_core_fasttext_score": 0.0001761317253112793
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 572
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "222_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]If the length of the AD side is $3x + 13.7$ and the diagonal of the ABCD square is $3x + 23$, compute the length of the AD side of the ABCD square. Round computations to 2 decimal places and round the value of the variable \"x\" to the nearest natural number."
+        },
+        {
+          "role": "gpt",
+          "content": "The diagonal of the ABCD square is $3x + 23$ and the length of the AD side is $3x + 13.7$. Letting $\\sqrt{2} = 1.41$, we have $1.41 * (3x + 13.7) = 3x + 23$. So $1.23x = 3.68$, so $x = \\frac{3.68}{1.23} = 3$. The length of the AD side is $3x + 13.7 = 3 * 3 + 13.7 = 22.7$. Therefore the final answer is 22.7."
+        }
+      ]
+    },
+    {
+      "sample_id": "50",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0011137127876281738,
+        "custom_fasttext_core_fasttext_score": 6.306171417236328e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 699
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "50_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]If the diagonal of the cyan square is 18 and the area of the orange square is 121, compute the perimeter of the green right triangle. Round computations to 2 decimal places."
+        },
+        {
+          "role": "gpt",
+          "content": "The diagonal of the cyan square is 18, so the length of the side marked with \"$b$\" is $\\frac{18}{\\sqrt{2}} = \\frac{18}{1.41} = 12.77$. The area of the orange square is 121, so the length of the side marked with \"$a$\" is $\\sqrt{121} = 11$. The lengths of the two sides of the green triangle are 11 and 12.77, so the length of the hypotenuse is $\\sqrt{11^2 + 12.77^2} = \\sqrt{121 + 163.07} = \\sqrt{284.07} = 16.85$. The perimeter of the green triangle is $11 + 12.77 + 16.85 = 40.62$. Therefore the final answer is 40.62."
+        }
+      ]
+    },
+    {
+      "sample_id": "149",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0011102557182312012,
+        "custom_fasttext_core_fasttext_score": 2.6106834411621094e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1077
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "149_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "If the diagonal of the ADEC rectangle is 22, the ADFGH shape is a combination of a rectangle and an equilateral triangle and the perimeter of the ADFGH shape is 54, compute the degree of the CBA angle. Round computations to 2 decimal places.[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "The side of the equilateral triangle in the ADFGH shape is equal to the side of the rectangle with length 7 so the shape has two rectangle sides with equal but unknown lengths, one rectangle side with length 7, and two triangle sides with length 7. The perimeter of the ADFGH shape is 54 so $2 * UnknownSide + 3 * 7 = 54$. So $2 * UnknownSide = 54 - 21 = 33$, and the length of the AD side is $\\frac{33}{2} = 16.5$. The diagonal of the ADEC rectangle is 22 and the length of its AD side is 16.5, so the length of the AC side is $\\sqrt{22^2 - 16.5^2} = \\sqrt{484 - 272.25} = \\sqrt{211.75} = 14.55$. The length of the hypotenuse of the ABC triangle is 21 and the length of the side opposite to the CBA angle is 14.55, so the CBA angle equals $\\arcsin(\\frac{14.55}{21}) = \\arcsin(0.69) = 43.63$. Therefore the final answer is 43.63."
+        }
+      ]
+    },
+    {
+      "sample_id": "129",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0008012652397155762,
+        "custom_fasttext_core_fasttext_score": 9.059906005859375e-06
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 580
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "129_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Compute the degree of the angle marked with question mark. Round computations to 2 decimal places.[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "The lengths of the two sides of the magenta triangle are 7 and 21, so the length of the hypotenuse (the side marked with \"$a$\") is $\\sqrt{7^2 + 21^2} = \\sqrt{49 + 441} = \\sqrt{490} = 22.14$. The length of the hypotenuse of the gray triangle is 22.14 and the length of the side opposite to the degree of the angle marked with \"?\" is 19, so the degree of the angle marked with \"?\" equals $\\arcsin(\\frac{19}{22.14}) = \\arcsin(0.86) = 59.32$. Therefore the final answer is 59.32."
+        }
+      ]
+    },
+    {
+      "sample_id": "91",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.000732719898223877,
+        "custom_fasttext_core_fasttext_score": 2.1696090698242188e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1389
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "91_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "If the brown shape is a rectangle where a semi-circle has been removed from one side of it, the perimeter of the brown shape is 46, the orange shape is a combination of a rectangle and an equilateral triangle and the area of the orange shape is 60, compute the area of the magenta square. Assume $\\pi=3.14$. Round computations to 2 decimal places.[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "The area of the orange shape is 60 and the length of one side of its rectangle is 6, so $OtherSide * 6 + \\frac{\\sqrt{3}}{4} * 6^2 = 60$, so $OtherSide * 6 = 60 - \\frac{\\sqrt{3}}{4} * 6^2 = 60 - \\frac{1.73}{4} * 36 = 60 - 0.43 * 36 = 60 - 15.48 = 44.52$. Therefore, the length of the side marked with letter \"$b$\" is $\\frac{44.52}{6} = 7.42$. The diameter of the semi-circle in the brown shape is equal to the side of the rectangle with length 7.42 so the shape has two sides with equal but unknown lengths, one side with length 7.42, and one semi-circle arc with diameter 7.42. So the perimeter is $2 * UnknownSide + 7.42 + \\frac{7.42 * \\pi}{2}$. So $2 * UnknownSide + 7.42 + \\frac{7.42 * 3.14}{2} = 46$. So $2 * UnknownSide = 46 - 7.42 - \\frac{7.42 * 3.14}{2} = 46 - 7.42 - \\frac{23.3}{2} = 46 - 7.42 - 11.65 = 26.93$. Therefore, the length of the side marked with \"$a$\" is $\\frac{26.93}{2} = 13.46$. The length of the side of the magenta square is 13.46, so its area is $13.46 * 13.46 = 181.17$. Therefore the final answer is 181.17."
+        }
+      ]
+    },
+    {
+      "sample_id": "179",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00023728609085083008,
+        "custom_fasttext_core_fasttext_score": 1.7881393432617188e-06
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 412
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "179_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "If the area of the purple semi-circle is 157, compute the length of the side of the purple semi-circle marked with question mark. Assume $\\pi=3.14$. Round computations to 2 decimal places.[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "The area of the purple semi-circle is 157 so the length of the diameter marked with \"?\" can be computed as $\\sqrt{\\frac{8 * 157}{\\pi}} = \\sqrt{\\frac{1256}{3.14}} = \\sqrt{400.0} = 20$. Therefore the final answer is 20."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,285 @@
+{
+  "tar": "000000.tar",
+  "samples": [
+    {
+      "sample_id": "13288",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 54
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "13288_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Detect and output the character in this image.[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "5"
+        }
+      ]
+    },
+    {
+      "sample_id": "1113",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 60
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "1113_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Read the image and output the character it contains."
+        },
+        {
+          "role": "gpt",
+          "content": "#"
+        }
+      ]
+    },
+    {
+      "sample_id": "6002",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 55
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "6002_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Extract the character displayed in the picture.[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "+"
+        }
+      ]
+    },
+    {
+      "sample_id": "3198",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 67
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "3198_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Perform OCR and give me the character present in the image.[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "%"
+        }
+      ]
+    },
+    {
+      "sample_id": "14434",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 94
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "14434_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Please perform optical character recognition and provide the character from the image."
+        },
+        {
+          "role": "gpt",
+          "content": "6"
+        }
+      ]
+    },
+    {
+      "sample_id": "10421",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 94
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "10421_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Please perform optical character recognition and provide the character from the image.[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "2"
+        }
+      ]
+    },
+    {
+      "sample_id": "15864",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 77
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "15864_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Carefully observe the image and return the exact character displayed.[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "8"
+        }
+      ]
+    },
+    {
+      "sample_id": "3996",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 54
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "3996_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Scan the image and return the character shown.[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "&"
+        }
+      ]
+    },
+    {
+      "sample_id": "5246",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 55
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "5246_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Extract the character displayed in the picture.[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": ")"
+        }
+      ]
+    },
+    {
+      "sample_id": "8100",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 65
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "8100_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Analyze the image and tell me which character is present."
+        },
+        {
+          "role": "gpt",
+          "content": "-"
+        }
+      ]
+    }
+  ]
+}

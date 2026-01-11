@@ -1,0 +1,285 @@
+{
+  "tar": "000000.tar",
+  "samples": [
+    {
+      "sample_id": "41",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0012888908386230469,
+        "custom_fasttext_core_fasttext_score": 0.0001774430274963379
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 451
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "41_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Describe the pattern or trend evident in this chart.[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "Revenue of the Los Angeles Clippers from 2001/02 to 2018/19 (in million U.S. dollars) is a bar plot. There is a linear scale from 0 to 300 along the x-axis, marked Revenue in million U.S. dollars. A categorical scale starting with 01/02 and ending with 18/19 can be found along the y-axis, marked Year. The Revenue of the Los Angeles Clippers between 2001 and 2019 has increased dramatically."
+        }
+      ]
+    },
+    {
+      "sample_id": "155",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.006862282752990723,
+        "custom_fasttext_core_fasttext_score": 0.001213371753692627
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 469
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "155_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Describe the relationship between variables in this chart."
+        },
+        {
+          "role": "gpt",
+          "content": "Here a bar diagram is called Share of internet users who have used licensed audio streaming services worldwide as of 2017 , by country. On the y-axis, Share of respondents is shown with a linear scale from 0.0 to 0.8. Response is defined on the x-axis. Mexicans have used the most audio streaming service.  Japan have used audio streaming services the least.  The remaining countries are average overall."
+        }
+      ]
+    },
+    {
+      "sample_id": "51",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.005760312080383301,
+        "custom_fasttext_core_fasttext_score": 0.0010661482810974121
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 467
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "51_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Explain the correlation depicted in this chart.[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "Development of Tier 1 capital ratio at Deutsche Bank from 2009 to 2019 is a line chart. Along the y-axis, Tier 1 capital ratio is drawn. A linear scale from 2010 to 2018 can be found along the x-axis, marked Year. This has fluctuated over the period. It is difficult to predict what will happen next. Since 2018 it has been on an upward trend. It went down in between but is still higher than what it was in 2009."
+        }
+      ]
+    },
+    {
+      "sample_id": "281",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0014569759368896484,
+        "custom_fasttext_core_fasttext_score": 0.00019627809524536133
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 394
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "281_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Describe the pattern or trend evident in this chart.[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "Most viewed YouTube channels worldwide as of October 2020 , by monthly views (in billions) is a bar chart. The x-axis shows Monthly views in billions while the y-axis plots YouTube channel. t series is the biggest streaming channel, kids shows collectively still hold a larger portion of viewership. movies and shfa are lower in views."
+        }
+      ]
+    },
+    {
+      "sample_id": "27",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0014715790748596191,
+        "custom_fasttext_core_fasttext_score": 9.202957153320312e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 767
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "27_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Analyze the distribution shown in this chart."
+        },
+        {
+          "role": "gpt",
+          "content": "Here a is a bar graph named Soccer player transfers by highest all-time transfer fee worldwide as of October 2020 (in million euros). There is a categorical scale starting at Antoine Griezmann (19/20) and ending at Philippe Coutinho (17/18) on the x-axis, labeled Soccer player. Transfer fee in million euros is shown on a linear scale from 0 to 200 along the y-axis. Most of the soccer players with highest all-time transfer fees are between 100 and 150 million Euros. Only one player (Neymar) has ever been sold for a transfer fee of above 150 and 200 million Euros. It is an anomaly. The highest all-time transfer fees are trending upwards, as the two lowest fees on the chart are the furthest back historically."
+        }
+      ]
+    },
+    {
+      "sample_id": "182",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0010049939155578613,
+        "custom_fasttext_core_fasttext_score": 0.00025147199630737305
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 416
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "182_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Identify the main components of this chart."
+        },
+        {
+          "role": "gpt",
+          "content": "This is a bar diagram called Smartphone penetration rate as share of the population in South Korea from 2015 to 2025. The x-axis shows Response while the y-axis shows Share of population with a smartphone. The share of population with a smart phone has increased over the years, lowest at 2015 with a predicted higher rate up to 2025. Gradually increasing each year."
+        }
+      ]
+    },
+    {
+      "sample_id": "280",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0010982155799865723,
+        "custom_fasttext_core_fasttext_score": 0.0002015233039855957
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 421
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "280_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Describe the pattern or trend evident in this chart."
+        },
+        {
+          "role": "gpt",
+          "content": "Most popular Sesame Street character among adults in the United States as of October 2019 is a bar diagram. Response is defined on a categorical scale with Abby on one end and Other at the other along the y-axis. On the x-axis, Share of respondents is plotted with a scale from 0.00 to 0.15. The scale clearly shows that the Cookie Monster is the best character."
+        }
+      ]
+    },
+    {
+      "sample_id": "213",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.005875289440155029,
+        "custom_fasttext_core_fasttext_score": 0.0010088086128234863
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 669
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "213_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Identify the main components of this chart.[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "Distribution of the leading causes of death in Africa in 2016 is a bar diagram. A categorical scale with Alzheimer disease and other dementias on one end and Tuberculosis at the other can be found on the y-axis, labeled syndrome. A linear scale with a minimum of 0.00 and a maximum of 0.10 can be seen along the x-axis, marked Distribution of causes of death. 20 causes of death are shown. The highest cause, at just over 0.10, of death is lower respiratory infections. The second highest, at 0.08, is HIV/Aids. The third highest, at 0.07, is diarrhoeal diseases. The lowest is Alzheimers. Only 6 causes are above 0.04."
+        }
+      ]
+    },
+    {
+      "sample_id": "191",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.004643499851226807,
+        "custom_fasttext_core_fasttext_score": 0.00011301040649414062
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 506
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "191_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "What does this chart reveal about the data?[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "Here a bar chart is labeled Most popular leisure activities among Baby Boomers in the United States as of September 2013. Response is drawn on the x-axis. Share of respondents is measured as a linear scale of range 0.0 to 0.4 along the y-axis. The most popular leisure activities for baby boomers tends to be reading and watching TV. Concerts/Listening to music and working out seems to be amongst the least popular leisure activities amongst baby boomers."
+        }
+      ]
+    },
+    {
+      "sample_id": "37",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0010420680046081543,
+        "custom_fasttext_core_fasttext_score": 0.00023216009140014648
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 590
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "37_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Describe this chart."
+        },
+        {
+          "role": "gpt",
+          "content": "Here a bar chart is labeled Population of Luxembourg in 2020 , by age. On the x-axis, Number of inhabitants is drawn using a linear scale with a minimum of 0 and a maximum of 50,000. There is a categorical scale starting with 0-4 years and ending with 95 years and older on the y-axis, labeled Year. In Luxembourg there are significantly more individuals within the 30-39 category than there is of those 75+. The steady around 30,000 inhabitants that are in each of the three children categories from 0-19 shows a steady number in the amount of babies being born."
+        }
+      ]
+    }
+  ]
+}

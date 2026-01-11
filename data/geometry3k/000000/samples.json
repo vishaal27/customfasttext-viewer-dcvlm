@@ -1,0 +1,285 @@
+{
+  "tar": "000000.tar",
+  "samples": [
+    {
+      "sample_id": "237",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0008606314659118652,
+        "custom_fasttext_core_fasttext_score": 2.86102294921875e-06
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 164
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "237_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "In the figure, Q R \\parallel T S, Q T \\parallel R S, and m \\angle 1 = 131. Find the measure of \\angle 4.\nChoices:\n(A) 49\n(B) 59\n(C) 69\n(D) 131[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "The answer is A"
+        }
+      ]
+    },
+    {
+      "sample_id": "241",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 102
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "241_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Find the area of the parallelogram.\nChoices:\n(A) 396\n(B) 560.0\n(C) 685.9\n(D) 792[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "The answer is A"
+        }
+      ]
+    },
+    {
+      "sample_id": "232",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0003197193145751953,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 143
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "232_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "In the figure, m \\angle 3 = 110 and m \\angle 12 = 55. Find the measure of \\angle 15.\nChoices:\n(A) 50\n(B) 55\n(C) 65\n(D) 70[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "The answer is B"
+        }
+      ]
+    },
+    {
+      "sample_id": "272",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 95
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "272_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "What is the measure of \\angle K L M.\nChoices:\n(A) 32\n(B) 44\n(C) 78\n(D) 94[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "The answer is A"
+        }
+      ]
+    },
+    {
+      "sample_id": "223",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 65
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "223_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Find x.\nChoices:\n(A) 8\n(B) 12\n(C) 15\n(D) 16[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "The answer is B"
+        }
+      ]
+    },
+    {
+      "sample_id": "74",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00028699636459350586,
+        "custom_fasttext_core_fasttext_score": 3.5762786865234375e-07
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 86
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "74_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]If C D F G is a kite, find G F.\nChoices:\n(A) 3\n(B) 4\n(C) 5\n(D) 7"
+        },
+        {
+          "role": "gpt",
+          "content": "The answer is C"
+        }
+      ]
+    },
+    {
+      "sample_id": "239",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0013938546180725098,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 88
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "239_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]A B C D \\sim Q S R P. Find y.\nChoices:\n(A) 13\n(B) 32\n(C) 34\n(D) 39"
+        },
+        {
+          "role": "gpt",
+          "content": "The answer is B"
+        }
+      ]
+    },
+    {
+      "sample_id": "240",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 6.35385513305664e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 124
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "240_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]In the figure, m \\angle 1 = 53. Find the measure of \\angle 5.\nChoices:\n(A) 113\n(B) 117\n(C) 123\n(D) 127"
+        },
+        {
+          "role": "gpt",
+          "content": "The answer is D"
+        }
+      ]
+    },
+    {
+      "sample_id": "126",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 2.4318695068359375e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 78
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "126_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Find m \\angle B.\nChoices:\n(A) 90\n(B) 180\n(C) 270\n(D) 360"
+        },
+        {
+          "role": "gpt",
+          "content": "The answer is A"
+        }
+      ]
+    },
+    {
+      "sample_id": "112",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00018137693405151367,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 105
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "112_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "a = 14, b = 48, and c = 50, find \\tan B.\nChoices:\n(A) 3.43\n(B) 4.8\n(C) 5.2\n(D) 6.86[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "The answer is A"
+        }
+      ]
+    }
+  ]
+}

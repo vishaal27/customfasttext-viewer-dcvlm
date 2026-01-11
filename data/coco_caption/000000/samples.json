@@ -1,0 +1,285 @@
+{
+  "tar": "000000.tar",
+  "samples": [
+    {
+      "sample_id": "12214",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 113
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "12214_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Summarize the visual content of the image.\n[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "An aeroplane soaring in the sky with a halo of light around it."
+        }
+      ]
+    },
+    {
+      "sample_id": "4492",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 1.6450881958007812e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 107
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "4492_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Present a compact description of the photo\u2019s key features.\n[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "A Delta airplane takes off of the runway."
+        }
+      ]
+    },
+    {
+      "sample_id": "6190",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00023442506790161133,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 114
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "6190_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nOffer a succinct explanation of the picture presented."
+        },
+        {
+          "role": "gpt",
+          "content": "a apple that has a pair of knifes sticking out of it"
+        }
+      ]
+    },
+    {
+      "sample_id": "4465",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 120
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "4465_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nCreate a compact narrative representing the image presented."
+        },
+        {
+          "role": "gpt",
+          "content": "A herd of sheep grazing on a grass covered hillside."
+        }
+      ]
+    },
+    {
+      "sample_id": "15444",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0005859136581420898,
+        "custom_fasttext_core_fasttext_score": 3.361701965332031e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 165
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "15444_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nGive a short and clear explanation of the subsequent image."
+        },
+        {
+          "role": "gpt",
+          "content": "A man and woman brushing their teeth and taking a selfie photo with a camera in a bathroom mirror."
+        }
+      ]
+    },
+    {
+      "sample_id": "10122",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 87
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "10122_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Describe the image concisely.\n[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "One man is pushing another around on a skateboard."
+        }
+      ]
+    },
+    {
+      "sample_id": "7896",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 106
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "7896_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Share a concise interpretation of the image provided.\n[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "a all white bathroom with the toilet seat up"
+        }
+      ]
+    },
+    {
+      "sample_id": "4524",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 2.1576881408691406e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 119
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "4524_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Offer a succinct explanation of the picture presented.\n[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "A small yellow plane sitting on top of an airport runway."
+        }
+      ]
+    },
+    {
+      "sample_id": "16165",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 97
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "16165_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nDescribe the image concisely."
+        },
+        {
+          "role": "gpt",
+          "content": "Two people are standing at a subway stop as a train goes by."
+        }
+      ]
+    },
+    {
+      "sample_id": "5143",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 8.463859558105469e-06,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 120
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "5143_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Write a terse but informative summary of the picture.\n[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "A large cow in the water with the fading sun shining on it."
+        }
+      ]
+    }
+  ]
+}

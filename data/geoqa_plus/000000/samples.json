@@ -1,0 +1,285 @@
+{
+  "tar": "000000.tar",
+  "samples": [
+    {
+      "sample_id": "173",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 266
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "173_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nHint: Please answer the question and provide the correct option letter, e.g., A, B, C, D, at the end.\nQuestion: \u5982\u56fe\uff0c\u5c06\u4e00\u5f20\u957f\u65b9\u5f62\u7eb8\u7247ABCD\u6cbf\u5bf9\u89d2\u7ebfBD\u6298\u53e0\u540e\uff0c\u70b9C\u843d\u5728\u70b9E\u5904\uff0c\u8fde\u63a5BE\u4ea4AD\u4e8eF\uff0c\u518d\u5c06\u4e09\u89d2\u5f62DEF\u6cbfDF\u6298\u53e0\u540e\uff0c\u70b9E\u843d\u5728\u70b9G\u5904\uff0c\u82e5DG\u521a\u597d\u5e73\u5206\u2220ADB\uff0c\u90a3\u4e48\u2220ADB\u7684\u5ea6\u6570\u662f\uff08\uff09\nChoices:\n(A) 18\u00b0\n(B) 20\u00b0\n(C) 36\u00b0\n(D) 45\u00b0"
+        },
+        {
+          "role": "gpt",
+          "content": "The answer is C"
+        }
+      ]
+    },
+    {
+      "sample_id": "244",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "zh",
+        "length_chars": 305
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "244_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nHint: Please answer the question and provide the correct option letter, e.g., A, B, C, D, at the end.\nQuestion: \u5982\u56fe,\u5728\u25b3ABC\u4e2d,AD\u5e73\u5206\u2220BAC,\u6309\u5982\u4e0b\u6b65\u9aa4\u4f5c\u56fe:\u7b2c\u4e00\u6b65,\u5206\u522b\u4ee5\u70b9A\u3001D\u4e3a\u5706\u5fc3,\u4ee5\u5927\u4e8e\\frac{1}{2}AD\u7684\u957f\u4e3a\u534a\u5f84\u5728AD\u4e24\u4fa7\u4f5c\u5f27,\u4ea4\u4e8e\u4e24\u70b9M\u3001N\uff1b\u7b2c\u4e8c\u6b65,\u8fde\u63a5MN\u5206\u522b\u4ea4AB\u3001AC\u4e8e\u70b9E\u3001F\uff1b\u7b2c\u4e09\u6b65,\u8fde\u63a5DE\u3001DF\uff0e\u82e5BD=6,AF=4,CD=3,\u5219BE\u7684\u957f\u662f()\nChoices:\n(A) 2\n(B) 4\n(C) 6\n(D) 8"
+        },
+        {
+          "role": "gpt",
+          "content": "The answer is D"
+        }
+      ]
+    },
+    {
+      "sample_id": "279",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "zh",
+        "length_chars": 245
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "279_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nHint: Please answer the question and provide the correct option letter, e.g., A, B, C, D, at the end.\nQuestion: \u4e00\u4e2a\u7a7a\u95f4\u51e0\u4f55\u4f53\u7684\u4e3b\u89c6\u56fe\u548c\u5de6\u89c6\u56fe\u90fd\u662f\u8fb9\u957f\u4e3a30cm\u7684\u6b63\u4e09\u89d2\u5f62,\u4fef\u89c6\u56fe\u662f\u4e00\u4e2a\u5706,\u90a3\u4e48\u8fd9\u4e2a\u51e0\u4f55\u4f53\u7684\u4fa7\u9762\u79ef\u662f()\nChoices:\n(A) 250\u03c0cm\u00b2\n(B) 300\u03c0cm\u00b2\n(C) 450\u03c0cm\u00b2\n(D) 100\u221a\u03c0cm\u00b2"
+        },
+        {
+          "role": "gpt",
+          "content": "The answer is C"
+        }
+      ]
+    },
+    {
+      "sample_id": "452",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 222
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "452_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nHint: Please answer the question and provide the correct option letter, e.g., A, B, C, D, at the end.\nQuestion: \u5982\u56fe\uff0c\u628a\u4e00\u4e2a\u957f\u65b9\u5f62\u7eb8\u6761ABCD\u6cbfAF\u6298\u53e0\uff0c\u5df2\u77e5\u2220ADB\uff1d32\u00b0\uff0cAE\u2225BD\uff0c\u5219\u2220DAF\u4e3a\uff08\uff09\nChoices:\n(A) 30\u00b0\n(B) 28\u00b0\n(C) 29\u00b0\n(D) 26\u00b0"
+        },
+        {
+          "role": "gpt",
+          "content": "The answer is C"
+        }
+      ]
+    },
+    {
+      "sample_id": "782",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 238
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "782_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nHint: Please answer the question and provide the correct option letter, e.g., A, B, C, D, at the end.\nQuestion: \u5982\u56fe,\u5df2\u77e5AB=DC,AD=BC,E\u3001F\u5728DB\u4e0a\u4e24\u70b9\u4e14BF=DE,\u82e5\u2220AEB=120\u00b0,\u2220ADB=30\u00b0,\u5219\u2220BCF=()\nChoices:\n(A) 150\u00b0\n(B) 40\u00b0\n(C) 80\u00b0\n(D) 90\u00b0"
+        },
+        {
+          "role": "gpt",
+          "content": "The answer is D"
+        }
+      ]
+    },
+    {
+      "sample_id": "319",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 224
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "319_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nHint: Please answer the question and provide the correct option letter, e.g., A, B, C, D, at the end.\nQuestion: \u5982\u56fe,\u25b3ABC\u4e2d,AB,AC\u7684\u5782\u76f4\u5e73\u5206\u7ebf\u5206\u522b\u4ea4BC\u4e8eD,E,\u82e5\u2220BAC=110\u00b0,\u5219\u2220DAE\u7684\u5ea6\u6570\u4e3a()\nChoices:\n(A) 40\n(B) 45\n(C) 50\n(D) 55"
+        },
+        {
+          "role": "gpt",
+          "content": "The answer is A"
+        }
+      ]
+    },
+    {
+      "sample_id": "449",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 252
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "449_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nHint: Please answer the question and provide the correct option letter, e.g., A, B, C, D, at the end.\nQuestion: \u5982\u56fe,\u5728Rt\u25b3ACB\u4e2d,\u2220ACB=90\u00b0,\u2220A=35\u00b0,\u5c06\u25b3ABC\u7ed5\u70b9C\u9006\u65f6\u9488\u65cb\u8f6c\u03b1\u89d2\u5230\u25b3A1B1C\u7684\u4f4d\u7f6e,A1B1\u6070\u597d\u7ecf\u8fc7\u70b9B,\u5219\u65cb\u8f6c\u89d2\u03b1\u7684\u5ea6\u6570\u7b49()\nChoices:\n(A) 70\u00b0\n(B) 65\u00b0\n(C) 55\u00b0\n(D) 35\u00b0"
+        },
+        {
+          "role": "gpt",
+          "content": "The answer is A"
+        }
+      ]
+    },
+    {
+      "sample_id": "133",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 210
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "133_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nHint: Please answer the question and provide the correct option letter, e.g., A, B, C, D, at the end.\nQuestion: \u5982\u56fe\u6240\u793a,PA\u3001PB\u5207\u2299O\u4e8e\u70b9A\u3001B,\u2220P=70\u00b0,\u5219\u2220ACB=()\nChoices:\n(A) 15\u00b0\n(B) 40\u00b0\n(C) 75\u00b0\n(D) 55\u00b0"
+        },
+        {
+          "role": "gpt",
+          "content": "The answer is D"
+        }
+      ]
+    },
+    {
+      "sample_id": "852",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 258
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "852_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nHint: Please answer the question and provide the correct option letter, e.g., A, B, C, D, at the end.\nQuestion: \u5c06\u4e00\u526f\u4e09\u89d2\u677f\u6309\u5982\u56fe\u6240\u793a\u7684\u4f4d\u7f6e\u6446\u653e\uff0c\u2220C\uff1d\u2220EDF\uff1d90\u00b0\uff0c\u2220E\uff1d45\u00b0\uff0c\u2220B\uff1d60\u00b0\uff0c\u70b9D\u5728\u8fb9BC\u4e0a\uff0c\u8fb9DE\uff0cAB\u4ea4\u4e8e\u70b9G\uff0e\u82e5EF\u2225AB\uff0c\u5219\u2220CDE\u7684\u5ea6\u6570\u4e3a\uff08\uff09\nChoices:\n(A) 105\u00b0\n(B) 100\u00b0\n(C) 95\u00b0\n(D) 75\u00b0"
+        },
+        {
+          "role": "gpt",
+          "content": "The answer is A"
+        }
+      ]
+    },
+    {
+      "sample_id": "818",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 224
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "818_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nHint: Please answer the question and provide the correct option letter, e.g., A, B, C, D, at the end.\nQuestion: \u5982\u56fe,AB\u4e3a\u2299O\u7684\u76f4\u5f84,C\u4e3a\u2299O\u4e0a\u4e00\u70b9,\u5f26AD\u5e73\u5206\u2220BAC,\u4ea4\u5f26BC\u4e8e\u70b9E,CD=4,DE=2,\u5219AE\u7684\u957f\u4e3a()\nChoices:\n(A) 2\n(B) 4\n(C) 6\n(D) 8"
+        },
+        {
+          "role": "gpt",
+          "content": "The answer is C"
+        }
+      ]
+    }
+  ]
+}

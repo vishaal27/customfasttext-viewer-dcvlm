@@ -1,0 +1,285 @@
+{
+  "tar": "000000.tar",
+  "samples": [
+    {
+      "sample_id": "4817",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0003286600112915039,
+        "custom_fasttext_core_fasttext_score": 0.001570582389831543
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 371
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "4817_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nWrite a terse but informative summary of the picture."
+        },
+        {
+          "role": "gpt",
+          "content": "In picture there is a stadium in which many people are sitting on a wheelchair and playing table tennis game there are bats in there hands there are tables between them on the wall there are some boards on the boards there are some papers there are many chairs in the room there are banners there is some text."
+        }
+      ]
+    },
+    {
+      "sample_id": "2487",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 9.5367431640625e-07,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 266
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "2487_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Provide a brief description of the given image.\n[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "In the image there is a house with wooden poles, roofs and also there are creepers to the poles. At the bottom of the image there is a brick wall and wooden logs. In the background there are trees and buildings."
+        }
+      ]
+    },
+    {
+      "sample_id": "13969",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0002530217170715332,
+        "custom_fasttext_core_fasttext_score": 5.7220458984375e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 330
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "13969_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nProvide a brief description of the given image."
+        },
+        {
+          "role": "gpt",
+          "content": "This image is clicked inside a building. There are two men in this image. In the middle the man is standing and singing on the dais, and holding a guitar in his hand. There is a mic and mic stand in front of him. In the background there is a rack in that some books are kept."
+        }
+      ]
+    },
+    {
+      "sample_id": "390",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 224
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "390_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nShare a concise interpretation of the image provided."
+        },
+        {
+          "role": "gpt",
+          "content": "In this image in the front there are persons standing and smiling. In the background there are plants and there are mountains and there is dry grass on the ground."
+        }
+      ]
+    },
+    {
+      "sample_id": "999",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 8.606910705566406e-05,
+        "custom_fasttext_core_fasttext_score": 2.5987625122070312e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 223
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "999_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nWrite a terse but informative summary of the picture."
+        },
+        {
+          "role": "gpt",
+          "content": "In this image we can see few people standing in the ground and some of them are holding papers in their hands and in the background there is a building and trees."
+        }
+      ]
+    },
+    {
+      "sample_id": "8694",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.006686866283416748,
+        "custom_fasttext_core_fasttext_score": 0.003630220890045166
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 374
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "8694_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nOffer a succinct explanation of the picture presented."
+        },
+        {
+          "role": "gpt",
+          "content": "In this image we can see one building, some pillars, some pots with plants, one cross, one object on the left side looks like a table, two chairs, some trees, some plants on the ground, one object near the pillar looks like a ladder, one small pillar, one man standing and holding one object looks like a camera."
+        }
+      ]
+    },
+    {
+      "sample_id": "6488",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0014638900756835938,
+        "custom_fasttext_core_fasttext_score": 0.000258028507232666
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 564
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "6488_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nShare a concise interpretation of the image provided."
+        },
+        {
+          "role": "gpt",
+          "content": "In this image i can see inside view of house. And on the middle a baby stand on the floor and she is smiling and she is wearing a blue color jacket and holding a lollipop on right hand side. And right of the image there are some objects kept on the floor. and i can see a wall ,on the wall there is a photo frame attached to the wall. And on the right corner there is a window. On the left there is a table kept on the floor and there is a chair o the floor and there are some objects kept on the floor."
+        }
+      ]
+    },
+    {
+      "sample_id": "4515",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 157
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "4515_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nRelay a brief, clear account of the picture shown."
+        },
+        {
+          "role": "gpt",
+          "content": "In this image we can see a building. At the bottom there are trees. In the background there is sky."
+        }
+      ]
+    },
+    {
+      "sample_id": "16031",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 204
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "16031_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Describe the image concisely.\n[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "In this picture we can observe a doll. There is a white and pink color dress on the doll. We can observe brown color eyes and hair. In the background there is a chart."
+        }
+      ]
+    },
+    {
+      "sample_id": "7834",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 183
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "7834_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nWrite a terse but informative summary of the picture."
+        },
+        {
+          "role": "gpt",
+          "content": "In this image we can see a kid standing on the ground, there are few plants with flowers and there is a shoe near the kid."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,285 @@
+{
+  "tar": "000000.tar",
+  "samples": [
+    {
+      "sample_id": "3544934588",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00011789798736572266,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 143
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "3544934588_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nWhat kind of store is visible in the image?"
+        },
+        {
+          "role": "gpt",
+          "content": "A grocery store window is visible in the image, indicating that it might be a grocery store."
+        }
+      ]
+    },
+    {
+      "sample_id": "9316939244",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 116
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "9316939244_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nWhere is the dessert placed in this setting?"
+        },
+        {
+          "role": "gpt",
+          "content": "The dessert pastry is on a white and grey plate on the red tray."
+        }
+      ]
+    },
+    {
+      "sample_id": "1887578369",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 84
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "1887578369_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "What kind of material is the sidewalk made of?\n[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "The sidewalk is made of brick."
+        }
+      ]
+    },
+    {
+      "sample_id": "5488800191",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0009394288063049316,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 202
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "5488800191_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nWhat features suggest that one of the buildings is a multi-storied structure?"
+        },
+        {
+          "role": "gpt",
+          "content": "The presence of attic dormer windows and a rooftop brick chimney suggests that one of the buildings is multi-storied."
+        }
+      ]
+    },
+    {
+      "sample_id": "8520182424",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 131
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "8520182424_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "What is the color of the area rug?\n[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "The area rug is a shade of blue-green, which complements the room's overall color scheme."
+        }
+      ]
+    },
+    {
+      "sample_id": "2759917471",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00393521785736084,
+        "custom_fasttext_core_fasttext_score": 8.380413055419922e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 321
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "2759917471_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "What kind of wildlife might one expect to see in this kind of environment?\n[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "Based on the elements in the image, one might expect to see birds, especially those that perch in trees or feed near water. There might also be various types of insects, and small mammals like squirrels in the tree or rabbits in the field."
+        }
+      ]
+    },
+    {
+      "sample_id": "8839006823",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.010721981525421143,
+        "custom_fasttext_core_fasttext_score": 0.0023100972175598145
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 252
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "8839006823_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nBased on the people's activities, what time of day might it be?"
+        },
+        {
+          "role": "gpt",
+          "content": "Given the clear blue sky and the fact that people are engaged in daytime activities such as walking and sitting, it's reasonable to assume that the picture was taken during the day."
+        }
+      ]
+    },
+    {
+      "sample_id": "8262058410",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.020215332508087158,
+        "custom_fasttext_core_fasttext_score": 0.0005213618278503418
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 446
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "8262058410_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nWhat steps could be taken to better organize this space?"
+        },
+        {
+          "role": "gpt",
+          "content": "A few steps could be taken to better organize this space. First, the books and folders on the shelves could be categorized and arranged based on the frequency of use or other attributes. Secondly, the boxes under the desk could be neatly stacked or placed inside drawers if possible. Lastly, the computers and papers covering the desk could be tidied up, leaving more room for work."
+        }
+      ]
+    },
+    {
+      "sample_id": "6509436874",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0005485415458679199,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 166
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "6509436874_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nIs there any other object apart from the plates and utensils on the table?"
+        },
+        {
+          "role": "gpt",
+          "content": "No, the table only has plates and utensils on it based on the available information."
+        }
+      ]
+    },
+    {
+      "sample_id": "6092738868",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 111
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "6092738868_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nWhat type of path is found at the base of the steps?"
+        },
+        {
+          "role": "gpt",
+          "content": "There is a paved sidewalk at the base of the steps."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "tar": "000000.tar",
+  "samples": [
+    {
+      "sample_id": "000004872",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 4.303455352783203e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 95
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "000004872.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "What is the best soil for a vegetable garden?"
+        }
+      ]
+    },
+    {
+      "sample_id": "000020948",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 103
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "000020948.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "MJ is praying for a child with burns"
+        }
+      ]
+    },
+    {
+      "sample_id": "000004631",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.045885562896728516,
+        "custom_fasttext_core_fasttext_score": 0.00023299455642700195
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 258
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "000004631.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "Click HERE to see a larger image of the El Segundo firefighters union campaign letter threatening senior citizen voters, then click the BACK button in your browser to return to this web page."
+        }
+      ]
+    },
+    {
+      "sample_id": "000011461",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 8.106231689453125e-06,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 123
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "000011461.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "Open image in slideshow, take me to the desert womens tee"
+        }
+      ]
+    },
+    {
+      "sample_id": "000013497",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 2.4557113647460938e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 128
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "000013497.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "Sources of fuzzy categories \u2022 Context-dependent categories (Labov, 1973) \u2013 What counts as a"
+        }
+      ]
+    },
+    {
+      "sample_id": "000012917",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 134
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "000012917.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "A styrofoam container with stewed oxtails and rice covered in brown sauce"
+        }
+      ]
+    },
+    {
+      "sample_id": "000014381",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 7.641315460205078e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 120
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "000014381.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "Figure 2: Bar chart of the MNI of burials per country"
+        }
+      ]
+    },
+    {
+      "sample_id": "000020426",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 101
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "000020426.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "Orange flip flops for women made in the USA"
+        }
+      ]
+    },
+    {
+      "sample_id": "000014689",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 90
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "000014689.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "Red berries on a green branch"
+        }
+      ]
+    },
+    {
+      "sample_id": "000002794",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 103
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "000002794.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "Jigsaw puzzle: Pendant with a lizard"
+        }
+      ]
+    }
+  ]
+}

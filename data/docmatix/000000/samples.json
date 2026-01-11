@@ -1,0 +1,895 @@
+{
+  "tar": "000000.tar",
+  "samples": [
+    {
+      "sample_id": "11069",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0008170008659362793,
+        "custom_fasttext_core_fasttext_score": 2.586841583251953e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 2414
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "11069_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "What is the main topic of this text?[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "The main topic of this text is how to handle insults and ridicule, specifically drawing from examples found in the story of Nehemiah and the Bible."
+        },
+        {
+          "role": "human",
+          "content": "What actions did Nehemiah's enemies take to try to stop Him as mentioned in the text?"
+        },
+        {
+          "role": "gpt",
+          "content": "Nehemiah's enemies tried to stop him by using rage, ridicule, racism and resentment, resistance, and rumors."
+        },
+        {
+          "role": "human",
+          "content": "Who is the author that wrote about how people might retaliate when insulted and what advice does he give?"
+        },
+        {
+          "role": "gpt",
+          "content": "The author is David Jeremiah and the advice he gives is to not retaliate, but instead to overcome evil with good and not be overcome by evil."
+        },
+        {
+          "role": "human",
+          "content": "What does the passage from Romans 12:19-21 advise people to do when faced with evil?"
+        },
+        {
+          "role": "gpt",
+          "content": "The passage advises people not to avenge themselves, but to leave vengeance to God and to overcome evil with good."
+        },
+        {
+          "role": "human",
+          "content": "What is stated in Exodus 23:19, 22 about the blessings one can receive when facing opposition?"
+        },
+        {
+          "role": "gpt",
+          "content": "Exodus 23:19, 22 states that God will be an enemy to those who oppose you, and those who persecute you will be opposed by God."
+        },
+        {
+          "role": "human",
+          "content": "According to Matthew 5:11-12a, what should people do when they face insults and persecution and why?"
+        },
+        {
+          "role": "gpt",
+          "content": "According to Matthew 5:11-12a, people should be glad when they face insults and persecution because their reward will be great in heaven. They should be strong and steadfast in their faith."
+        },
+        {
+          "role": "human",
+          "content": "What is the verse from Psalm 119:51 and how does it relate to handling insults?"
+        },
+        {
+          "role": "gpt",
+          "content": "The verse from Psalm 119:51 is \"even though they shame my ugly body, I will not waver from your word.\" This verse relates to handling insults by not letting them affect one's faith or honesty in speaking about God's teachings."
+        },
+        {
+          "role": "human",
+          "content": "How does Nehemiah respond to people mocking his rebuilding project?"
+        },
+        {
+          "role": "gpt",
+          "content": "Nehemiah responds by thanking God and stating, \"The God of heaven will give us success. We servants and we will start rebuilding!\" (NIV, Nehemiah 2:20b)"
+        },
+        {
+          "role": "human",
+          "content": "What is the purpose of collecting the first 10% of income back to God, according to Exodus 23:19?"
+        },
+        {
+          "role": "gpt",
+          "content": "The purpose of collecting the first 10% of income back to God is to show gratitude and faithfulness, and as stated in Exodus 23:19, it ensures that God will be an enemy to those who oppose you."
+        },
+        {
+          "role": "human",
+          "content": "How does 1 Peter 3:9 suggest we respond when someone insults us?"
+        },
+        {
+          "role": "gpt",
+          "content": "1 Peter 3:9 suggests that instead of repaying an insult with another insult, we should repay it with a blessing. This verse encourages us to respond with love and kindness, even in the face of insult."
+        }
+      ]
+    },
+    {
+      "sample_id": "13079",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.04670172929763794,
+        "custom_fasttext_core_fasttext_score": 0.004023075103759766
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1925
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "13079_0.jpg"
+        },
+        {
+          "index": 1,
+          "type": "image",
+          "content": "13079_1.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Who was the Arnold Friedman Community Pediatrician Award presented to and by which organization?[IMAGE][IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "The Arnold Friedman Community Pediatrician Award was presented to Dr. David Roer by the Ohio Chapter of the American Academy of Pediatrics."
+        },
+        {
+          "role": "human",
+          "content": "What are some of the community volunteer activities Dr. David Roer is involved in?"
+        },
+        {
+          "role": "gpt",
+          "content": "Dr. David Roer is involved in various community volunteer activities, including serving on the Centerville City Schools board, being the chairman of the South Suburban Coalition, fundraising for the Leukemia and Lymphoma Society, the March of Dimes, and the Muscular Dystrophy Association, and chairing the Boonshoft School of Medicine\u2019s Academy of Medicine."
+        },
+        {
+          "role": "human",
+          "content": "What significant changes did Dr. David Roer help implement in schools?"
+        },
+        {
+          "role": "gpt",
+          "content": "Dr. David Roer helped implement the ban of soda drinks and junk food in schools, replaced with healthy alternatives, and joined the \"5-2-1 Almost None\" health initiative."
+        },
+        {
+          "role": "human",
+          "content": "How did Dr. David Roer contribute to the fight against smoking in schools?"
+        },
+        {
+          "role": "gpt",
+          "content": "Dr. David Roer was able to help rid the schools of smoking by the teachers in all the schools buildings."
+        },
+        {
+          "role": "human",
+          "content": "What professional organizations is Dr. David Roer associated with?"
+        },
+        {
+          "role": "gpt",
+          "content": "Dr. David Roer is associated with the Special Wish Foundation, Dayton Children\u2019s Medical Center, and the Dayton Children\u2019s Museum."
+        },
+        {
+          "role": "human",
+          "content": "Where is Dr. David Roer currently practicing medicine?"
+        },
+        {
+          "role": "gpt",
+          "content": "Dr. David Roer is currently practicing medicine at Pediatric Associates of Dayton, which has offices in Kettering, Beavercreek, and Englewood."
+        },
+        {
+          "role": "human",
+          "content": "What was the highest attended fundraiser in the history of Dayton Children\u2019s Medical Center?"
+        },
+        {
+          "role": "gpt",
+          "content": "The fundraiser that brought in professional golf legend Tom Watson was the highest attended fundraiser in the history of Dayton Children\u2019s Medical Center\u2019s Academy of Medicine."
+        },
+        {
+          "role": "human",
+          "content": "Where was Dr. David Roer raised and where does he currently live?"
+        },
+        {
+          "role": "gpt",
+          "content": "Dr. David Roer was raised in the Catskills of New York and currently lives in Washington Twp."
+        }
+      ]
+    },
+    {
+      "sample_id": "21792",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0003006458282470703,
+        "custom_fasttext_core_fasttext_score": 3.933906555175781e-06
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 362
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "21792_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "What website appears to be associated with the directory?[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "The website associated with the directory is naturally:wood."
+        },
+        {
+          "role": "human",
+          "content": "What advice is given to users who have not found any results?"
+        },
+        {
+          "role": "gpt",
+          "content": "The advice given is to try removing filters from the \"Refine By\" boxes to broaden the search."
+        },
+        {
+          "role": "human",
+          "content": "On which page can this information be found?"
+        },
+        {
+          "role": "gpt",
+          "content": "This information can be found on page 1."
+        }
+      ]
+    },
+    {
+      "sample_id": "20239",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0003808140754699707,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 6990
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "20239_0.jpg"
+        },
+        {
+          "index": 1,
+          "type": "image",
+          "content": "20239_1.jpg"
+        },
+        {
+          "index": 2,
+          "type": "image",
+          "content": "20239_2.jpg"
+        },
+        {
+          "index": 3,
+          "type": "image",
+          "content": "20239_3.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE][IMAGE][IMAGE][IMAGE]What product is the focus of the PDF?"
+        },
+        {
+          "role": "gpt",
+          "content": "The focus of the PDF is the Unitrends Recovery Series All-in-One Backup Appliances."
+        },
+        {
+          "role": "human",
+          "content": "What distribution channels does Unitrends use for the Recovery Series?"
+        },
+        {
+          "role": "gpt",
+          "content": "Unitrends Recovery Series appliances can be delivered directly by the manufacturer or sold by value-added resellers (VARs)."
+        },
+        {
+          "role": "human",
+          "content": "What is the unique challenge faced by today's IT organization according to the document?"
+        },
+        {
+          "role": "gpt",
+          "content": "The unique challenge faced by today's IT organization is the paradox of rapidly changing technology with tiered flash storage, coupled with demand for uptime and backup."
+        },
+        {
+          "role": "human",
+          "content": "Which hardware is designed to meet the needs of today's IT organizations?"
+        },
+        {
+          "role": "gpt",
+          "content": "The next-generation hardware designed to meet the needs of today's IT organizations is the Unitrends Recovery Series."
+        },
+        {
+          "role": "human",
+          "content": "How much raw storage does the 946S model provide?"
+        },
+        {
+          "role": "gpt",
+          "content": "The 946S model provides 180 TB of raw storage."
+        },
+        {
+          "role": "human",
+          "content": "What features are included in the Unified Bare Metal Recovery?"
+        },
+        {
+          "role": "gpt",
+          "content": "The features included in the Unified Bare Metal Recovery are 1-pass dissimilar bare metal restore, cross replicate, and support for large scale deployments."
+        },
+        {
+          "role": "human",
+          "content": "What type of intellectual property protection is mentioned in the document?"
+        },
+        {
+          "role": "gpt",
+          "content": "The document mentions that the Unitrends solution is proprietary and was designed in-house by Unitrends engineers to protect customer data."
+        },
+        {
+          "role": "human",
+          "content": "How much compressed backup storage does the 928S model provide?"
+        },
+        {
+          "role": "gpt",
+          "content": "The 928S model provides 44 TB of compressed backup storage."
+        },
+        {
+          "role": "human",
+          "content": "What are the Ethernet connectivity options for the 824S model?"
+        },
+        {
+          "role": "gpt",
+          "content": "The Ethernet connectivity options for the 824S model include two 1 GB Ethernet ports, one 4x1 GB Ethernet port, and one 10 GB Ethernet port."
+        },
+        {
+          "role": "human",
+          "content": "How does Unitrends ensure AES-256 Bit encryption?"
+        },
+        {
+          "role": "gpt",
+          "content": "Unitrends ensures AES-256 Bit encryption by incorporating it into their data protection system."
+        },
+        {
+          "role": "human",
+          "content": "What types of disk-to-disk-to-any (D2D2X) capabilities does the Recovery Series offer?"
+        },
+        {
+          "role": "gpt",
+          "content": "The Recovery Series offers long-term retention and backup copy capabilities using local archiving, removable media (including tape and SATA disk), and includes support for EMC and NetApp through NDMP integration."
+        },
+        {
+          "role": "human",
+          "content": "What type of virtualization support is included in the Recovery Series?"
+        },
+        {
+          "role": "gpt",
+          "content": "The Recovery Series includes support for virtualization using Unitrends Bridge, allowing Windows servers to be transformed into virtual machines."
+        },
+        {
+          "role": "human",
+          "content": "What are the benefits of Adaptive Data Deduplication in the Recovery Series?"
+        },
+        {
+          "role": "gpt",
+          "content": "The benefits of Adaptive Data Deduplication in the Recovery Series include reducing storage requirements and optimizing WAN data transfer."
+        },
+        {
+          "role": "human",
+          "content": "What is the significance of the 1 GB Ethernet port on the 602 model?"
+        },
+        {
+          "role": "gpt",
+          "content": "The 1 GB Ethernet port on the 602 model provides network connectivity for data transfer and communication with other devices."
+        },
+        {
+          "role": "human",
+          "content": "What type of SCSI controller is included in the 928S model?"
+        },
+        {
+          "role": "gpt",
+          "content": "The 928S model includes an 8-port SAS Controller for disk and tape connectivity. (Optional NDMP m port available)"
+        },
+        {
+          "role": "human",
+          "content": "How does Unitrends ensure uninterrupted customer support?"
+        },
+        {
+          "role": "gpt",
+          "content": "Unitrends ensures uninterrupted customer support by having expert customer support engineers available 24x7x52 and consistently achieving an industry-leading 98% customer satisfaction rating."
+        },
+        {
+          "role": "human",
+          "content": "What power consumption levels are listed for the Recovery Series appliances?"
+        },
+        {
+          "role": "gpt",
+          "content": "The power consumption levels listed for the Recovery Series appliances vary by model, with operating power consumption ranging from 1023 W to 4100 W and non-operating power consumption at 350 W."
+        },
+        {
+          "role": "human",
+          "content": "What types of operating systems can be used with the Recovery Series appliances?"
+        },
+        {
+          "role": "gpt",
+          "content": "The Recovery Series appliances can support hundreds of versions of operating systems, hypervisors, and applications, including Windows physical, VMWare, and Hyper-V virtual environments.\nhuma"
+        }
+      ]
+    },
+    {
+      "sample_id": "1894",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0003885626792907715,
+        "custom_fasttext_core_fasttext_score": 0.00025647878646850586
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1242
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "1894_0.jpg"
+        },
+        {
+          "index": 1,
+          "type": "image",
+          "content": "1894_1.jpg"
+        },
+        {
+          "index": 2,
+          "type": "image",
+          "content": "1894_2.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "What is the name of the person who died on 24 Feb 1870 at the age of 13d in Annental?[IMAGE][IMAGE][IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "Johann Derlinkas"
+        },
+        {
+          "role": "human",
+          "content": "What is the relationship between Adelenental Daniel Reich and Magdalena Roemmich?"
+        },
+        {
+          "role": "gpt",
+          "content": "Adelenental Daniel Reich and Magdalena Roemmich were the parents of the children who died between 1874 and 1883."
+        },
+        {
+          "role": "human",
+          "content": "How many people named Johann (Joh) are listed in the document?"
+        },
+        {
+          "role": "gpt",
+          "content": "Five people named Johann (Joh) are listed in the document."
+        },
+        {
+          "role": "human",
+          "content": "In which location was Friedrich Schule born?"
+        },
+        {
+          "role": "gpt",
+          "content": "Friedrich Schule was born in Adelenental."
+        },
+        {
+          "role": "human",
+          "content": "How many children did Kulikofka Andreas and Maria Geiger have?"
+        },
+        {
+          "role": "gpt",
+          "content": "Kulikofka Andreas and Maria Geiger had two children mentioned in the document."
+        },
+        {
+          "role": "human",
+          "content": "How many people named Maria are listed in the document?"
+        },
+        {
+          "role": "gpt",
+          "content": "Thirteen people named Maria are listed in the document."
+        },
+        {
+          "role": "human",
+          "content": "What is the age difference between Friedrich Fischer born on 28 Jun 1879 and Philipp Fischer born on 2 Sep 1877?"
+        },
+        {
+          "role": "gpt",
+          "content": "The age difference between Friedrich Fischer and Philipp Fischer is 4 months and 4 days."
+        },
+        {
+          "role": "human",
+          "content": "How many children did Annental Johann K\u00f6ck and Dorothea Renz have?"
+        },
+        {
+          "role": "gpt",
+          "content": "Annental Johann K\u00f6ck and Dorothea Renz had five children mentioned in the document."
+        },
+        {
+          "role": "human",
+          "content": "What is the birthplace of Bolschak Artemiy (Artemys) Osswald?"
+        },
+        {
+          "role": "gpt",
+          "content": "Bolschak Artemiy (Artemys) Osswald was born in Burlak, Crimea."
+        }
+      ]
+    },
+    {
+      "sample_id": "12241",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0009288191795349121,
+        "custom_fasttext_core_fasttext_score": 0.00013017654418945312
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1560
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "12241_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "What are the names of the regions listed in the beginning of the text?[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "The names of the regions listed in the beginning of the text are St. John's South\u2014Mount Pearl, St. John's South\u2014Mount Pearl\u2014Quadnavus, Island Lake, Portugal Cove, St. Philip's, Romaine Reniers, St. Nicks, Conception, St. John's, Bay St. John's East, Bay de Verde, Flatrock, Paradise Cove, Bulls, and Saddletop Island."
+        },
+        {
+          "role": "human",
+          "content": "Which areas are mentioned under the heading \"St. John's South\u2014Mount Pearl\u2014Quadnavus\" (with road information)?"
+        },
+        {
+          "role": "gpt",
+          "content": "The areas mentioned under the heading \"St. John's South\u2014Mount Pearl\u2014Quadnavus\" with road information are 60 Main Street South, Second Pond Road, and but there is not enough information to determine the specific addresses."
+        },
+        {
+          "role": "human",
+          "content": "What are the prominent geographical landmarks or bodies of water mentioned in the text?"
+        },
+        {
+          "role": "gpt",
+          "content": "The prominent geographical landmarks or bodies of water mentioned in the text include St. John's Harbour, Bay Atlantic Ocean, Witless Bay, Quidi Vidi Lake, Bay Bulls, Big Pond, Avalon Peninsula, and numerous roads and streets."
+        },
+        {
+          "role": "human",
+          "content": "Can you provide any accurate information about historical events or specific dates mentioned in the text?"
+        },
+        {
+          "role": "gpt",
+          "content": "No, there is no accurate information about historical events or specific dates mentioned in the text."
+        },
+        {
+          "role": "human",
+          "content": "Are there any descriptions of political figures or positions mentioned in the text?"
+        },
+        {
+          "role": "gpt",
+          "content": "Yes, some political positions mentioned in the text are Witleless Road, Long's Point, Mayor's Road, and Temptation Street. However, there are no descriptions of specific political figures or their positions related to these locations."
+        }
+      ]
+    },
+    {
+      "sample_id": "21306",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0001163482666015625,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 933
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "21306_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "What is the summary of the given text?[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "The text provides details about a sippy telescopic straw product with various print areas for different features, including PMS Pad/Roll print, a digital pad/print, and Laser engraving."
+        },
+        {
+          "role": "human",
+          "content": "What specific data or evidence is provided for the dimensions of the print area on the sippy telescopic straw roll?"
+        },
+        {
+          "role": "gpt",
+          "content": "The specific data provided for the dimensions of the print area on the straw roll is 55mmL x 40mmH."
+        },
+        {
+          "role": "human",
+          "content": "What is the actual print size of the Roll Print area?"
+        },
+        {
+          "role": "gpt",
+          "content": "The actual print size of the Roll Print area is xxmmL x xxmmH."
+        },
+        {
+          "role": "human",
+          "content": "What is the print area and actual print size for the Laser Engraved section?"
+        },
+        {
+          "role": "gpt",
+          "content": "The print area for the Laser Engraved section is 50mmL x 5mmH, and the actual print size is xxmmL x xxmmH."
+        },
+        {
+          "role": "human",
+          "content": "How large is the label on the sippy telescopic straw, and what are the actual print dimensions?"
+        },
+        {
+          "role": "gpt",
+          "content": "The print area for the label is 51mmL x 56mmH, and the actual print dimensions are xxmmL x xxmmH."
+        }
+      ]
+    },
+    {
+      "sample_id": "3114",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00040024518966674805,
+        "custom_fasttext_core_fasttext_score": 8.630752563476562e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 2123
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "3114_0.jpg"
+        },
+        {
+          "index": 1,
+          "type": "image",
+          "content": "3114_1.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE][IMAGE]What are the available Standard Fares Park & Ride options and their locations?"
+        },
+        {
+          "role": "gpt",
+          "content": "There are several Standard Fares Park & Ride options available. The St. Nicholas Circle option is located at Stand FC and costs \u00a33. This option is available from Grove Park Park & Ride Space. The Meynell's Gorse option is available from Stand FD and costs \u00a33. This option is available from the Highcross Centre."
+        },
+        {
+          "role": "human",
+          "content": "What is the cost and availability of the Group Day Ticket for up to five people?"
+        },
+        {
+          "role": "gpt",
+          "content": "The Group Day Ticket costs \u00a350 and is valid from the date of purchase. It can be purchased by up to five people arriving together in one vehicle. It can be purchased at the Syston Site at A46, and contactless payment from the driver is also an option."
+        },
+        {
+          "role": "human",
+          "content": "How can passengers obtain free or discounted fares for certain locations?"
+        },
+        {
+          "role": "gpt",
+          "content": "Passengers can obtain free or discounted fares for certain locations through Concessionary Travel, including NHS staff and Concessionary Travel. The contact number for this and other information is 0116 305 0002."
+        },
+        {
+          "role": "human",
+          "content": "What are the details of the Fast Park & Ride service?"
+        },
+        {
+          "role": "gpt",
+          "content": "The Fast Park & Ride service operates from Myerscough Circle (St Nicholas Circle) and the departure times are 30, 45, and 00 past the hour. The last bus is at 6:40 PM."
+        },
+        {
+          "role": "human",
+          "content": "How can passengers travel for free with their children?"
+        },
+        {
+          "role": "gpt",
+          "content": "Under 5s can travel for free. For children over 5, standard fares apply."
+        },
+        {
+          "role": "human",
+          "content": "What payment options are available for Park & Ride charges?"
+        },
+        {
+          "role": "gpt",
+          "content": "Payment options for Park & Ride charges include cash, contactless card payments, and ticket purchases from the Park & Ride service."
+        },
+        {
+          "role": "human",
+          "content": "Are there any amenities available at the Park & Ride locations?"
+        },
+        {
+          "role": "gpt",
+          "content": "Onboard free Wi-Fi is available on the buses. Large print timetables are available upon request by contacting the helpline at 0116 305 0002."
+        },
+        {
+          "role": "human",
+          "content": "What are the Park & Ride departure times for passengers arriving at Grove Park?"
+        },
+        {
+          "role": "gpt",
+          "content": "Park & Ride departure times for passengers arriving at Grove Park from Stagecoach stand AF at Causeway Lane include 43 and 58 past the hour until 3:13 PM, and 13 and 28 past the hour from Monday to Saturday. Passengers arriving at the handrail at Downgate can depart at the same times."
+        }
+      ]
+    },
+    {
+      "sample_id": "10103",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 7.140636444091797e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1285
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "10103_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "What is the product code and description for the ELECTRIC VEHICLE CHARGE product?[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "The product code for the ELECTRIC VEHICLE CHARGE product is 35127, and the description is MENNEKES CHARGE CORD MODE 2 IC-CPD T1 230V 16A, CORD."
+        },
+        {
+          "role": "human",
+          "content": "What standards does the medium-risk article (ELECTRIC VEHICLE CHARGE) comply with?"
+        },
+        {
+          "role": "gpt",
+          "content": "The medium-risk article (ELECTRIC VEHICLE CHARGE) complies with the standards IEC 62335:2008 for CIRCUIT BREAKERS \u2013 SWITCHED PROTECTIVE EARTH PORTABLE, IEC 61851-1:2010 for RESIDUAL CURRENT DEVICES AND BATTERY POWERED ELECTRIC VEHICLE CONDUCTIVE CHARGING SYSTEM \u2013 PART 1, and there are no other standards mentioned."
+        },
+        {
+          "role": "human",
+          "content": "When was the EU Declaration of Conformity issued for the product code 35127?"
+        },
+        {
+          "role": "gpt",
+          "content": "The EU Declaration of Conformity for the product code 35127 was issued on 11/06/2015."
+        },
+        {
+          "role": "human",
+          "content": "Who issued the Declaration of Conformity for the product MENNEKES 35127, and what position do they hold in the company?"
+        },
+        {
+          "role": "gpt",
+          "content": "John Vale issued the Declaration of Conformity for the product MENNEKES 35127, and he holds the position of CEO in the company."
+        },
+        {
+          "role": "human",
+          "content": "What regulations are the electrical appliances stated to comply with in the Declaration of Conformity?"
+        },
+        {
+          "role": "gpt",
+          "content": "The electrical appliances stated in the Declaration of Conformity comply with the requirements of Regulation 69 of the Electricity Regulations 1997."
+        }
+      ]
+    },
+    {
+      "sample_id": "727",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0018073320388793945,
+        "custom_fasttext_core_fasttext_score": 7.092952728271484e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 2466
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "727_0.jpg"
+        },
+        {
+          "index": 1,
+          "type": "image",
+          "content": "727_1.jpg"
+        },
+        {
+          "index": 2,
+          "type": "image",
+          "content": "727_2.jpg"
+        },
+        {
+          "index": 3,
+          "type": "image",
+          "content": "727_3.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "What is the primary focus of the CreditTracker document?[IMAGE][IMAGE][IMAGE][IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "The primary focus of the CreditTracker document is to describe a next-generation centralized counterparty and credit management solution that helps utility and energy companies monitor and manage credit risks at a lower cost of ownership."
+        },
+        {
+          "role": "human",
+          "content": "Who are the companies mentioned in the first section of the document related to CreditTracker?"
+        },
+        {
+          "role": "gpt",
+          "content": "The companies mentioned in the first section of the document related to CreditTracker are CreditTracker (formerly from Pioneer Solutions) and Hitachi ABB Power Grids."
+        },
+        {
+          "role": "human",
+          "content": "What are the risks associated with credit exposure for utility and energy companies, according to the text?"
+        },
+        {
+          "role": "gpt",
+          "content": "According to the text, the risks associated with credit exposure for utility and energy companies have never been higher and are mostly associated with the management of credit impacts such as credit limit availability, scoring, receivables, and potential future exposures."
+        },
+        {
+          "role": "human",
+          "content": "How does CreditTracker help companies manage credit exposure?"
+        },
+        {
+          "role": "gpt",
+          "content": "CreditTracker helps companies manage credit exposure by providing a centralized solution that allows for monitoring gross and net exposure against limits, managing fixed vs forward exposure, managing margin calls, and providing reporting and management of Credit Value at Risk (VaR) and Potential Future Exposure (PFE)."
+        },
+        {
+          "role": "human",
+          "content": "What are some features of the CreditTracker solution mentioned in the document?"
+        },
+        {
+          "role": "gpt",
+          "content": "Some features of the CreditTracker solution mentioned in the document include counterparty and data management, advanced credit metrics management, business intelligence reporting, and environmental management and regulatory implementation."
+        },
+        {
+          "role": "human",
+          "content": "What was CreditTracker formerly known as?"
+        },
+        {
+          "role": "gpt",
+          "content": "CreditTracker was formerly known as a product from Pioneer Solutions."
+        },
+        {
+          "role": "human",
+          "content": "When was CreditTracker's flexible solutions organically built?"
+        },
+        {
+          "role": "gpt",
+          "content": "CreditTracker's flexible solutions have been organically built since 2002."
+        },
+        {
+          "role": "human",
+          "content": "What kind of companies does CreditTracker serve?"
+        },
+        {
+          "role": "gpt",
+          "content": "CreditTracker serves some of the largest utilities and energy companies across the globe."
+        },
+        {
+          "role": "human",
+          "content": "What can you tell me about the company Hitachi ABB Power Grids mentioned in the document?"
+        },
+        {
+          "role": "gpt",
+          "content": "Hitachi ABB Power Grids is a global software provider of next-generation C/ETRM and regulatory implementation solutions, offering a lower cost of ownership and superior service. They also serve in environmental management. Their products allow for rapid growth and contain modern data structures and business processing capabilities."
+        }
+      ]
+    }
+  ]
+}

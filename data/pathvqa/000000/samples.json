@@ -1,0 +1,285 @@
+{
+  "tar": "000000.tar",
+  "samples": [
+    {
+      "sample_id": "152",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 37
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "152_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]is villous adenoma present?"
+        },
+        {
+          "role": "gpt",
+          "content": "yes"
+        }
+      ]
+    },
+    {
+      "sample_id": "968",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 52
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "968_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]what does this image show?"
+        },
+        {
+          "role": "gpt",
+          "content": "cut surface typical"
+        }
+      ]
+    },
+    {
+      "sample_id": "27",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "it",
+        "length_chars": 39
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "27_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]what is present?"
+        },
+        {
+          "role": "gpt",
+          "content": "gastrointestinal"
+        }
+      ]
+    },
+    {
+      "sample_id": "1117",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 36
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "1117_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]is coronary artery present?"
+        },
+        {
+          "role": "gpt",
+          "content": "no"
+        }
+      ]
+    },
+    {
+      "sample_id": "105",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "yo",
+        "length_chars": 60
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "105_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "does cachexia show source of granulomatous colitis?[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "no"
+        }
+      ]
+    },
+    {
+      "sample_id": "716",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 41
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "716_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "does this image show bilateral?[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "yes"
+        }
+      ]
+    },
+    {
+      "sample_id": "449",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 114
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "449_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "does this image show close-up view of meaty appearing metastatic lesion in temporal and posterior fossa?[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "yes"
+        }
+      ]
+    },
+    {
+      "sample_id": "142",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 30
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "142_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "what is present?[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "stomach"
+        }
+      ]
+    },
+    {
+      "sample_id": "87",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 44
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "87_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "does atrophy show inclusion bodies?[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "no"
+        }
+      ]
+    },
+    {
+      "sample_id": "60",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 30
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "60_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]what is present?"
+        },
+        {
+          "role": "gpt",
+          "content": "pinworm"
+        }
+      ]
+    }
+  ]
+}

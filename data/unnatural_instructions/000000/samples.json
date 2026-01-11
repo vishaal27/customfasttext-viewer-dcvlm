@@ -1,0 +1,225 @@
+{
+  "tar": "000000.tar",
+  "samples": [
+    {
+      "sample_id": "1649",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0008094906806945801,
+        "custom_fasttext_core_fasttext_score": 3.325939178466797e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 612
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "You will be given a singly linked list of integers, with a head node pointer input. Rearrange the integers in the list so they appear in reverse order and return the new head node.\nLinked List: 1 -> 2 -> 3 -> 4 -> 5."
+        },
+        {
+          "role": "gpt",
+          "content": "Output: 5 -> 4 -> 3 -> 2 -> 1.\n\nclass Node:\n    def __init__(self, data):\n        self.data = data\n        self.next = None\n\ndef reverse_linked_list(head):\n    if head is None:\n        return None\n    if head.next is None:\n        return head\n    prev = None\n    curr = head\n    while curr:\n        next = curr.next\n        curr.next = prev\n        prev = curr\n        curr = next\n    return prev"
+        }
+      ]
+    },
+    {
+      "sample_id": "50622",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 113
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Given a description of an animal, answer whether it is a mammal.\nThe koala has black fur and lives in Australia."
+        },
+        {
+          "role": "gpt",
+          "content": "1"
+        }
+      ]
+    },
+    {
+      "sample_id": "45959",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 152
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "You are provided with a list of numbers in random order. Your task is to arrange the given numbers in ascending order.\n34, -5, 6, 0, -3."
+        },
+        {
+          "role": "gpt",
+          "content": "-5, -3, 0, 6, 34"
+        }
+      ]
+    },
+    {
+      "sample_id": "53981",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00017589330673217773,
+        "custom_fasttext_core_fasttext_score": 3.0875205993652344e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 427
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "You are given two sentences, and your task is to say whether the first sentence implies or does not imply the second. We will mark the pair of sentences as 'True' if there is an implication, otherwise 'False'. The two sentences can be spoken by either one person or two different people.\nGeorge wants to buy a new TV. He currently has $100 in his savings account.,George doesn't have enough money to buy a new TV right now."
+        },
+        {
+          "role": "gpt",
+          "content": "True"
+        }
+      ]
+    },
+    {
+      "sample_id": "26230",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 4.76837158203125e-07,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 267
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "In this task, you are building a simple chatbot. The bot should be able to take input from the user and give one of three responses based on the user's input.\nUser: I'm bored. Chatbot: That sounds like a bad time. Would you like me to find something for you to do?"
+        },
+        {
+          "role": "gpt",
+          "content": "Yes"
+        }
+      ]
+    },
+    {
+      "sample_id": "52876",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 136
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Given an English sentence, find the longest word in it.\nI am taking a data structures course."
+        },
+        {
+          "role": "gpt",
+          "content": "\"Data\" is the longest word in the sentence."
+        }
+      ]
+    },
+    {
+      "sample_id": "57420",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 87
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "You are given a list of numbers. Find the second largest number in this list.\n1, 8, 9."
+        },
+        {
+          "role": "gpt",
+          "content": "8"
+        }
+      ]
+    },
+    {
+      "sample_id": "39724",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0035461783409118652,
+        "custom_fasttext_core_fasttext_score": 0.00018399953842163086
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 661
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "One company is considering two different locations for their new office. The first location is in the city center, and the second location is on the outskirts of town. Use the given information to determine which location would be better for the company, based on three criteria: cost of rent, average monthly temperature, and distance to the nearest airport.\nCost of Rent: City center - $1,500; Outskirts of town - $800 \nAverage Monthly Temperature: City center - 75 degrees; Outskirts of town - 65 degrees \nDistance to Nearest Airport: City center - 30 miles; Outskirts of town - 15 miles."
+        },
+        {
+          "role": "gpt",
+          "content": "The better location for the company would be on the outskirts of town."
+        }
+      ]
+    },
+    {
+      "sample_id": "37249",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 197
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "You are given a sequence of words. Your task is to find the length of the longest word in that sentence.\nThe quick brown fox jumps over lazy dog."
+        },
+        {
+          "role": "gpt",
+          "content": "The longest word is \"jumps\" which has a length of 5."
+        }
+      ]
+    },
+    {
+      "sample_id": "6154",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00019735097885131836,
+        "custom_fasttext_core_fasttext_score": 4.398822784423828e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 721
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "You are given several pieces of information, and you need to determine whether it is possible for all the information to be true, or if at least one piece of information must be false. If it is not possible for all the information to be true, output 'At least one fact is false.' If it is possible for all the facts to be true, but more than one combination of which facts could possibly satisfy all the information provided, output 'There may be more than one scenario that satisfies these conditions.' Otherwise (meaning only one combination of data can satisfy everything), output 'Fact.'\n['The moon orbits around Earth', 'Europa has an atmosphere']."
+        },
+        {
+          "role": "gpt",
+          "content": "There may be more than one scenario that satisfies these conditions."
+        }
+      ]
+    }
+  ]
+}

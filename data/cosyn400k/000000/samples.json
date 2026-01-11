@@ -1,0 +1,789 @@
+{
+  "tar": "000000.tar",
+  "samples": [
+    {
+      "sample_id": "12235",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0003254413604736328,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 2074
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "12235_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]What percentage of participants prefer to shop locally? Provide reasoning steps and then give the short answer."
+        },
+        {
+          "role": "gpt",
+          "content": "The document states that 78% of participants prefer to shop locally. Answer: 78%"
+        },
+        {
+          "role": "human",
+          "content": "What is the area covered by the survey? Provide reasoning steps and then give the short answer."
+        },
+        {
+          "role": "gpt",
+          "content": "The area covered by the survey is mentioned as Oakwood District. Answer: Oakwood District"
+        },
+        {
+          "role": "human",
+          "content": "How many participants expressed interest in supporting a community-owned grocery store? Provide reasoning steps and then give the short answer."
+        },
+        {
+          "role": "gpt",
+          "content": "The document indicates that 73% of participants express interest in supporting a community-owned grocery store, which relates to the number of participants. Answer: 250"
+        },
+        {
+          "role": "human",
+          "content": "What are the top requested products? Provide reasoning steps and then give the short answer."
+        },
+        {
+          "role": "gpt",
+          "content": "The top requested products are listed as locally sourced fruits and vegetables, organic dairy products, and bulk dry goods. Answer: Locally sourced fruits and vegetables, organic dairy products, bulk dry goods"
+        },
+        {
+          "role": "human",
+          "content": "When will the community meeting take place? Provide reasoning steps and then give the short answer."
+        },
+        {
+          "role": "gpt",
+          "content": "The document specifies that the community meeting is scheduled for June 1st. Answer: June 1st"
+        },
+        {
+          "role": "human",
+          "content": "What is the main purpose of the fax? Provide reasoning steps and then give the short answer."
+        },
+        {
+          "role": "gpt",
+          "content": "The fax outlines results of a neighborhood survey on shopping preferences and cooperative businesses. Answer: Results of Neighborhood Survey"
+        },
+        {
+          "role": "human",
+          "content": "What percentage of participants are familiar with the cooperative business model? Provide reasoning steps and then give the short answer."
+        },
+        {
+          "role": "gpt",
+          "content": "The document states that 61% of participants are familiar with the cooperative business model. Answer: 61%"
+        },
+        {
+          "role": "human",
+          "content": "What is one community benefit mentioned in the document? Provide reasoning steps and then give the short answer."
+        },
+        {
+          "role": "gpt",
+          "content": "The document lists several community benefits, one of which is job creation for local residents. Answer: Job creation for local residents"
+        },
+        {
+          "role": "human",
+          "content": "How many surveys were conducted in total? Provide reasoning steps and then give the short answer."
+        },
+        {
+          "role": "gpt",
+          "content": "The number of participants surveyed is recorded as 342. Answer: 342"
+        }
+      ]
+    },
+    {
+      "sample_id": "14043",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.001513063907623291,
+        "custom_fasttext_core_fasttext_score": 0.00012540817260742188
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 3245
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "14043_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "what is the title of the plot? Provide reasoning steps and then give the short answer.[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "The title of the plot is typically located at the top of the figure and provides a general description of what the plot represents. In this case, it describes both the distribution of partnership tenure and its correlation with career satisfaction. Answer: Distribution of Partnership Tenure and Career Satisfaction"
+        },
+        {
+          "role": "human",
+          "content": "What is the color of the area representing the density distribution? Provide reasoning steps and then give the short answer."
+        },
+        {
+          "role": "gpt",
+          "content": "The area representing the density distribution is filled with a specific color to distinguish it from other elements in the plot. Here, it transitions from darker to lighter blue. Answer: Blue"
+        },
+        {
+          "role": "human",
+          "content": "What does the y-axis represent in the density plot? Provide reasoning steps and then give the short answer."
+        },
+        {
+          "role": "gpt",
+          "content": "The y-axis of the density plot represents the density, which shows how frequently the values occur within the dataset for different partnership tenure years. Answer: Density"
+        },
+        {
+          "role": "human",
+          "content": "What is the range of the partnership tenure represented on the x-axis? Provide reasoning steps and then give the short answer."
+        },
+        {
+          "role": "gpt",
+          "content": "The x-axis represents the range of partnership tenure in years, reflecting the span of time partners have been in their roles. In this figure, the range is from 1 to 20 years. Answer: 1 to 20 years"
+        },
+        {
+          "role": "human",
+          "content": "How many data points are used in the plot? Provide reasoning steps and then give the short answer."
+        },
+        {
+          "role": "gpt",
+          "content": "By counting the individual data points displayed in the code, one can determine the number of data points used to generate the plot. Answer: 20"
+        },
+        {
+          "role": "human",
+          "content": "What is the general trend of career satisfaction as partnership tenure increases? Provide reasoning steps and then give the short answer."
+        },
+        {
+          "role": "gpt",
+          "content": "Examining the line representing career satisfaction in relation to partnership tenure reveals the trend. Career satisfaction generally tends to increase as partnership tenure increases, indicating a positive correlation. Answer: Generally increases"
+        },
+        {
+          "role": "human",
+          "content": "For which partnership tenure years is career satisfaction the highest? Provide reasoning steps and then give the short answer."
+        },
+        {
+          "role": "gpt",
+          "content": "The highest values on the y-axis of the line graph indicate the maximum career satisfaction scores. In this case, career satisfaction scores are highest at 18 and 20 years. Answer: 18 and 20 years"
+        },
+        {
+          "role": "human",
+          "content": "Which partnership tenure years have a career satisfaction score of 7? Provide reasoning steps and then give the short answer."
+        },
+        {
+          "role": "gpt",
+          "content": "By identifying the partnership tenure years that correspond to the career satisfaction scores marked as 7 on the plot, we can find these years. Answer: 9, 11, 14, 16, and 19 years"
+        },
+        {
+          "role": "human",
+          "content": "What is career satisfaction score at 5 and 10 Years of tenure? Provide reasoning steps and then give the short answer."
+        },
+        {
+          "role": "gpt",
+          "content": "First, locate the points where the partnership tenure years are 5 and 10 on the x-axis and then observe the corresponding y-values which represent career satisfaction scores. Answer: 4 and 6 respectively"
+        },
+        {
+          "role": "human",
+          "content": "What is the difference in career satisfaction scores between partnership tenures of 4 years and 12 years? Provide reasoning steps and then give the short answer."
+        },
+        {
+          "role": "gpt",
+          "content": "To find the difference, simply subtract the career satisfaction score at 4 years from the score at 12 years. Here, scores are 5 at 4 years and 6 at 12 years. Thus, 6 - 5 = 1. Answer: 1"
+        }
+      ]
+    },
+    {
+      "sample_id": "12491",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00015211105346679688,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 2053
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "12491_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]What is the total number of carbon atoms in calcium fulleride? Provide reasoning steps and then give the short answer."
+        },
+        {
+          "role": "gpt",
+          "content": "By analyzing the chemical structure, we see that the notation indicates a total of sixty carbon atoms represented in the fullerene cage structure. Answer: sixty"
+        },
+        {
+          "role": "human",
+          "content": "How many calcium atoms are present in this chemical? Provide reasoning steps and then give the short answer."
+        },
+        {
+          "role": "gpt",
+          "content": "The chemical structure indicates the presence of one calcium atom, denoted by the [Ca+2] notation. Answer: one"
+        },
+        {
+          "role": "human",
+          "content": "What type of hybridization is observed in the carbon atoms of calcium fulleride? Provide reasoning steps and then give the short answer."
+        },
+        {
+          "role": "gpt",
+          "content": "The carbon atoms in fullerides typically have sp2 hybridization, indicated by their bonding structure as part of the fullerene framework. Answer: sp2"
+        },
+        {
+          "role": "human",
+          "content": "What is the role of calcium in calcium fulleride? Provide reasoning steps and then give the short answer."
+        },
+        {
+          "role": "gpt",
+          "content": "Calcium acts as an electron donor, facilitating the stabilization of the fullerene structure through ionic bonding. Answer: electron donor"
+        },
+        {
+          "role": "human",
+          "content": "Describe the symmetry of the calcium fulleride molecular structure. Provide reasoning steps and then give the short answer."
+        },
+        {
+          "role": "gpt",
+          "content": "The structure demonstrates high symmetry typical of fullerenes, with a regular arrangement across its vertices and edges, contributing to its overall stability. Answer: high symmetry"
+        },
+        {
+          "role": "human",
+          "content": "What is the coordination number of the calcium ion in this structure? Provide reasoning steps and then give the short answer."
+        },
+        {
+          "role": "gpt",
+          "content": "The coordination number of the calcium ion can be determined by counting the number of carbon atoms it is directly bonded to, which is typically twelve in calcium fulleride. Answer: twelve"
+        },
+        {
+          "role": "human",
+          "content": "How does the structure of calcium fulleride contribute to its potential use in power systems? Provide reasoning steps and then give the short answer."
+        },
+        {
+          "role": "gpt",
+          "content": "The unique structural and electronic properties of calcium fulleride, particularly its ability to store charge and high surface area, make it suitable for applications in power systems like batteries and supercapacitors. Answer: suitable for power systems"
+        }
+      ]
+    },
+    {
+      "sample_id": "3997",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.13078999519348145,
+        "custom_fasttext_core_fasttext_score": 0.04421299695968628
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 514
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "3997_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]In a Venn diagram representing user demographics on your social media platform, three circles A, B, and C represent different user groups. Circle A has a radius of 2 units, B has a radius of 1.5 units, and C has a radius of 1.8 units. If the centers of circles A and B are 4 units apart on a horizontal line, and the center of circle C is 3 units directly above the midpoint of AB, calculate the total area of the region where all three circles intersect. Answer with as few words as possible."
+        },
+        {
+          "role": "gpt",
+          "content": "0 square units"
+        }
+      ]
+    },
+    {
+      "sample_id": "2417",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 5.7697296142578125e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1998
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "2417_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]What are the five sections in the document? Provide reasoning steps and then give the short answer."
+        },
+        {
+          "role": "gpt",
+          "content": "The sections outline the log structure, activity categories, productivity score guidelines, time management tips, and analysis and improvement. Answer: Log Structure, Activity Categories, Productivity Score Guidelines, Time Management Tips, Analysis and Improvement"
+        },
+        {
+          "role": "human",
+          "content": "What is the highest productivity score? Provide reasoning steps and then give the short answer."
+        },
+        {
+          "role": "gpt",
+          "content": "The productivity score guidelines list scores from 1 to 5, with 5 being the highest. Answer: 5"
+        },
+        {
+          "role": "human",
+          "content": "What technique is suggested for time management? Provide reasoning steps and then give the short answer."
+        },
+        {
+          "role": "gpt",
+          "content": "One of the tips for time management is the Pomodoro Technique, which consists of work sessions. Answer: Pomodoro Technique"
+        },
+        {
+          "role": "human",
+          "content": "Which activity category involves filming? Provide reasoning steps and then give the short answer."
+        },
+        {
+          "role": "gpt",
+          "content": "Content creation involves writing, filming, and editing, making it the relevant category. Answer: Content creation"
+        },
+        {
+          "role": "human",
+          "content": "What is the productivity score for average productivity? Provide reasoning steps and then give the short answer."
+        },
+        {
+          "role": "gpt",
+          "content": "According to the guidelines, an average productivity score corresponds to a score of 3 on the scale. Answer: 3"
+        },
+        {
+          "role": "human",
+          "content": "How are low-scoring activities addressed in the document? Provide reasoning steps and then give the short answer."
+        },
+        {
+          "role": "gpt",
+          "content": "The document suggests noting patterns in low-scoring activities as a way to analyze and improve productivity. Answer: Note patterns in low-scoring activities"
+        },
+        {
+          "role": "human",
+          "content": "What is one recommended action to minimize distractions? Provide reasoning steps and then give the short answer."
+        },
+        {
+          "role": "gpt",
+          "content": "Scheduling breaks and adhering to them is recommended to maintain focus and minimize distractions. Answer: Schedule breaks"
+        },
+        {
+          "role": "human",
+          "content": "How is the daily average productivity score calculated? Provide reasoning steps and then give the short answer."
+        },
+        {
+          "role": "gpt",
+          "content": "The document explicitly states to calculate the daily average productivity score as part of the analysis process. Answer: Calculate daily average productivity score"
+        }
+      ]
+    },
+    {
+      "sample_id": "90",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00099867582321167,
+        "custom_fasttext_core_fasttext_score": 1.6689300537109375e-06
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1336
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "90_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Which native language has the highest proportion of Beginner proficiency levels? Answer with as few words as possible.[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "Arabic"
+        },
+        {
+          "role": "human",
+          "content": "What is the combined percentage of Fluent proficiency for Chinese, Russian, and Vietnamese? Answer with as few words as possible."
+        },
+        {
+          "role": "gpt",
+          "content": "21%"
+        },
+        {
+          "role": "human",
+          "content": "Which language shows a more even distribution across all proficiency levels? Answer with as few words as possible."
+        },
+        {
+          "role": "gpt",
+          "content": "Portuguese"
+        },
+        {
+          "role": "human",
+          "content": "How does the number of Intermediate proficiency levels compare between Spanish and Polish? Answer with as few words as possible."
+        },
+        {
+          "role": "gpt",
+          "content": "Polish"
+        },
+        {
+          "role": "human",
+          "content": "Which language has the lowest proportion of Fluent speakers? Answer with as few words as possible."
+        },
+        {
+          "role": "gpt",
+          "content": "Spanish and Vietnamese"
+        },
+        {
+          "role": "human",
+          "content": "What is the percentage difference in Advanced proficiency between Korean and Tagalog? Answer with as few words as possible."
+        },
+        {
+          "role": "gpt",
+          "content": "1%"
+        },
+        {
+          "role": "human",
+          "content": "Do any languages have more than 50% combined Intermediate and Advanced proficiency? Answer with as few words as possible."
+        },
+        {
+          "role": "gpt",
+          "content": "Russian and Portuguese"
+        },
+        {
+          "role": "human",
+          "content": "Which languages have at least 20% each in both Beginner and Intermediate proficiency levels? Answer with as few words as possible."
+        },
+        {
+          "role": "gpt",
+          "content": "Spanish, Chinese, Vietnamese, Korean, Haitian Creole, Arabic"
+        },
+        {
+          "role": "human",
+          "content": "Is the proportion of Advanced proficiency higher in Chinese or Arabic? Answer with as few words as possible."
+        },
+        {
+          "role": "gpt",
+          "content": "Chinese"
+        },
+        {
+          "role": "human",
+          "content": "Which language has the highest proportion of Intermediate proficiency levels? Answer with as few words as possible."
+        },
+        {
+          "role": "gpt",
+          "content": "Russian"
+        }
+      ]
+    },
+    {
+      "sample_id": "1746",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 2.2411346435546875e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 678
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "1746_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]What is the power supply voltage denoted as? Answer with as few words as possible."
+        },
+        {
+          "role": "gpt",
+          "content": "V_s"
+        },
+        {
+          "role": "human",
+          "content": "What does the flow meter measure? Answer with as few words as possible."
+        },
+        {
+          "role": "gpt",
+          "content": "Flow Rate"
+        },
+        {
+          "role": "human",
+          "content": "How many sensors are present in this circuit? Answer with as few words as possible."
+        },
+        {
+          "role": "gpt",
+          "content": "Three"
+        },
+        {
+          "role": "human",
+          "content": "What type of circuit is illustrated here? Answer with as few words as possible."
+        },
+        {
+          "role": "gpt",
+          "content": "Series"
+        },
+        {
+          "role": "human",
+          "content": "What is the voltage drop across Sensor 1 labeled as? Answer with as few words as possible."
+        },
+        {
+          "role": "gpt",
+          "content": "V_1"
+        },
+        {
+          "role": "human",
+          "content": "If the total voltage is known, how would you calculate the voltage across each sensor? Answer with as few words as possible."
+        },
+        {
+          "role": "gpt",
+          "content": "Ohm's Law"
+        },
+        {
+          "role": "human",
+          "content": "What happens to current in a series circuit if one sensor fails? Answer with as few words as possible."
+        },
+        {
+          "role": "gpt",
+          "content": "Stops"
+        }
+      ]
+    },
+    {
+      "sample_id": "12909",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 5.924701690673828e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 2071
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "12909_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]What is the central atom in this chemical structure? Provide reasoning steps and then give the short answer."
+        },
+        {
+          "role": "gpt",
+          "content": "The central atom in this organosilicon compound is silicon, represented by the symbol [Si] in the SMILES. It is crucial since it defines the compound as an organosilicon compound. Answer: silicon"
+        },
+        {
+          "role": "human",
+          "content": "How many silicon atoms are present in the structure? Provide reasoning steps and then give the short answer."
+        },
+        {
+          "role": "gpt",
+          "content": "The SMILES indicates one central silicon atom, and there are additional silicon atoms in the chain formed by the repeating units. By counting these, there are four silicon atoms in total. Answer: four"
+        },
+        {
+          "role": "human",
+          "content": "What functional group is present in this compound? Provide reasoning steps and then give the short answer."
+        },
+        {
+          "role": "gpt",
+          "content": "The compound contains hydroxyl groups (-OH) as indicated by the \u201cO\u201d attached to the silicon atoms. These functional groups contribute to the compound's adhesive and moisture-retaining properties. Answer: hydroxyl group"
+        },
+        {
+          "role": "human",
+          "content": "How many carbon atoms are found in the entire structure? Provide reasoning steps and then give the short answer."
+        },
+        {
+          "role": "gpt",
+          "content": "Each silicon atom is bonded to two carbon atoms, and with four silicon atoms, that results in a total of eight carbon atoms. Thus, the counting of all connections confirms this fact. Answer: eight"
+        },
+        {
+          "role": "human",
+          "content": "What type of bonding is primarily present between silicon and oxygen in the structure? Provide reasoning steps and then give the short answer."
+        },
+        {
+          "role": "gpt",
+          "content": "The bonding between silicon and oxygen in this organosilicon compound is primarily covalent bonding. This can be inferred from the connectivity shown in the SMILES representation where silicon forms direct bonds (indicated by the parentheses) with oxygen atoms. Answer: covalent"
+        },
+        {
+          "role": "human",
+          "content": "What is the effect of the hydroxyl groups on the performance of this grip enhancer? Provide reasoning steps and then give the short answer."
+        },
+        {
+          "role": "gpt",
+          "content": "The presence of hydroxyl groups increases the hydrophilicity of the compound, enhancing grip by promoting adhesion in moist conditions. This understanding is essential when considering the performance features of sports grip enhancers. Answer: increases adhesion"
+        }
+      ]
+    },
+    {
+      "sample_id": "3585",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0015822052955627441,
+        "custom_fasttext_core_fasttext_score": 6.365776062011719e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 2041
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "3585_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "What type of circuit is this? Provide reasoning steps and then give the short answer.[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "This is a Wien bridge oscillator circuit. It is designed to generate sine waves at specific frequencies using resistors and capacitors. The presence of two resistors and two capacitors in the circuit is characteristic of a Wien bridge configuration. Answer: Wien bridge oscillator"
+        },
+        {
+          "role": "human",
+          "content": "How many resistors are in the circuit? Provide reasoning steps and then give the short answer."
+        },
+        {
+          "role": "gpt",
+          "content": "There are two resistors labeled R1 and R2 in the circuit, both of which are used to balance the bridge and set the frequency of the oscillator. Answer: 2"
+        },
+        {
+          "role": "human",
+          "content": "What is the role of the capacitors in this circuit? Provide reasoning steps and then give the short answer."
+        },
+        {
+          "role": "gpt",
+          "content": "The capacitors C1 and C2 are essential for determining the frequency of oscillation. They, along with the resistors, set the time constant for the circuit, which influences the frequency through the formula f = 1/(2\u03c0RC). Answer: Set frequency"
+        },
+        {
+          "role": "human",
+          "content": "What is the condition for oscillation in this Wien bridge circuit? Provide reasoning steps and then give the short answer."
+        },
+        {
+          "role": "gpt",
+          "content": "For oscillation to occur in this Wien bridge circuit, the ratio of the resistors R1 and R2 must be equal, and the capacitors must also be equal, which allows the circuit to maintain a stable oscillation condition. Answer: Equal resistors and capacitors"
+        },
+        {
+          "role": "human",
+          "content": "What is the frequency formula for this circuit? Provide reasoning steps and then give the short answer."
+        },
+        {
+          "role": "gpt",
+          "content": "The frequency of oscillation can be calculated using the formula f = 1/(2\u03c0RC), where R refers to the resistance in ohms and C refers to the capacitance in farads. This shows how resistance and capacitance interact to produce frequency. Answer: f = 1/(2\u03c0RC)"
+        },
+        {
+          "role": "human",
+          "content": "What component is required for amplification in this circuit? Provide reasoning steps and then give the short answer."
+        },
+        {
+          "role": "gpt",
+          "content": "An operational amplifier (op-amp) is needed to amplify the signal and maintain oscillations in the circuit. The circuit diagram indicates the presence of a scavenged op-amp, demonstrating a low-cost solution. Answer: Op-amp"
+        }
+      ]
+    },
+    {
+      "sample_id": "2881",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0012949109077453613,
+        "custom_fasttext_core_fasttext_score": 5.269050598144531e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1153
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "2881_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "What is the title of the document? Answer with as few words as possible.[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "Certificate of Participation in Employee Mediation Training"
+        },
+        {
+          "role": "human",
+          "content": "Who is the recipient of the certificate? Answer with as few words as possible."
+        },
+        {
+          "role": "gpt",
+          "content": "NAME OF THE PARTICIPANT"
+        },
+        {
+          "role": "human",
+          "content": "What organization offered the training? Answer with as few words as possible."
+        },
+        {
+          "role": "gpt",
+          "content": "[TRAINING ORGANIZATION NAME]"
+        },
+        {
+          "role": "human",
+          "content": "What is the date of the training program? Answer with as few words as possible."
+        },
+        {
+          "role": "gpt",
+          "content": "[DATE]"
+        },
+        {
+          "role": "human",
+          "content": "What is one topic covered in the training? Answer with as few words as possible."
+        },
+        {
+          "role": "gpt",
+          "content": "Foundations of Mediation: Concepts and Principles"
+        },
+        {
+          "role": "human",
+          "content": "What skill is emphasized in the Employee Mediation Training Program? Answer with as few words as possible."
+        },
+        {
+          "role": "gpt",
+          "content": "Conflict resolution strategies"
+        },
+        {
+          "role": "human",
+          "content": "What evidence of completion is given for the participant? Answer with as few words as possible."
+        },
+        {
+          "role": "gpt",
+          "content": "Successfully completed the Employee Mediation Training Program"
+        },
+        {
+          "role": "human",
+          "content": "Who delivered the training? Answer with as few words as possible."
+        },
+        {
+          "role": "gpt",
+          "content": "Experienced professionals from the [TRAINING ORGANIZATION NAME]"
+        },
+        {
+          "role": "human",
+          "content": "What does the participant demonstrate by completing the training? Answer with as few words as possible."
+        },
+        {
+          "role": "gpt",
+          "content": "Commitment to fostering a collaborative and harmonious work environment"
+        }
+      ]
+    }
+  ]
+}

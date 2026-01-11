@@ -1,0 +1,285 @@
+{
+  "tar": "000000.tar",
+  "samples": [
+    {
+      "sample_id": "89",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 35
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "89_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "What sandwich is that?\n[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "steak"
+        }
+      ]
+    },
+    {
+      "sample_id": "27",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 45
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "27_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nWhat kind of desserts are this?"
+        },
+        {
+          "role": "gpt",
+          "content": "pastry"
+        }
+      ]
+    },
+    {
+      "sample_id": "140",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 64
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "140_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Which item depicted here is also a kind of shoe?\n[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "platform"
+        }
+      ]
+    },
+    {
+      "sample_id": "206",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 53
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "206_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nWhat utensils are not pictured?"
+        },
+        {
+          "role": "gpt",
+          "content": "fork and knife"
+        }
+      ]
+    },
+    {
+      "sample_id": "151",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 50
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "151_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nWhat activities are usually done here?"
+        },
+        {
+          "role": "gpt",
+          "content": "wash"
+        }
+      ]
+    },
+    {
+      "sample_id": "113",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 86
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "113_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "What is the young school girl demonstrating something to the gentleman?\n[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "project"
+        }
+      ]
+    },
+    {
+      "sample_id": "232",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 54
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "232_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "What is the main ingredient in this food?\n[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "flour"
+        }
+      ]
+    },
+    {
+      "sample_id": "175",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 63
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "175_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "What is the formal name of this type of drapery?\n[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "curtain"
+        }
+      ]
+    },
+    {
+      "sample_id": "143",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 87
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "143_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "What do you call the kind of pants that the man on the right is wearing?\n[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "flannel"
+        }
+      ]
+    },
+    {
+      "sample_id": "212",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 51
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "212_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Is this a formal or casual situation?\n[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "formal"
+        }
+      ]
+    }
+  ]
+}

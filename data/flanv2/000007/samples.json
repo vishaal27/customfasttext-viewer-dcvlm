@@ -1,0 +1,221 @@
+{
+  "tar": "000007.tar",
+  "samples": [
+    {
+      "sample_id": "14984",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0010241270065307617,
+        "custom_fasttext_core_fasttext_score": 0.0014920234680175781
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1408
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Text: share prices on the kuala lumpur stock exchange ended easier on tuesday amidst overnight losses on wall street , an analyst said . Summary: kuala lumpur stock exchange closes easier Generate a short summary: an iraqi official says that u.s. forces have arrested ali al-lami , a top shiite in charge of keeping senior supporters of saddam hussein out of the government . Answer: top iraqi official detained at airport bayer leverkusen 's brazilian midfielder ze roberto has agreed a three - year deal with bayern munich , it was announced on friday . Short summary: ze roberto quits bayer leverkusen for bayern munich IN: malaysia 's decision to scrap its seven-year-old fixed currency regime will bring cheer to the slowing economy and put the country back into the sights of foreign investors , economists said friday . summary: malaysia 's currency reforms bring cheer to slowing economy Problem: the democratic people 's republic of korea -lrb- dprk -rrb- blasted the intention of the south korea to participate in the proliferation security initiative -lrb- psi -rrb- on monday , warning  \u2047  resolute countermeasure '' against it . What is a very short summary of the above text? ++++++++++ A: dprk blasts s. korea 's intention to participate in psi Text:  \u2047  contempt , '' a comedy  \u2047 /  \u2047 / drama , unrated and contains some nudity . Summary:"
+        },
+        {
+          "role": "gpt",
+          "content": "revised contempt will hold you in same disturbing grip"
+        }
+      ]
+    },
+    {
+      "sample_id": "14952",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00024455785751342773,
+        "custom_fasttext_core_fasttext_score": 1.2636184692382812e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1518
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "How is \"User-friendly design and comfortable handling, especially by its extra long tabs, determine the brand power one.\" said in Russian? In Russian:  \u2047 \u0440\u0438 \u2047 \u0442\u043d \u2047  \u0434\u0438 \u2047 \u0430 \u2047 \u043d \u0438 \u0443\u0434\u043e \u2047 \u043d\u043e\u0435 \u043e \u2047 \u0440\u0430 \u2047 \u0435\u043d\u0438\u0435, \u043e\u0441\u043e \u2047 \u0435\u043d\u043d\u043e  \u2047 \u043b\u0430 \u2047 \u043e\u0434\u0430\u0440 \u2047  \u043e \u2047 \u0435\u043d \u2047  \u0434\u043b\u0438\u043d\u043d \u2047 \u043c  \u2047 \u043a\u0430\u043c,  \u2047 \u0430\u0440\u0430\u043a\u0442\u0435\u0440\u0438 \u2047 \u0443 \u2047 \u0442 \u043c\u0430\u0440\u043a\u0443  \u2047 \u0430\u0442\u0430\u0440\u0435\u0435\u043a power one. How is \"Otto II, Holy Roman Emperor\" said in Russian? In Russian:  \u2047 \u0442\u0442\u043e\u043d II  \u2047 \u0438 \u2047  How is \"The Vilkov Municipal Council (local authority) also opposes this variant of the canal, confirmed by its resolution of November 22, 2001.\" said in Russian? In Russian:  \u2047 \u0440\u043e\u0442\u0438\u0432 \u0442\u0430\u043a\u043e \u2047 \u043e \u0432\u0430\u0440\u0438\u0430\u043d\u0442\u0430 \u043a\u0430\u043d\u0430\u043b\u0430 \u0432 \u2047 \u0441\u0442\u0443 \u2047 \u0430\u0435\u0442 \u0438 \u043c\u0435\u0441\u0442\u043d\u0430 \u2047  \u0432\u043b\u0430\u0441\u0442 \u2047  -  \u2047 \u0438\u043b\u043a\u043e\u0432\u0441\u043a\u0438 \u2047   \u2047 \u043e\u0440\u043e\u0434\u0441\u043a\u043e \u2047  \u0441\u043e\u0432\u0435\u0442, \u043e  \u2047 \u0435\u043c \u0441\u0432\u0438\u0434\u0435\u0442\u0435\u043b \u2047 \u0441\u0442\u0432\u0443\u0435\u0442 \u0435 \u2047 \u043e \u0440\u0435 \u2047 \u0435\u043d\u0438\u0435 \u043e\u0442 22 \u043d\u043e \u2047 \u0440 \u2047  2001  \u2047 \u043e\u0434\u0430. How is \"To encourage growth and foster greater stability in the emerging markets, IFC has taken a leadership role in deepening and diversifying capital markets in developing nations by introducing local currency bonds, securitizations, and the provision of derivatives such as partial credit guarantees.\" said in Russian?"
+        },
+        {
+          "role": "gpt",
+          "content": "In Russian:  \u2047 \u0442\u043e \u2047  \u0441\u0442\u0438\u043c\u0443\u043b\u0438\u0440\u043e\u0432\u0430\u0442 \u2047  \u0440\u043e\u0441\u0442 \u0438 \u0441 \u2047 \u043e\u0441\u043e \u2047 \u0441\u0442\u0432\u043e\u0432\u0430\u0442 \u2047   \u2047 \u043e\u043b \u2047 \u0435 \u2047  \u0441\u0442\u0430 \u2047 \u0438\u043b \u2047 \u043d\u043e\u0441\u0442\u0438 \u043d\u0430  \u2047 \u043e\u0440\u043c\u0438\u0440\u0443 \u2047 \u0438 \u2047 \u0441 \u2047  \u0440 \u2047 \u043d\u043a\u0430 \u2047 , IFC  \u2047 \u0440\u0438\u043d \u2047 \u043b\u0430 \u043d\u0430 \u0441\u0435 \u2047  \u0440\u0443\u043a\u043e\u0432\u043e\u0434 \u2047 \u0443 \u2047  \u0440\u043e\u043b \u2047   \u2047 \u043e \u0443 \u2047 \u043b\u0443 \u2047 \u043b\u0435\u043d\u0438 \u2047  \u0434\u0438\u0432\u0435\u0440\u0441\u0438 \u2047 \u0438\u043a\u0430 \u2047 \u0438\u0438 \u0440 \u2047 \u043d\u043a\u043e\u0432 \u043a\u0430 \u2047 \u0438\u0442\u0430\u043b\u0430 \u0432 \u0440\u0430 \u2047 \u0432\u0438\u0432\u0430 \u2047 \u0438 \u2047 \u0441 \u2047  \u0441\u0442\u0440\u0430\u043d\u0430 \u2047   \u2047 \u0430 \u0441 \u2047 \u0435\u0442 \u0432 \u2047 \u0443\u0441\u043a\u0430 \u043e \u2047 \u043b\u0438 \u2047 \u0430 \u2047 \u0438 \u2047  \u0432 \u043c\u0435\u0441\u0442\u043d\u043e \u2047  \u0432\u0430\u043b \u2047 \u0442\u0435, \u0441\u0435\u043a \u2047 \u0440\u0438\u0442\u0438 \u2047 \u0430 \u2047 \u0438\u0438 \u0438  \u2047 \u0440\u0435\u0434\u043e\u0441\u0442\u0430\u0432\u043b\u0435\u043d\u0438 \u2047  \u0434\u0435\u0440\u0438\u0432\u0430\u0442\u0438\u0432\u043d \u2047  \u0438\u043d\u0441\u0442\u0440\u0443\u043c\u0435\u043d\u0442\u043e\u0432, \u0442\u0430\u043a\u0438 \u2047  \u043a\u0430\u043a  \u2047 \u0430\u0441\u0442\u0438 \u2047 \u043d \u2047 \u0435 \u043a\u0440\u0435\u0434\u0438\u0442\u043d \u2047 \u0435  \u2047 \u0430\u0440\u0430\u043d\u0442\u0438\u0438."
+        }
+      ]
+    },
+    {
+      "sample_id": "15999",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 4.649162292480469e-06,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "fi",
+        "length_chars": 2877
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Question: Mielest\u00e4ni sosiaalituella on varmistettava riitt\u00e4v\u00e4 ihmisarvoisen el\u00e4m\u00e4n takaava v\u00e4himm\u00e4istoimeentulo, joka ylitt\u00e4\u00e4 k\u00f6yhyysrajan ja joka riitt\u00e4\u00e4 ihmisen auttamiseen pois k\u00f6yhyydest\u00e4, eik\u00e4 sill\u00e4 saa pahentaa tuota k\u00f6yhyytt\u00e4 sen joustamattomuuden takia. Could you please translate this to English? Answer: I believe that social assistance must guarantee a sufficient minimum income to guarantee a humane life that surpasses the poverty line and is sufficient to help a person out of poverty, and must not further exacerbate that poverty due to its inflexibility. test: Se, ett\u00e4 mietinn\u00f6ss\u00e4 ehdotetaan joustavampaa l\u00e4hestymistapaa kuin komission kertomuksessa, johtuu siit\u00e4, ett\u00e4 komission kertomuksessa esitetyt ankarammat s\u00e4\u00e4nn\u00f6t ovat lis\u00e4rasite verrattuna ty\u00f6nantajien omiin toiveisiin. Muun muassa se, etteiv\u00e4t laittomat ty\u00f6l\u00e4iset voi laillistaa asemaansa, ja vakituisen ty\u00f6paikan vaatimus tapauksissa, joissa ajanjakso on riitt\u00e4v\u00e4n pitk\u00e4 ty\u00f6luvan saamiseen, muodostavat t\u00e4llaisia lis\u00e4rasitteita. English? translation: When the report proposes more flexibility compared with the Commission's report, it is because the rigid regulations contained in the latter, in particular the fact that it is impossible for illegal workers to legalise their situation, or the requirement for stable employment for a sufficiently long period to enable a work permit to be obtained, turn out to be an added burden compared with what the bosses themselves want. Haluaisin pys\u00e4hty\u00e4 hetkeksi er\u00e4\u00e4seen toiseen kohtaan, joka on l\u00e4hell\u00e4 syd\u00e4nt\u00e4ni, nimitt\u00e4in teknologian ja teollisuuden kilpailukyvyn v\u00e4liseen suhteeseen, josta olisi laadittava benchmarking -analyysi. In English? xxxxx I should like to dwell briefly on a second point which is of great concern to me, namely the relationship between technology and industrial competitiveness, to which it should somehow be possible to apply benchmarking. How is \"They want hard action on mismanagement and fraud, to know that their money is not being wasted.\" said in Finnish? He haluavat lujia toimia huonon hallinnon ja petosten karsimiseksi, he haluavat tiet\u00e4\u00e4, ett\u00e4 heid\u00e4n rahansa eiv\u00e4t mene hukkaan. Q: Translate \"With regard to the maximum working time at night, especially bearing in mind the situation of peripheral Member States such as Portugal, the solution adopted by the Council is more appropriate, which stipulates ten hours in every twenty-four hours.\" to Finnish? A: Neuvoston esitt\u00e4m\u00e4 y\u00f6ty\u00f6n enimm\u00e4iskestoa koskeva ratkaisu, kymmenen tuntia vuorokaudessa, on asianmukaisempi, ennen kaikkea, kun otetaan huomioon tilanne Portugalin kaltaisissa syrj\u00e4isiss\u00e4 j\u00e4senvaltioissa. Q: Translate \"A reduction in prices to world market levels for milk, beef and cereals has been proposed.\" to Finnish? A:"
+        },
+        {
+          "role": "gpt",
+          "content": "Siin\u00e4 ehdotetaan hintojen alentamista maailmanmarkkinoilla vallitsevaan hintatasoon n\u00e4hden maidon, naudanlihan ja viljan osalta."
+        }
+      ]
+    },
+    {
+      "sample_id": "18046",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00022035837173461914,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 418
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "question: Teacher asked me this: Solve 0 = -10*n + 43 - 93 for n. ++++++++++ answer: -5 Solve -31*z + 2577 = 3011 for z. Solve this plz. A: -14 QUESTION: Math problem: Solve -4690 = -346*l + 154 for l. ANS: 14 Q: What is the solution? Solve 0 = -v - 6 + 1 for v. A: -5 Write down the solution for this math problem: Solve 0 = -11*i + 8*i + 3 for i. answer: 1 QUESTION: Math problem: Solve -12 = -6*y - 36 for y. ANS:"
+        },
+        {
+          "role": "gpt",
+          "content": "-4"
+        }
+      ]
+    },
+    {
+      "sample_id": "24179",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.024686098098754883,
+        "custom_fasttext_core_fasttext_score": 0.0033368468284606934
+      },
+      "meta": {
+        "language": "de",
+        "length_chars": 1914
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "How is \"The sociological problem of globalisation and globalness consists in the fact that the hitherto nation-state-based societies are rocked in their foundations because of the removal of certain functional systems \u2013 like economy, science, or art \u2013 from the context of territorial fixation and social self-control while new means of re-stabilisation are not yet in the offing.\" said in German? Die soziologische Problematik von Globalisierung und Globalit\u00e4t liegt darin, dass die bislang nationalstaatlich verfassten Gesellschaften durch die Herausl\u00f6sung bestimmter Funk-tionssysteme \u2013 wie etwa  \u2047 konomie, Wissenschaft oder Kunst \u2013 aus dem Kontext territorialer Einbindung und gesellschaftlicher Selbststeuerung in ihren Fundamenten ersch\u00fcttert werden, w\u00e4hrend neue Formen der Restabilisierung noch nicht erkennbar sind. How is \"This is very important for stabilisation in the region.\" said in German? Dies ist f\u00fcr eine Stabilisierung in der Region eine sehr wichtige Frage. How is \"In the southeastern part of Africa, during the ongoing rain season, above-average precipitation led to widespread flooding along rivers in Angola, Mozambique, Namibia, Zambia, Burundi und Tanzania.\" said in German? \u00dcberdurchschnittlich hohe Niederschlagsmengen w\u00e4hrend der aktuellen Regensaison f\u00fchrten im S\u00fcden und Osten Afrikas in den Staaten Angola, Mosambik, Namibia, Sambia, Burundi und Tansania zu ausgedehnten \u00dcberschwemmungen entlang der Hochwasser f\u00fchrenden Fl\u00fcsse. How is \"The next item is the report (A5-0240/2003) by Mr Mulder, on behalf of the Committee on Budgets, on the 2004 budget in view of the conciliation procedure before the Council's first reading [2003/2027(BUD)].\" said in German?"
+        },
+        {
+          "role": "gpt",
+          "content": "Nach der Tagesordnung folgt der Bericht (A5-0240/2003) von Herrn Mulder im Namen des Haushaltsausschusses \u00fcber den Haushaltsplan 2004 mit Blick auf das Konzertierungsverfahren vor der ersten Lesung im Rat (2003/2027(BUD))."
+        }
+      ]
+    },
+    {
+      "sample_id": "34551",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00039321184158325195,
+        "custom_fasttext_core_fasttext_score": 0.00030624866485595703
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 841
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Generate a short summary: the security council voted unanimously friday to extend the u.n. peacekeeping mission in liberia , where a fragile cease-fire has held for more than two weeks . Answer: u.n. peacekeeping mission in liberia extended three months Generate a short summary: cyprus president demetris christofias expressed his concern on monday over the forthcoming elections in the turkish cypriot north , fearing a possible win by right-wing parties would deal a blow to the ongoing reunification negotiations . Answer: cyprus president concerned over elections in breakaway north Generate a short summary: saudi arabia has released six people who turned themselves in under a one-month royal amnesty for wanted militants , the official spa news agency reported thursday . Answer:"
+        },
+        {
+          "role": "gpt",
+          "content": "saudi releases six militants who took up amnesty offer"
+        }
+      ]
+    },
+    {
+      "sample_id": "36135",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 9.369850158691406e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "de",
+        "length_chars": 2020
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "input question: Write a sentence not in English. output answer: Folglich werden die Dienststellen der Kommission nicht automatisch \u00fcber alle ausgew\u00e4hlten Projekte informiert. Q: Translate \"It will also ensure new and higher safety standards for the protection of the environment and human health, it is based on a broadened risk assessment approach and introduces new concepts of traceability and monitoring which might help to identify and remedy adverse effects of GMOs at an earlier stage.\" to German? Yes: Die Richtlinie wird au\u00dferdem neue und h\u00f6here Sicherheitsstandards f\u00fcr den Schutz der Umwelt und der menschlichen Gesundheit sicherstellen, sie basiert auf einem erweiterten Ansatz zur Risikobewertung und enth\u00e4lt neue Konzepte der R\u00fcckverfolgbarkeit und der \u00dcberwachung, die dazu beitragen werden, dass nachteilige Auswirkungen fr\u00fcher erkannt und Gegenma\u00dfnahmen schneller eingeleitet werden k\u00f6nnen. [Q]: Bei einem Formatwechsel verbleibt der Einschub in der Maschine und es werden nur die eigentlichen Formatteile, der Gummituchzylinder und der Plattenzylinder gewechselt. Translate this to English? [A]: When the product size is changed over, the cassette stays in the machine and only the actual parts affecting size are changed, namely the blanket cylinder and the plate cylinder. Question: Und auch ein Zusammenlesen der so unterschiedlichen F\u00fcgung des Protagonisten in die Narration von Original und Verfilmung hilft uns hier kaum weiter. Could you please translate this to English? Answer: Even reading the very different fortunes of the protagonists in the narration from the original and from the film together does not really help us here. test: Die Krise bedarf ehrgeizigerer und weitsichtigerer Politiken, als die, die Sie im Sinn haben. English? translation: The crisis is calling for much bolder and more far-sighted policies than you have in mind. input question: Write a sentence not in English. output answer:"
+        },
+        {
+          "role": "gpt",
+          "content": "Nun sollten auch Menschen mit wenig Modeverstand den Namen kennen und zuordnen k\u00f6nnen."
+        }
+      ]
+    },
+    {
+      "sample_id": "14898",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0030368566513061523,
+        "custom_fasttext_core_fasttext_score": 0.004861354827880859
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 6419
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Input: First Casualties of a Changing Space Program at NASA In the political battle over the nation\u2019s space program, the first casualties are people like Donny Smith, an engineer who received his layoff notice Monday. \u201cI\u2019ve been preparing, trying to find something else to move to,\u201d said Mr. Smith, who works for Bastion Technologies, one of the companies NASA has hired to help design rockets to return astronauts to the moon as part of its Constellation program. Workers at Bastion and elsewhere are caught in a growing conflict between Congress, which has banned NASA from canceling any part of Constellation, and agency leaders who have directed program managers to scale back their work while preserving the parts that would fit into the new space policy proposed by President Obama. The administration wants to turn to commercial companies for taking future astronauts to orbit while taking a hiatus from any ambitious missions to send astronauts beyond low-Earth orbit. Yet Congress has not agreed to the scuttling of Constellation and added a clause in this year\u2019s federal budget that prohibited NASA from canceling the program or starting a new one without Congressional assent. The skirmishing continued in earnest this week. Staff members on the House Committee on Science and Technology are reviewing documents that NASA sent over Friday evening to comply with the committee\u2019s demand for information used in formulating the president\u2019s proposal. In addition, on Tuesday, 62 House members signed a letter sent to President Obama \u201cto express concern\u201d over the direction of NASA. \u201cIt is in the nation\u2019s best interest to leverage the investments made in Constellation over the last five years, into a beyond low-Earth orbit exploration program, today,\u201d said the letter writers, which included representatives of both political parties from states far beyond Texas, Alabama and Florida, which are home to the major NASA centers. The basis for the latest Constellation upheaval is a clause in the contracts of Lockheed Martin, Alliant Techsystems Inc. and Pratt & Whitney Rocketdyne, which states that the companies are responsible for setting aside contract money to pay for termination costs if the Constellation program were canceled. In response to letters from NASA this year, Lockheed Martin and Alliant, more commonly known as ATK, said that for decades the space agency paid for termination costs like severance pay for workers and that the companies had not reserved money to cover that. Lockheed Martin has estimated its cancellation costs at $350 million, ATK at $500 million. Two contracts with Boeing, another of the companies working on Constellation, were modified in late January so that NASA, not Boeing, set aside $81 million to pay for termination costs. Those changes were made less than two weeks before the administration announced its desire to cancel Constellation. In a letter this month to leaders of key Congressional committees, Maj. Gen. Charles F. Bolden Jr., the NASA administrator, cited the Anti-Deficiency Act \u2014 a law that prohibits federal agencies from spending more money than has been allocated by Congress \u2014 in announcing that the agency was scaling back Constellation to cover termination costs. Lockheed Martin, the prime contractor for the Orion crew capsule that Mr. Obama has proposed turning into a lifeboat for the International Space Station, threatened to shut down the program if it had to set aside the termination costs. NASA has now sped up payment of $80 million to the company and then added $83 million to the contract to help Lockheed Martin manage the termination costs. \u201cWe don\u2019t want these contractors to go out of business if we can,\u201d said Andrew Hunter, a NASA budget official. \u201cThey were going to shut down work on the 27th. We\u2019re keeping them alive.\u201d ATK is still holding to the position that NASA is responsible for termination costs, and it has not aside money or prepared layoffs. As planned, ATK is receiving $160 million for the rest of the fiscal year, which ends Sept. 30. Despite the infusion of money, Lockheed M"
+        }
+      ]
+    },
+    {
+      "sample_id": "35467",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00017637014389038086,
+        "custom_fasttext_core_fasttext_score": 1.4901161193847656e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1563
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "How is \"This 4-star hotel has 232 large suites, ranging in size from one to 3-bedroom units.\" said in Russian?  \u2047 \u0441\u0435  \u2047 \u0440\u043e\u0441\u0442\u043e\u0440\u043d \u2047 \u0435 \u0430 \u2047 \u0430\u0440\u0442\u0430\u043c\u0435\u043d\u0442 \u2047  \u0438\u043c\u0435 \u2047 \u0442 \u043e\u0442\u0434\u0435\u043b \u2047 \u043d\u0443 \u2047   \u2047 \u043e\u0441\u0442\u0438\u043d\u0443 \u2047 ,  \u2047 \u043e\u043b\u043d\u043e\u0441\u0442 \u2047  \u043e \u2047 \u043e\u0440\u0443\u0434\u043e\u0432\u0430\u043d\u043d\u0443 \u2047  \u043a\u0443 \u2047 \u043d \u2047  \u0438 \u0440\u043e\u0441\u043a\u043e \u2047 \u043d\u0443 \u2047  \u0432\u0430\u043d\u043d\u0443 \u2047  \u043a\u043e\u043c\u043d\u0430\u0442\u0443. Q: Translate \"site administration, graphic design, legal analysis of software licenses, writing documentation, and, of course, maintaining software packages.\" to Russian? A: \u0441\u0430 \u2047 \u0442\u043e\u0432, \u0434\u0438 \u2047 \u0430 \u2047 \u043d\u043e\u043c  \u2047 \u0440\u0430 \u2047 \u0438\u043a\u0438, \u0430\u043d\u0430\u043b\u0438 \u2047  \u043b\u0438 \u2047 \u0435\u043d \u2047 \u0438 \u2047  \u043d\u0430  \u2047 , \u043d\u0430 \u2047 \u0438\u0441\u0430\u043d\u0438\u0435\u043c \u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u0430 \u2047 \u0438\u0438 \u0438, \u043a\u043e\u043d\u0435 \u2047 \u043d\u043e, \u0441\u043e \u2047 \u0440\u043e\u0432\u043e \u2047 \u0434\u0435\u043d\u0438\u0435\u043c  \u2047 \u0430\u043a\u0435\u0442\u043e\u0432. input question: Write a sentence not in English. output answer:  \u2047 \u0440\u043e\u0438 \u2047 \u0432\u0435\u0434\u0435\u043d\u0430  \u2047 \u0430\u0441\u0442\u0438 \u2047 \u043d\u0430 \u2047  \u0440\u0435\u043a\u043e\u043d\u0441\u0442\u0440\u0443\u043a \u2047 \u0438 \u2047  \u043e\u0434\u043d\u043e \u2047  \u0442\u0435 \u2047 \u043d\u043e\u043b\u043e \u2047 \u0438 \u2047 \u0435\u0441\u043a\u043e \u2047  \u043b\u0438\u043d\u0438\u0438  \u2047 \u0435 \u2047 \u0430 \u043a\u043e\u0440\u043c\u043e\u0432\u043e \u2047 \u043e  \u2047 \u0440\u0435 \u2047 \u0438 \u2047 \u0438\u0442\u0430\u0442\u0430, \u0443\u0441\u0442\u0430\u043d\u043e\u0432\u043a\u0438 \u0438\u043d \u2047 \u0438 \u2047 \u0438\u0442\u043e\u0440\u043e\u0432 \u043a\u043e\u0440\u0440\u043e \u2047 \u0438\u0438, \u0441\u043e \u2047 \u0440\u0430\u043d\u0430 \u043e \u2047 \u0442\u043d\u043e- \u2047 \u0440\u043e\u043c \u2047 \u043b\u0435\u043d\u043d\u0430 \u2047  \u0443\u0441\u0442\u0430\u043d\u043e\u0432\u043a\u0430. Q: Translate \"\"In B80, we fill the hexagon with one more atom, making triangles.\"\" to Russian? Yes: \" \u2047   \u2047 80 \u043c \u2047  \u0434\u043e \u2047 \u043e\u043b\u043d\u0438\u043b\u0438  \u2047 \u0435\u0441\u0442\u0438\u0443 \u2047 \u043e\u043b \u2047 \u043d\u0438\u043a\u0438 \u0435 \u2047 \u0435 \u043e\u0434\u043d\u0438\u043c \u0430\u0442\u043e\u043c\u043e\u043c,  \u2047 \u043e\u043b\u0443 \u2047 \u0438\u0432 \u0442\u0440\u0435\u0443 \u2047 \u043e\u043b \u2047 \u043d\u0438\u043a\u0438\". [Q]:  \u2047 \u0435 \u2047 \u0430\u0441 \u043e\u043d  \u2047 \u0438\u0432\u0435\u0442 \u0432\u043c\u0435\u0441\u0442\u0435 \u0441 \u043e\u0442 \u2047 \u043e\u043c. Translate this to English? [A]: He lives with his father. How is \"Lately there is witnessed a trend for exclusive and unique stairs; frequently they are of irregular shape and non-standard solutions are applied.\" said in Russian?"
+        },
+        {
+          "role": "gpt",
+          "content": "\u2047   \u2047 \u043e\u0441\u043b\u0435\u0434\u043d\u0435\u0435 \u0432\u0440\u0435\u043c \u2047  \u0432 \u043c\u043e\u0434\u0443 \u0432\u043e \u2047 \u043b\u043e \u0441\u043e \u2047 \u0434\u0430\u043d\u043d \u2047 \u0435  \u2047 \u043e \u0441\u0442\u0440\u043e \u2047 \u043e \u0438\u043d\u0434\u0438\u0432\u0438\u0434\u0443\u0430\u043b \u2047 \u043d \u2047 \u043c  \u2047 \u0440\u043e\u0435\u043a\u0442\u0430\u043c \u043b\u0435\u0441\u0442\u043d\u0438 \u2047 , \u043a\u043e\u0442\u043e\u0440 \u2047 \u0435 \u043d\u0430 \u0432\u0438\u0434 \u043d\u0435 \u2047 \u043e\u0432\u0442\u043e\u0440\u0438\u043c \u2047 ;  \u2047 \u0430\u0441\u0442\u043e \u0438\u0441 \u2047 \u043e\u043b \u2047 \u0443 \u2047 \u0442\u0441 \u2047  \u043d\u0435\u0440\u0435 \u2047 \u0443\u043b \u2047 \u0440\u043d \u2047 \u0435  \u2047 \u043e\u0440\u043c \u2047  \u0438 \u0440\u0430 \u2047 \u043d \u2047 \u0435 \u043d\u0435\u0441\u0442\u0430\u043d\u0434\u0430\u0440\u0442\u043d \u2047 \u0435 \u0440\u0435 \u2047 \u0435\u043d\u0438 \u2047 ."
+        }
+      ]
+    },
+    {
+      "sample_id": "17721",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.09268873929977417,
+        "custom_fasttext_core_fasttext_score": 0.007117629051208496
+      },
+      "meta": {
+        "language": "de",
+        "length_chars": 2286
+      },
+      "assets": [],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Q: Translate \"In my view, people in the developed countries 'discovered' the Roma not necessarily because they recognised the bad conditions in which Roma were living in their countries of origin, but because they were bothered by the presence of Roma in the streets and on the margins of cities.\" to German? A: Aus meiner Sicht haben die Menschen in den Industriel\u00e4ndern die Roma nicht deswegen \"entdeckt\", weil sie die schlechten Bedingungen erkannten, in denen die Roma in ihren Herkunftsl\u00e4ndern lebten, sondern weil sie die Anwesenheit der Roma auf den Stra\u00dfen und an den R\u00e4ndern ihrer St\u00e4dte st\u00f6rte. input question: Write a sentence not in English. output answer: Ebenso m\u00f6chte ich die Gelegenheit nutzen und mich bei Ihnen, Herr Pr\u00e4sident, von Herzen f\u00fcr die Zeit und Energie bedanken, die sie aufgebracht haben, um ein positives Ergebnis des Referendums in meinem Wahlbezirk in Nordirland zu erzielen. Q: Translate \"Obviously, the sacred right to asylum must not, under any circumstances, be undermined by the measures needed to combat international crime and terrorism.\" to German? Yes: Es versteht sich von selbst, dass das heilige Recht auf Asyl keinesfalls von den notwendigen Ma\u00dfnahmen zur Bek\u00e4mpfung des internationalen Verbrechens und des Terrorismus unterh\u00f6hlt werden darf. [Q]: Bleiben Sie w\u00e4hrend der ganzen Fahrt in halb liegender Position, mit dem R\u00fccken am Schlitten, die Knie seitlich nach aussen orientiert. Translate this to English? [A]: ALWAYS remain in a semi-lying down position, leaning firmly your back against the back of the seat, pushing your knees towards the outside. Question: Gaspard Kanyarukiga wurde 1945 in der ruandischen Gemeinde Kivumu, Kibuye Bezirk, geboren. Could you please translate this to English? Answer: Gaspard Kanyarukiga was born in 1945 in the commune of Kivumu, Kibuye prefecture, Rwanda. Question: Es ist zweifellos so, da\u00df sich dieser Vorschlag auf die Besch\u00e4ftigungssituation negativ auswirken wird, insbesondere in bestimmten L\u00e4ndern, n\u00e4mlich in solchen, die am weitesten vom Zentrum Europas entfernt liegen. Could you please translate this to English? Answer:"
+        },
+        {
+          "role": "gpt",
+          "content": "It is undoubtedly the case that this proposal will have negative consequences for employment, particularly in those countries furthest away from the centre of Europe."
+        }
+      ]
+    }
+  ]
+}

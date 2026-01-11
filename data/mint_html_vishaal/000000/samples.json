@@ -1,0 +1,410 @@
+{
+  "tar": "000000.tar",
+  "samples": [
+    {
+      "sample_id": "017450281",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 723
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "017450281_0.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "We do assignments, lab reports, thesis work, question paper solving o [Chemistry, biology, physics, Acounting, All management subjects, Economics, Finance,Statistics and Mathematics]\nWe have qualified teachers who can help you out in your studies.\nWe can also provide you online lectures, recorded video contents by experience teachers in [Urdu and English only]\nYour assignments and or other related work will be submitted on time.\nIf you have problem in solving question paper we will help you out of that preciesly.\n\nWe will also be available afterwards if you want to make changes in already done work\n\nNo experience mentioned.\n\nRs8,000\u201312,000/hour (US$52.34\u201378.51/hour)\n\nCharges may vary according to your work."
+        }
+      ]
+    },
+    {
+      "sample_id": "014890258",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 3.0875205993652344e-05,
+        "custom_fasttext_core_fasttext_score": 5.364418029785156e-06
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 685
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "text",
+          "content": "We will not sell your data for others to market to you, and will use and protect your data in accordance with our Privacy Policy."
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "Case Study For Individual Giving Managers and Digital Fundraisers\nCase Study: \"How To Maximise End of Year Individual Giving with Facebook Ads\""
+        },
+        {
+          "index": 2,
+          "type": "image",
+          "content": "014890258_2.jpg"
+        },
+        {
+          "index": 3,
+          "type": "text",
+          "content": "FREE Case Study Reveals:\n\nHow our clients get a 5:1 Return on their Facebook Ad spend at the most competitive time of year\n\nWhy you need change the way you think about your Ad Creative\n\nThe secret weapon - our Rapid Scaling Matrix - that will get you serious scale for your end of year campaigns\nGet Your Case Study Now\nWe help amazing non profits scale their Facebook Ads\nand we want to help you too..."
+        },
+        {
+          "index": 4,
+          "type": "image",
+          "content": "014890258_4.jpg"
+        }
+      ]
+    },
+    {
+      "sample_id": "000170282",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0009235739707946777,
+        "custom_fasttext_core_fasttext_score": 0.0011370182037353516
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 717
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "text",
+          "content": "Introducing the newest member of the PMFA family.....Mei Onsamlee!\nMei comes from our extended family in Thailand, where he was the former Senior PR Coordinator at SRETSIS! We are so excited to have him on the team!"
+        },
+        {
+          "index": 1,
+          "type": "image",
+          "content": "000170282_1.jpg"
+        },
+        {
+          "index": 2,
+          "type": "text",
+          "content": "1. What is your favourite word/phrase?\n\n2. What is your least favourite word?\n3. What turns you on?\n4. What turns you off?\n5. What sound or noise do you love?\nPoker Machine\n6. What sound or noise do you hate?\nA dripping tap\n7. What is your favourite curse word?\n8. What profession other than your own would you like to attempt?\nA back up dancer\n9. What profession would you not like to do?\nA butcher\n10. If Heaven exists, what would you like to hear God say when you arrive at the Pearly Gates?"
+        }
+      ]
+    },
+    {
+      "sample_id": "005670655",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 6.937980651855469e-05,
+        "custom_fasttext_core_fasttext_score": 0.0001512765884399414
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1270
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "005670655_0.jpg"
+        },
+        {
+          "index": 1,
+          "type": "image",
+          "content": "005670655_1.jpg"
+        },
+        {
+          "index": 2,
+          "type": "image",
+          "content": "005670655_2.jpg"
+        },
+        {
+          "index": 3,
+          "type": "text",
+          "content": "Jeff Perkins\n\nWhen you look good, you feel good\n\nThe first year of the Chicago Cuttin' Crew was a huge success. Actions have always carried more weight than words and I've never seen anyone define a team better than this 2008 Crew. Nothing tops a genuine feeling of success to set up your teammate for victory. This race team was our baby and, through insane commitment, she grew legs. I like to think we've all grown a lot together too. I know I have.There were goals I made back in '07 that never came to fruition. After our inaugural '08 season, however, I saw all these hopes come together around me. Everywhere I go, people who live by their bikes and wouldn't regularly consider racing ask me about how to check it out. Many races we attend, people have come to recognize, know and some even respect the passion messengers have for cycling. Chicago has again become a higher profile city of prominence in the messenger and urban cycling culture while not compromising any sincerity. While none of these things were solo accomplishments, I certainly love to be in the midst of it all.It\u2019s been a long season but it\u2019s a great one. I definitely love this gig and love this Crew. What else is there to say? Hopefully we\u2019ll keep this bus rollin\u2019..."
+        }
+      ]
+    },
+    {
+      "sample_id": "022720639",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 1.0848045349121094e-05,
+        "custom_fasttext_core_fasttext_score": 2.181529998779297e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 545
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "text",
+          "content": "I miss Adobong galunggong, a popular and favorite Filipino dish. It's fish braised in soy sauce, vinegar, ginger and garlic. It\u2019s something we used to have weekly. Both words are iconic in the Philippines \u2013 adobo & galunggong ...\n\nThe closest fish I can get here in Madrid for this recipe is the caballa or the Atlantic Mackerel. Well, at least it is a mackerel.\n\nWatch and cook-along with the video recipe."
+        },
+        {
+          "index": 1,
+          "type": "image",
+          "content": "022720639_1.jpg"
+        },
+        {
+          "index": 2,
+          "type": "text",
+          "content": "Garnish with pimientos del piquillo & drizzle with extra-virgin olive oli. As always served with steamed rice. Goes well with beer."
+        }
+      ]
+    },
+    {
+      "sample_id": "011320230",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 4.172325134277344e-05,
+        "custom_fasttext_core_fasttext_score": 0.0001792311668395996
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 13160
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "text",
+          "content": "Both lines working....\n\nWe drove 200 miles for a 45 minute visit! Everything went as well as planned. We arrived about 7 a.m., was taken immediately back to a room, vascular access came right away, meds delivered from pharmacy, the clot was dissolved and on our way back home. I was down for my nap by 11:00 a.m! Thank you for prayers. Both of her lumens are now working. It could happen again but we are hoping not soon. I am going to find out if our local hospital can do this quick procedure her if it happens again. Whatever it is called we aren't allowed to do in the home with our nurses but it isn't that hard. Annabel is doing fine and happy to be home.\nPosted by Cathy at 2:38 PM 5 comments: Links to this post"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "April Fools... NOT!!!\n\nAs our sweet nurse Rebekah called me this afternoon around 4:30 or so to report that we needed to bring Annabel to the hospital. My husband and I decided to drive to the beach and discuss the possibility of building our beach house back since the hurricane washed it away. So when she explained that she couldn't draw back blood or flush her central line with saline, my very first thought was panic! In a flash a thought went through my mind that it was a brand new line just placed Wednesday night late and we had just arrived home last night, so of course I thought no way, this is April Fools Day!\nBut I could tell from Rebekah's voice that it wasn't a joke, she was serious. She had already called the nurse at the company who supplies our TPN/Lipids to inquire.\nWhen this sunk in, I realized that our local hospital doesn't handle central lines, only Picc lines. So I called Vascular Access at Texas Children's and they called our nurse, Rebekah to walk her through a few things to try to get it flowing again. It didn't work with the measure that could be done in the home. If we drove to Houston due to the hospital being so crowded we would probably be sitting there until tomorrow morning, I was told. So she told us to leave our home at 5 a.m. and arrive around 7 a.m. and Vascular Access should be paged to see us in the Emergency Room. As I sit here, hours later I still cannot believe our struggles with the central lines that are placed into Annabel's body. She has had 3 serious line infections, one line the catheter was flipping up in her vein near her neck, another line that was only in about 5 days, would flush but not draw blood, was found to be pulling back on tissue and had to be removed. So now the 6th one has been in place for not quite 24 hours and already is giving us trouble. Oh how I am praying they can do some sort of power flush and free up this line. If this wasn't such a serious matter, I would truly think someone is testing me to see just how much I can handle.\nAnother issue we noticed tonight is that she is running a low grade temperature of 100.1. Of course this isn't much at all, but since the day after they pulled Annabel's infected line her temperature has been anywhere from 95.1 to 97.8. Most of the nurses commented \"is this her normal temperature?\" I am not going to get all caught up in worry over this, but with Annabel it can always mean the beginning of something. Prayers appreciated and Good Night....\nPosted by Cathy at 9:37 PM 8 comments: Links to this post"
+        },
+        {
+          "index": 2,
+          "type": "text",
+          "content": "Labels: Double lumen central line occluded\n\nThe plan is...\n\nto discharge today. I am so excited and I didn't even ask and or beg. They came in and said they were getting all the paperwork in order, labs drawn to make up the TPN/lipids, and get the IV antibiotics ordered. Even though this infection brought us by way of three different hospitals. I can say that each stay was welcoming, peaceful and with good communication each time. Many people have emailed or forwarded me the link of the Serratia bacteria/TPN Feeding Bags. Thank you for the information. They feel that Annabel just has so much overgrowth of bacteria/fungus growing from so many antibiotics due to continuous UTI's.\nI continue to be amazed at how many people remember Annabel. St. Elizabeth (our home hospital) still continues to welcome us and make us so comf..."
+        },
+        {
+          "index": 3,
+          "type": "image",
+          "content": "011320230_3.jpg"
+        },
+        {
+          "index": 7,
+          "type": "image",
+          "content": "011320230_7.jpg"
+        },
+        {
+          "index": 10,
+          "type": "image",
+          "content": "011320230_10.jpg"
+        },
+        {
+          "index": 11,
+          "type": "image",
+          "content": "011320230_11.jpg"
+        },
+        {
+          "index": 14,
+          "type": "image",
+          "content": "011320230_14.jpg"
+        },
+        {
+          "index": 16,
+          "type": "image",
+          "content": "011320230_16.jpg"
+        },
+        {
+          "index": 18,
+          "type": "image",
+          "content": "011320230_18.jpg"
+        },
+        {
+          "index": 20,
+          "type": "image",
+          "content": "011320230_20.jpg"
+        }
+      ]
+    },
+    {
+      "sample_id": "006390478",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0002415776252746582,
+        "custom_fasttext_core_fasttext_score": 0.00044977664947509766
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 79800
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "text",
+          "content": "\"Back in Paris, friends asked if I'd met someone new and assumed I must have fallen in love.\"\n\n\"But the reason I was so radiant was that I'd decided to be celibate.\"\n\nDoes celibacy make you \"radiant\" because you decided to undertake it? Will radiance not ensue if celibacy simply befalls you?\n\nWas she really \"radiant\"?\n\n\"Radiant\" is a funny word, lobbed automatically at brides, and therefore suspicion-provoking when aimed at the celibate woman.\n\n\"Radiant\" means \u2014 according to the unlinkable OED \u2014 \"Sending out rays of light; shining brightly\" or \"Of the eyes, a look, etc.: bright or beaming (as with joy or love). Of a person, esp. a young woman or bride: giving off an aura of joyfulness or health; glowingly happy.\" Amongst the OED quotes is one from a book that we once reveled in here at the Althouse blog, \"The Great Gatsby\":\n\n1925\u00a0\u00a0 F. S. Fitzgerald Great Gatsby vi. 132\u00a0\u00a0 Perhaps some unbelievable guest would arrive, a person infinitely rare and to be marvelled at, some authentically radiant young girl.\n\nAuthentically. Oh! There's that adverb. Celibate sounds so pure. But authentically? Who on earth knows when she has achieved authenticity... especially in the radiancy department. Those auras must emanate from real joy.\nPosted by Ann Althouse at 9:07 PM 12 comments"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "Tags: celibacy, language, OED, reference to the Gatsby project\n\nAt the Tragicomic Caf\u00e9..."
+        },
+        {
+          "index": 2,
+          "type": "text",
+          "content": "... you can strut and fret your hour upon the stage.\nPosted by Ann Althouse at 7:53 PM 7 comments"
+        },
+        {
+          "index": 3,
+          "type": "text",
+          "content": "Tags: photography, theater\n\nSang Bob Dylan in \"All Along the Watchtower,\" which I'm quoting because today's theme on the blog is tragedy and comedy and because I'm reading this NYT piece by Bill Wyman (not that Bill Wyman) about how it's conceivable \u2014 not that conceivable \u2014 that Bob Dylan could win the Nobel Prize for Literature.\n\nMr. Dylan\u2019s work remains utterly lacking in conventionality, moral sleight of hand, pop pabulum or sops to his audience. His lyricism is exquisite; his concerns and subjects are demonstrably timeless; and few poets of any era have seen their work bear more influence.\n\nJust this morning \u2014 a propos of what I won't say \u2014 we were talking about examples of individuals who gain an audience and then see their self-expression reflected in how that audience understands them, and they reject their own expression because they don't like how it looks. Who has done that? I thought first of Dave Chappelle, and Meade thought of the Little Green Footballs blogger Charles Johnson. I came up with another name that doesn't really fit the category \u2014 Saint Paul \u2014 and Meade said Bob Dylan.\n\nPosted by Ann Althouse at 7:29 PM 22 comments"
+        },
+        {
+          "index": 4,
+          "type": "text",
+          "content": "Tags: art, Charles Johnson, comedy, Dylan, Dylan's \"Chronicles\", music, Nobel Prize, Princeton\n\nGoogling in the theater.\n\nRemember when Pee Wee Herman got arrested for masturbating in a movie theater? That was long ago. It must have been before home video, because why go to a theater to masturbate? Exposure? The thrill of potential discovery? A need for just the right degree of intimacy with others? Because once pornography is subject only to boring disapproval from bland people, one must look for another way to feel that you're doing something titillatingly wrong?\n\nBut today, the transgression is Googling in the theater. Googling, long ago, could have been a slang term for masturbating. (Are you googling again?!) But those days are past. Googling is research, and research in the theater is a subversive activity.\n\nFrom Professor Meltsner's essay about the play \"Arguendo,\" discussed in the previous post:\n\n[The play] is replete with jargon and enough insider's free expression law that even many lawyers in the audience were grabbing smart phones to do some instant Googling.\n\nPosted by Ann Althouse at 11:41 AM 11 comments"
+        },
+        {
+          "index": 5,
+          "type": "text",
+          "content": "Tags: butterflies, Emily Bazelon, etiquette, free speech, Google, iPhone, law, masturbation, Pee Wee Herman, philosophy, pornography, Shakespeare, slang, Supreme Court, theater\n\n\"Arguendo\" \u2014 a play with the text lifted from a Supreme Court oral argument about free speech and nude dancing.\n\nAt the Public Theater until the end of ..."
+        },
+        {
+          "index": 86,
+          "type": "image",
+          "content": "006390478_86.jpg"
+        }
+      ]
+    },
+    {
+      "sample_id": "022960229",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 185
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "022960229_0.jpg"
+        },
+        {
+          "index": 1,
+          "type": "image",
+          "content": "022960229_1.jpg"
+        },
+        {
+          "index": 2,
+          "type": "image",
+          "content": "022960229_2.jpg"
+        },
+        {
+          "index": 3,
+          "type": "image",
+          "content": "022960229_3.jpg"
+        },
+        {
+          "index": 4,
+          "type": "image",
+          "content": "022960229_4.jpg"
+        },
+        {
+          "index": 5,
+          "type": "image",
+          "content": "022960229_5.jpg"
+        },
+        {
+          "index": 6,
+          "type": "image",
+          "content": "022960229_6.jpg"
+        },
+        {
+          "index": 10,
+          "type": "image",
+          "content": "022960229_10.jpg"
+        },
+        {
+          "index": 11,
+          "type": "text",
+          "content": "About Ripe or Raw: Van Vliet Flower Group Looking at the ripeness of flowers from various perspectives"
+        }
+      ]
+    },
+    {
+      "sample_id": "002620353",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00016731023788452148,
+        "custom_fasttext_core_fasttext_score": 5.459785461425781e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 6096
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "002620353_0.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "by Femke Colborne April 4th, 2018\n\nBaroque music accompanied by a whisk, a spatula, and a kitchen sponge: it certainly has the potential to be, if not downright laughable, then at least horribly pretentious. But when Johannes Fischer performed his Music for electrified table and strings \u2013 a dining experience with Telemann in Berlin this month, it was somehow neither of those things.\n\nAs he scraped the sponge across the table and twanged the spatula, I found myself pondering the nature of sound and music, wondering whether there really was such a difference between a bow scraping across a taut string on a box of wood and a whisk being rubbed in circles on a kitchen table. It was certainly a literal interpretation of \u2018Tafelmusik\u2019, the work that inspired it (which translates as \u2018table music\u2019) \u2013 and in any case, at the time it was written, it would probably have been performed to a backdrop of festivities that might well have involved the sound of kitchen implements.\n\nFischer\u2019s performance was given as part of a concert in the Neue Meister series, run by record label Berlin Classics. Founded in January 2016, this series is a chance for the label\u2019s artists to perform live, accompanied by the Deutsches Kammerorchester Berlin. Neue Meister aims to play with traditional definitions of classical music, presenting it alongside experimental art, electronica, jazz, pop and other genres.\n\nThe concerts have so far taken place in the DRIVE: Volkswagen Group Forum, a bright and airy space in Berlin\u2019s upmarket Mitte district that usually functions as a car showroom, but is transformed by night into an ad-hoc concert venue. The d\u00e9cor is mainly white, complemented by glass and sliver \u2013 a refreshing antidote to the sometimes dark and dingy venues where contemporary classical music is often performed. There\u2019s a temporary stage, some seating at the front and, for those who don\u2019t get there early enough to grab a seat, a few high tables to stand around at the back. A pop-up bar is open throughout the performance, meaning you\u2019re free to wander off and get a glass of wine if some artist or other isn\u2019t floating your boat."
+        },
+        {
+          "index": 3,
+          "type": "text",
+          "content": "The evening began with a performance from German-Ukrainian pianist Marina Baranova, who brought us her own esoteric take on Debussy. In a year that marks the 100th anniversary of the composer\u2019s death, Baranova has taken some of his best-known solo piano works and created her own versions of them, with a focus on what she describes as the \u201cdarker\u201d side of his personality. Some remain solo piano works, albeit repurposed; others are accompanied by sound effects and vocal commentary. The result is a collection of pieces that echo Debussy, rather than directly paying tribute to him.\n\nNext up was music by Los Angeles-based French electro-acoustic composer Daniel Wohl. Ambient sounds ebbed and flowed across the stage as the live instrumentalists played along with recorded electronic material, creating a mesmerising wall of sound \u2013 this was minimalism, but with a modern twist. We were then treated to a conceptual work by German composer Fabian Russ, whose field of work is apparently known as \u201corchestronics\u201d. Using sampling as a base, Russ gradually adds layers of electronic sound and live instruments. The work performed here was based on a written description of a forest scene, with the sounds from the stage intended to represent the rustling of the trees and various animals scampering back and forth in the undergrowth.\n\nAt this point, it seems appropriate to mention that the entire concert was accompanied by live video art, projected onto the back wall behind the stage. Israeli-born, Berlin-based artist Safi Etiel combined pre-recorded images inspired by nature (water, fire, forests) with live footage of the artists as they were actually playing: a cellist\u2019s bow arm here, a violinist\u2019s focused expression there. This accompaniment truly enhanced the music and added an extra dimension to the experience.\n\nThe second half began with what was, for many of the audience members, the main event \u2013 pianist Olga Scheps, whose pianistic rendition..."
+        }
+      ]
+    },
+    {
+      "sample_id": "001280566",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0003057718276977539,
+        "custom_fasttext_core_fasttext_score": 0.00048613548278808594
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 7146
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "001280566_0.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "Today I shall be writing about travel. Or to be more specific, what a typical travel day looks like for us.\n\nWe usually depart on a Thursday when we have a Saturday game. Typically there will be a practice before we leave for the airport, and the practice will end about an hour (sometimes less) before we have to leave the gym and go to the airport.\n\nAfter practice there is a flurry of activity. Everybody needs to shower, finish packing, get something to eat from Jimmy\u2019s, run back to their rooms if they forgot something, it\u2019s a nightmare.\n\nAnyway, we all have to wear the same outfit while we are traveling, the travel sweats, Stanford issued work-out shoes, and skins. Skins are a really tight pair of leggings that are made out of some sort of special fabric, their basic function is to keep our legs from being affected by jet lag, but man are they annoying to put on.\n\nSo we finish packing, grab a sandwich and a smoothie to go from Jimmy\u2019s and we load all of our stuff into the bus. Each person generally takes a suitcase, a duffel bag (we have to take all of our game stuff carry on just in case we get separated from our luggage), and a backpack filled with homework.\n\nThe Freshman get to help carry all the managerial equipment; like the video screen and projector, and any equipment that we will need for shootarounds and the like.\n\nSo we get all of our stuff onto the bus, triple check that we have everything and we are ready to go. Eileen goes through the bus, and we show her our ID\u2019s before she gives us our meal money.\n\nI won\u2019t say who, but I heard that one time an unspecified member of the coaching staff (Tara) forgot her ID when the team was taking a trip and almost missed the flight. This is strictly rumor, of course.\n\nThe players and coaches all have what they need, we check everything for a fifth and sixth time, and are off to the airport.\n\nPosted by Cardinal Rule! at 11/19/2013 02:14:00 PM 0 comments"
+        },
+        {
+          "index": 2,
+          "type": "text",
+          "content": "Bumps in the freshman road\n\nHey Stanford Fans!"
+        },
+        {
+          "index": 3,
+          "type": "image",
+          "content": "001280566_3.jpg"
+        },
+        {
+          "index": 4,
+          "type": "text",
+          "content": "Go Card!\nPosted by Cardinal Rule! at 11/12/2013 07:32:00 PM 5 comments"
+        },
+        {
+          "index": 5,
+          "type": "text",
+          "content": "November 4, 2013\n\nOur Trip to Italy\n\nby Mikaela Ruef"
+        },
+        {
+          "index": 6,
+          "type": "image",
+          "content": "001280566_6.jpg"
+        },
+        {
+          "index": 7,
+          "type": "text",
+          "content": "This summer our team had the opportunity to visit one of the most amazing countries in the world. After a long summer of hard work, we were rewarded with a trip to Italy, and it couldn\u2019t have been a more perfect trip. Thanks to my wimpy feet that forced me to red shirt my junior year, I was lucky enough to stick around one last year and make the trip. I can\u2019t even begin to explain how lucky I feel to have had such bad luck junior year, but enough about me, and more about the trip! I can\u2019t possibly describe the entire trip in just one short little blog post, so I\u2019ll just give the highlights, and even then this post will be lengthy and not do justice to things I describe.\n\nThe trip started with the longest plane ride of my life, luckily there were 3 meals, extra legroom, and an endless movie selection in the seatbacks.\n\nOur first stop was Rome where we took group tours of the Coliseum and the Vatican. It was surreal to visit both places because I\u2019d learned about the Coliseum in 7th grade world history class and the Vatican in religion class since I was about 8, but now we were actually there at the real place in Italy. The pictures I\u2019d seen in books and on TV I was now seeing with my eyes and my brain had a hard time comprehending that this was real life. Of course, I made sure all of my teammates and I grossly over used the saying, \u201cWhen in Rome\u2026\u201d because how many times do you actually get to say it when you\u2019re literally IN ROME? The craziest thing about Rome is that it is a very large modern city with highways and cars and the whole nine yards, and among this bustling modern city are ruins from a different world. Visiting Rome is like time travelling, one minute you\u2019re in the Ancient Roman Empire standing at the base of the original Capital Hill, and the next minute you get honked at by a speeding car for walking too slow across an intersection.\n\nAfter leaving Rome, we stopped in Siena for the afternoon. Siena is this quaint, relaxing, vacation getaway, and ..."
+        }
+      ]
+    }
+  ]
+}

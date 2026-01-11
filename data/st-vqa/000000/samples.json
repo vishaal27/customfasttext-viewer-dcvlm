@@ -1,0 +1,285 @@
+{
+  "tar": "000000.tar",
+  "samples": [
+    {
+      "sample_id": "208",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 45
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "208_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]What is the brand of the bicycles?"
+        },
+        {
+          "role": "gpt",
+          "content": "trek"
+        }
+      ]
+    },
+    {
+      "sample_id": "24",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 55
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "24_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]What is the name of the cooking device?"
+        },
+        {
+          "role": "gpt",
+          "content": "CROCK-POT"
+        }
+      ]
+    },
+    {
+      "sample_id": "635",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 48
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "635_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]What is the first store on the left?"
+        },
+        {
+          "role": "gpt",
+          "content": "KEITH"
+        }
+      ]
+    },
+    {
+      "sample_id": "152",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 49
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "152_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]What is written on the woman's shirt?"
+        },
+        {
+          "role": "gpt",
+          "content": "TJOOK"
+        }
+      ]
+    },
+    {
+      "sample_id": "249",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 43
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "249_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Who manufactures the camera?"
+        },
+        {
+          "role": "gpt",
+          "content": "Polaroid"
+        }
+      ]
+    },
+    {
+      "sample_id": "125",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 78
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "125_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "what is the identification number on the blue part of the boat[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "rnli16-23"
+        }
+      ]
+    },
+    {
+      "sample_id": "485",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 61
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "485_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "what is written on the largest sticker on the ramp[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "Vans"
+        }
+      ]
+    },
+    {
+      "sample_id": "682",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 83
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "682_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "What may happen if this product gets in your eyes?[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "It may irritate your eyes."
+        }
+      ]
+    },
+    {
+      "sample_id": "116",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 30
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "116_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]What center is this?"
+        },
+        {
+          "role": "gpt",
+          "content": "Art"
+        }
+      ]
+    },
+    {
+      "sample_id": "577",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 39
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "577_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "What is it made withb[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "Whole grain"
+        }
+      ]
+    }
+  ]
+}

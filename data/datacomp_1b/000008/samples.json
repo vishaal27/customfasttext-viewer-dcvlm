@@ -1,0 +1,235 @@
+{
+  "tar": "000008.tar",
+  "samples": [
+    {
+      "sample_id": "8138ddcf748a8bfd772c447daa3fae6d-0",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 79
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "8138ddcf748a8bfd772c447daa3fae6d-0.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "Balloons logo"
+        }
+      ]
+    },
+    {
+      "sample_id": "29e7e4d66c5b0dd1d564be9520c9b6f0-0",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 97
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "29e7e4d66c5b0dd1d564be9520c9b6f0-0.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "Rayotec Under Floor Heating Ltd"
+        }
+      ]
+    },
+    {
+      "sample_id": "a236ce89784b4f2a29f6da6ba34ec316-0",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 101
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "a236ce89784b4f2a29f6da6ba34ec316-0.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "File:Homer the Whopper -00014.jpg"
+        }
+      ]
+    },
+    {
+      "sample_id": "75cbdfdaf313dd943adedb154a1d541f-0",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 1.8477439880371094e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 181
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "75cbdfdaf313dd943adedb154a1d541f-0.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "Medicine, stomatology and health care concept - two dentist with mirror checking patient girl teeth up at dental clinic office"
+        }
+      ]
+    },
+    {
+      "sample_id": "7526bd382fda26665b62feacaaf162be-0",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 7.510185241699219e-06,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 134
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "7526bd382fda26665b62feacaaf162be-0.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "VINTAGE EGYPT AIR brass PLATE Pharaoh Royal Musical Isis For Love 2"
+        }
+      ]
+    },
+    {
+      "sample_id": "e918cf4f5b7e7955d6a239e6aadf90c2-0",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 104
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "e918cf4f5b7e7955d6a239e6aadf90c2-0.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "2008 2009 Ford Edge Anti Lock Brake ANTILOCKING BRAKES"
+        }
+      ]
+    },
+    {
+      "sample_id": "0e9bb191390dd0fe9cc1b51823714bee-0",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 99
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "0e9bb191390dd0fe9cc1b51823714bee-0.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "2018 Forest Hills 5K Official Race Photos"
+        }
+      ]
+    },
+    {
+      "sample_id": "4957ecf0f29a5d0779363e3e17aa35a2-0",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00013875961303710938,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 183
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "4957ecf0f29a5d0779363e3e17aa35a2-0.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "Pantene Shampoo and Sulfate Free Conditioner Kit with Argan Oil Pro V Smooth and Sleek for Dry Hair 254 oz and 24 oz Kit 0"
+        }
+      ]
+    },
+    {
+      "sample_id": "0fb9b76ec573bf2f854dbcca6cb9764c-0",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 101
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "0fb9b76ec573bf2f854dbcca6cb9764c-0.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "Phillips Frozen Crab Rangoons - 8oz"
+        }
+      ]
+    },
+    {
+      "sample_id": "12ccfc01446897bd84e046c997055f00-0",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 147
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "12ccfc01446897bd84e046c997055f00-0.jpg"
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "content": "28mm 12 x Medieval Crusades Armoured Crossbowmen 03 lion Rampant Saga unpainted"
+        }
+      ]
+    }
+  ]
+}

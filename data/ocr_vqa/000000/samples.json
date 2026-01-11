@@ -1,0 +1,285 @@
+{
+  "tar": "000000.tar",
+  "samples": [
+    {
+      "sample_id": "2089",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00021606683731079102,
+        "custom_fasttext_core_fasttext_score": 5.7220458984375e-06
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 236
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "2089_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]What is the title of this book?"
+        },
+        {
+          "role": "gpt",
+          "content": "The boy travellers in Mexico; adventures of two youths in a journey to northern and central Mexico, Campeachey, and Yucatan, with a description of the ... Central America, and of the Nicaragua canal"
+        }
+      ]
+    },
+    {
+      "sample_id": "20602",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 31
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "20602_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Is this a recipe book?[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "No"
+        }
+      ]
+    },
+    {
+      "sample_id": "438",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 110
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "438_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "What is the title of this book?[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "Socioeconomic Inequality in Israel: A Theoretical and Empirical Analysis"
+        }
+      ]
+    },
+    {
+      "sample_id": "12371",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 48
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "12371_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Is this book related to Medical Books?"
+        },
+        {
+          "role": "gpt",
+          "content": "Yes"
+        }
+      ]
+    },
+    {
+      "sample_id": "21550",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 56
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "21550_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Is this book related to Humor & Entertainment?[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "Yes"
+        }
+      ]
+    },
+    {
+      "sample_id": "21100",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 50
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "21100_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Is this book related to Test Preparation?[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "No"
+        }
+      ]
+    },
+    {
+      "sample_id": "443",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 54
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "443_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "What is the genre of this book?[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "Business & Money"
+        }
+      ]
+    },
+    {
+      "sample_id": "1373",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 58
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "1373_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "What is the genre of this book?[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "Literature & Fiction"
+        }
+      ]
+    },
+    {
+      "sample_id": "12952",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 53
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "12952_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]What type of book is this?"
+        },
+        {
+          "role": "gpt",
+          "content": "Literature & Fiction"
+        }
+      ]
+    },
+    {
+      "sample_id": "2215",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 49
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "2215_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Who is the author of this book?"
+        },
+        {
+          "role": "gpt",
+          "content": "Hanan Samet"
+        }
+      ]
+    }
+  ]
+}

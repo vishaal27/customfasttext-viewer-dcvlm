@@ -1,0 +1,285 @@
+{
+  "tar": "000000.tar",
+  "samples": [
+    {
+      "sample_id": "9",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 114
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "9_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Can this statement be considered an accurate summary of the image content? The bird is inside the car.\n[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "True"
+        }
+      ]
+    },
+    {
+      "sample_id": "223",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 140
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "223_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nDecide whether this statement truthfully reflects the scene depicted in the image. The pizza is at the right side of the person."
+        },
+        {
+          "role": "gpt",
+          "content": "True"
+        }
+      ]
+    },
+    {
+      "sample_id": "110",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 128
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "110_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Determine whether the provided statement correctly represents the image. The refrigerator is close to the suitcase.\n[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "False"
+        }
+      ]
+    },
+    {
+      "sample_id": "216",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 127
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "216_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Can this statement be considered an accurate summary of the image content? The dog is in front of the potted plant.\n[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "True"
+        }
+      ]
+    },
+    {
+      "sample_id": "124",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 7.772445678710938e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 139
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "124_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nJudge if the caption corresponds correctly to the objects and their relations in the image. The oven is in front of the person."
+        },
+        {
+          "role": "gpt",
+          "content": "True"
+        }
+      ]
+    },
+    {
+      "sample_id": "41",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 121
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "41_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Does this statement correctly describe the spatial relationship in the image? The refrigerator is in the tv.\n[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "False"
+        }
+      ]
+    },
+    {
+      "sample_id": "108",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 118
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "108_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Assess whether this caption aligns with the visual content of the image. The person is facing the banana.\n[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "False"
+        }
+      ]
+    },
+    {
+      "sample_id": "89",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 103
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "89_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Does this statement accurately describe the image? The bed is at the left side of the dog.\n[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "False"
+        }
+      ]
+    },
+    {
+      "sample_id": "143",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 80
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "143_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Is this caption relevant to the image? The person is above the cup.\n[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "False"
+        }
+      ]
+    },
+    {
+      "sample_id": "212",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 118
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "212_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Can this statement be considered an accurate summary of the image content? The person is left of the cake.\n[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "True"
+        }
+      ]
+    }
+  ]
+}

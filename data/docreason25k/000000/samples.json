@@ -1,0 +1,285 @@
+{
+  "tar": "000000.tar",
+  "samples": [
+    {
+      "sample_id": "4",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 4.458427429199219e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 234
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "4_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]What is the number at the bottom of the page, in bold? Answer the question with detailed explanation."
+        },
+        {
+          "role": "gpt",
+          "content": "499150498\nThis is the source number for the document and is likely used for reference purposes in a database or filing system."
+        }
+      ]
+    },
+    {
+      "sample_id": "1589",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.008160650730133057,
+        "custom_fasttext_core_fasttext_score": 7.784366607666016e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 212
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "1589_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]As per the form what is \"Kind of water\"? Answer the question with detailed explanation."
+        },
+        {
+          "role": "gpt",
+          "content": "Kind of Water: Main Supply Tank\nThe form specifies that the kind of water being analyzed is from the Main Supply Tank."
+        }
+      ]
+    },
+    {
+      "sample_id": "1660",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 2.4557113647460938e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 187
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "1660_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]In which Factory is the analysis conducted? Answer the question with detailed explanation."
+        },
+        {
+          "role": "gpt",
+          "content": "Sugar Factory. \nThe water analysis is conducted in the Sugar Factory located in Johnstown."
+        }
+      ]
+    },
+    {
+      "sample_id": "601",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0019741058349609375,
+        "custom_fasttext_core_fasttext_score": 1.3589859008789062e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 257
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "601_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]what is the email id for bryan ormand under the list of 'project technical panel'? Answer the question with detailed explanation."
+        },
+        {
+          "role": "gpt",
+          "content": "Email: rbormond@ncsu.edu\nUnder the list of 'Project Technical Panel', the email id for Bryan Ormand is rbormond@ncsu.edu."
+        }
+      ]
+    },
+    {
+      "sample_id": "1119",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.04248601198196411,
+        "custom_fasttext_core_fasttext_score": 0.0024382472038269043
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 786
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "1119_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Who attempts to control the election of the Democratic party presidential candidate? Answer the question with detailed explanation."
+        },
+        {
+          "role": "gpt",
+          "content": "Union leadership attempts to control the election of the Democratic party presidential candidate. \nIn the section discussing national politics, it is mentioned that unions are striving to obtain the voting support of young people, minorities, and blue collar middle-aged individuals. Additionally, the union leadership is attempting to control the selection of the Democratic party presidential candidate in an effort to unseat Nixon and anti-labor Congressmen in the 1972 election. This suggests that the union leadership is actively trying to influence who becomes the Democratic presidential candidate in order to support their pro-labor agenda."
+        }
+      ]
+    },
+    {
+      "sample_id": "1312",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0018858909606933594,
+        "custom_fasttext_core_fasttext_score": 0.00031065940856933594
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 296
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "1312_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]from where the water is taken ? Answer the question with detailed explanation."
+        },
+        {
+          "role": "gpt",
+          "content": "The water is taken from \"A\" Pan drips.\nThe sample water is collected from the drips of \"A\" Pan, as mentioned in the \"Description of Sample\" section. The source of water is also mentioned as \"Drips from 'A' Pan.\""
+        }
+      ]
+    },
+    {
+      "sample_id": "213",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.003355681896209717,
+        "custom_fasttext_core_fasttext_score": 0.0004693269729614258
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 720
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "213_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]What is the letter dated? Answer the question with detailed explanation."
+        },
+        {
+          "role": "gpt",
+          "content": "The letter is dated November 1, 1972.\nThe letter is from the Public Relations Assistant of a company and is addressed to someone who has shown interest in their developments. The text mentions a product that has been provided free of charge to several Atlanta schools for several months, and the response from students has been positive. The letter concludes with thanks for the recipient's interest and the signature of the PR assistant, along with some initials indicating who else the letter was sent to. Throughout the text, the date is referenced as November 1, 1972. Therefore, it can be concluded that the letter is dated on that day."
+        }
+      ]
+    },
+    {
+      "sample_id": "1006",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00015366077423095703,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 231
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "1006_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]What is the date mentioned? Answer the question with detailed explanation."
+        },
+        {
+          "role": "gpt",
+          "content": "Date mentioned: July 20, 1967.\nOn the top left corner of the image, it is stated \"July 20, 1967.\" This refers to the date of the letter being written."
+        }
+      ]
+    },
+    {
+      "sample_id": "952",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0062184929847717285,
+        "custom_fasttext_core_fasttext_score": 5.519390106201172e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 337
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "952_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]How many travellers are there for the tour? Answer the question with detailed explanation."
+        },
+        {
+          "role": "gpt",
+          "content": "There will be 14 travellers for the tour. \nThe text states that \"There will be 14 travellers, counting 6 ladies.\" This sentence gives us the exact number of travellers, which is 14, and also specifies that there will be 6 ladies among them."
+        }
+      ]
+    },
+    {
+      "sample_id": "379",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00279390811920166,
+        "custom_fasttext_core_fasttext_score": 0.00022977590560913086
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 425
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "379_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]what is the time mentioned in the forwarding note ? Answer the question with detailed explanation."
+        },
+        {
+          "role": "gpt",
+          "content": "The time mentioned in the forwarding note is 15:44 on 10/26/93.\nIn the text, there is a forwarding note from PJDANIEL to PLRUPPEL and others regarding the Pioglitazone statement. The forwarding note is dated 10/26/93 and has a time stamp of 15:44. This indicates that the email was sent on October 26th, 1993 at 3:44 pm."
+        }
+      ]
+    }
+  ]
+}

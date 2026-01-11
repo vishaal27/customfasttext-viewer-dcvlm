@@ -1,0 +1,285 @@
+{
+  "tar": "000000.tar",
+  "samples": [
+    {
+      "sample_id": "40390",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00016009807586669922,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 2130
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "40390_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Convert this screenshot into its equivalent HTML structure.[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "<html>\n<link href=\"https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css\" rel=\"stylesheet\">\n<body class=\"bg-gray-100 font-sans leading-normal tracking-normal\">\n    <nav class=\"flex items-center justify-between flex-wrap bg-teal-500 p-6\">\n        <div class=\"flex items-center flex-shrink-0 text-white mr-6\">\n            <span class=\"font-semibold text-xl tracking-tight\">Non-Profit Organization</span>\n        </div>\n        <div class=\"w-full block flex-grow lg:flex lg:items-center lg:w-auto\">\n            <div class=\"text-sm lg:flex-grow\">\n                <a href=\"#responsive-header\" class=\"block mt-4 lg:inline-block lg:mt-0 text-teal-200 hover:text-white mr-4\">\n                    Home\n                </a>\n                <a href=\"#responsive-header\" class=\"block mt-4 lg:inline-block lg:mt-0 text-teal-200 hover:text-white mr-4\">\n                    About\n                </a>\n                <a href=\"#responsive-header\" class=\"block mt-4 lg:inline-block lg:mt-0 text-teal-200 hover:text-white\">\n                    Contact\n                </a>\n            </div>\n            <div>\n                <a href=\"#\" class=\"inline-block text-sm px-4 py-2 leading-none border rounded text-white border-white hover:border-transparent hover:text-teal-500 hover:bg-white mt-4 lg:mt-0\">Donate</a>\n            </div>\n        </div>\n    </nav>\n    <main class=\"container mx-auto px-4 py-8\">\n        <h1 class=\"text-3xl font-bold mb-4\">Welcome to our Non-Profit Organization</h1>\n        <p class=\"mb-4\">\n            At our Non-Profit Organization, we believe in the power of compassion and kindness. We are committed to making a difference in the world, one person at a time. We believe that everyone deserves a chance to live a fulfilling life, regardless of their circumstances. We are a team of dedicated volunteers who are passionate about making a difference.\n        </p>\n        <!-- Add more content here -->\n    </main>\n    <footer class=\"bg-gray-800 text-white p-6\">\n        <!-- Add your footer content here -->\n    </footer>\n</body>\n</html>"
+        }
+      ]
+    },
+    {
+      "sample_id": "130258",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 4.971027374267578e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1477
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "130258_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Translate this website image into its HTML code."
+        },
+        {
+          "role": "gpt",
+          "content": "<html>\n<link href=\"https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css\" rel=\"stylesheet\">\n<body class=\"bg-indigo-200\">\n  <nav class=\"bg-indigo-500 text-white p-4\">\n    <ul class=\"flex space-x-4\">\n      <li><a href=\"#\" class=\"hover:underline\">Home</a></li>\n      <li><a href=\"#\" class=\"hover:underline\">Patient Services</a></li>\n      <li><a href=\"#\" class=\"hover:underline\">Physician Information</a></li>\n    </ul>\n  </nav>\n\n  <div class=\"flex justify-around p-4\">\n    <div>\n      <h2 class=\"text-2xl mb-4\">Patient Services</h2>\n      <p class=\"mb-4\">At our healthcare provider, we provide top-notch patient services. Our team of experienced healthcare professionals is committed to providing you with the best possible care. We offer a wide range of services, from primary care to specialty care, and everything in between.</p>\n      <!-- Add more sentences here -->\n    </div>\n\n    <div>\n      <h2 class=\"text-2xl mb-4\">Physician Information</h2>\n      <p class=\"mb-4\">Our physicians are some of the best in the business. They are experts in their fields and are dedicated to providing you with the best possible care. They are committed to your health and well-being and are always here to help you whenever you need it.</p>\n      <!-- Add more sentences here -->\n    </div>\n  </div>\n\n  <div class=\"fixed bottom-0 right-0 p-4 bg-indigo-500 text-white\">\n    <p>Chat with us</p>\n  </div>\n</body>\n</html>"
+        }
+      ]
+    },
+    {
+      "sample_id": "50240",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00014579296112060547,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1608
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "50240_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Develop the HTML structure to match this website's aesthetics."
+        },
+        {
+          "role": "gpt",
+          "content": "<html>\n<link href=\"https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css\" rel=\"stylesheet\">\n<body class=\"bg-gray-100\">\n  <div class=\"relative\">\n    <div class=\"absolute inset-0\">\n      <img class=\"h-full w-full object-cover\" src=\"https://source.unsplash.com/random/1600x900/?travel\" alt=\"Travel\">\n    </div>\n    <div class=\"relative p-6 max-w-6xl mx-auto flex flex-col items-center text-center\">\n      <h1 class=\"text-4xl font-bold text-white\">Welcome to our Travel Agency</h1>\n      <p class=\"text-xl text-white mt-4\">We are a premier travel agency specializing in creating unforgettable travel experiences for our clients.</p>\n    </div>\n  </div>\n\n  <nav class=\"bg-yellow-500 text-white p-4\">\n    <ul class=\"flex space-x-4 justify-center\">\n      <li><a href=\"#featured\" class=\"hover:underline\">Featured Destinations</a></li>\n      <li><a href=\"#reviews\" class=\"hover:underline\">Customer Reviews</a></li>\n      <li><a href=\"#booking\" class=\"hover:underline\">Book Now</a></li>\n    </ul>\n  </nav>\n\n  <section id=\"featured\" class=\"py-12\">\n    <h2 class=\"text-3xl font-bold text-center mb-8\">Featured Destinations</h2>\n    <!-- Add your featured destinations here -->\n  </section>\n\n  <section id=\"reviews\" class=\"py-12\">\n    <h2 class=\"text-3xl font-bold text-center mb-8\">Customer Reviews</h2>\n    <!-- Add your customer reviews here -->\n  </section>\n\n  <section id=\"booking\" class=\"py-12\">\n    <h2 class=\"text-3xl font-bold text-center mb-8\">Book Now</h2>\n    <!-- Add your booking form here -->\n  </section>\n</body>\n</html>"
+        }
+      ]
+    },
+    {
+      "sample_id": "160084",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00025147199630737305,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1867
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "160084_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Develop the HTML structure to match this website's aesthetics."
+        },
+        {
+          "role": "gpt",
+          "content": "<html>\n<link href=\"https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css\" rel=\"stylesheet\">\n<body class=\"bg-gray-100 font-sans leading-normal tracking-normal\">\n    <nav class=\"flex items-center justify-between flex-wrap bg-teal-500 p-6\">\n        <div class=\"flex items-center flex-shrink-0 text-white mr-6\">\n            <span class=\"font-semibold text-xl tracking-tight\">Media and Publishing Company</span>\n        </div>\n        <div class=\"w-full block flex-grow lg:flex lg:items-center lg:w-auto\">\n            <div class=\"text-sm lg:flex-grow\">\n                <a href=\"#responsive-header\" class=\"block mt-4 lg:inline-block lg:mt-0 text-teal-200 hover:text-white mr-4\">\n                    Home\n                </a>\n                <a href=\"#responsive-header\" class=\"block mt-4 lg:inline-block lg:mt-0 text-teal-200 hover:text-white mr-4\">\n                    About\n                </a>\n                <a href=\"#responsive-header\" class=\"block mt-4 lg:inline-block lg:mt-0 text-teal-200 hover:text-white\">\n                    Contact\n                </a>\n            </div>\n        </div>\n    </nav>\n    <div class=\"container w-full md:max-w-3xl mx-auto pt-20\">\n        <div class=\"w-full px-4 text-xl text-gray-800 leading-normal\" style=\"font-family: 'Merriweather', serif;\">\n            <p class=\"text-base\">\n                Media and Publishing Company is a leading provider of high-quality, reliable, and innovative media and publishing solutions. We are dedicated to providing our clients with the best possible service and support. Our team of experienced professionals is committed to delivering the highest quality of service to our clients. We are always here to help you with your media and publishing needs.\n            </p>\n        </div>\n    </div>\n</body>\n</html>"
+        }
+      ]
+    },
+    {
+      "sample_id": "80193",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0005560517311096191,
+        "custom_fasttext_core_fasttext_score": 1.4185905456542969e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1899
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "80193_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Reconstruct the HTML code from this website image.[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "<html>\n<link href=\"https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css\" rel=\"stylesheet\">\n<body class=\"bg-gray-100\">\n    <header class=\"bg-indigo-500 text-white text-center py-16\">\n        <h1 class=\"text-4xl\">Welcome to Our Luxury Real Estate Agency</h1>\n        <p class=\"mt-4 text-xl\">We specialize in luxury properties, offering the best in comfort, style, and location.</p>\n    </header>\n\n    <section class=\"container mx-auto px-4 py-8\">\n        <h2 class=\"text-3xl mb-4\">Our Featured Listings</h2>\n        <div class=\"grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4\">\n            <!-- Replace with your listings -->\n            <div class=\"bg-white p-4 shadow\">\n                <img src=\"https://source.unsplash.com/random/300x200/?house\" alt=\"Luxury House\" class=\"mb-4\">\n                <h3 class=\"text-xl\">Luxury House</h3>\n                <p>This luxurious house is located in the heart of the city.</p>\n            </div>\n            <!-- Replace with your listings -->\n        </div>\n    </section>\n\n    <footer class=\"bg-indigo-500 text-white text-center py-8\">\n        <h2 class=\"text-2xl mb-4\">Contact Us</h2>\n        <form class=\"mb-4\">\n            <input type=\"text\" placeholder=\"Name\" class=\"p-2 mr-2\">\n            <input type=\"email\" placeholder=\"Email\" class=\"p-2 mr-2\">\n            <textarea placeholder=\"Message\" class=\"p-2\"></textarea>\n            <button type=\"submit\" class=\"bg-white text-indigo-500 p-2\">Send</button>\n        </form>\n        <p>Follow us on social media:</p>\n        <!-- Replace with your social media icons -->\n        <div class=\"flex justify-center\">\n            <a href=\"#\" class=\"text-2xl mx-2\">Facebook</a>\n            <a href=\"#\" class=\"text-2xl mx-2\">Twitter</a>\n            <a href=\"#\" class=\"text-2xl mx-2\">Instagram</a>\n        </div>\n    </footer>\n</body>\n</html>"
+        }
+      ]
+    },
+    {
+      "sample_id": "169824",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0003292560577392578,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1887
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "169824_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Produce the HTML markup to recreate the visual appearance of this website."
+        },
+        {
+          "role": "gpt",
+          "content": "<html>\n<link href=\"https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css\" rel=\"stylesheet\">\n<body class=\"bg-gray-100 font-sans leading-normal tracking-normal\">\n    <header class=\"flex items-center justify-between bg-white p-4\">\n        <img src=\"https://source.unsplash.com/random/100x50/?logo\" alt=\"Logo\" class=\"h-10\">\n        <nav>\n            <ul class=\"flex space-x-4\">\n                <li><a href=\"#\" class=\"text-pink-500 hover:text-pink-700\">Home</a></li>\n                <li><a href=\"#\" class=\"text-pink-500 hover:text-pink-700\">Destinations</a></li>\n                <li><a href=\"#\" class=\"text-pink-500 hover:text-pink-700\">Deals</a></li>\n            </ul>\n        </nav>\n    </header>\n\n    <section class=\"relative\">\n        <img src=\"https://source.unsplash.com/random/1600x400/?travel\" alt=\"Banner\" class=\"w-full\">\n        <div class=\"absolute inset-0 flex items-center justify-center\">\n            <h1 class=\"text-4xl text-white\">Welcome to our travel agency</h1>\n        </div>\n    </section>\n\n    <main class=\"container mx-auto p-4\">\n        <h2 class=\"text-2xl\">About Us</h2>\n        <p class=\"my-4\">\n            At our travel agency, we specialize in creating unforgettable travel experiences for our clients. We believe that travel is not just about reaching a destination, but about experiencing the journey. That's why we offer a wide range of destinations and deals to help you plan your next adventure. Whether you're looking for a relaxing beach vacation, an action-packed adventure, or a cultural experience, we've got you covered.\n        </p>\n        <!-- Add more sections and content as needed -->\n    </main>\n\n    <footer class=\"bg-white p-4 text-center text-gray-500\">\n        <p>&copy; 2022 Travel Agency. All rights reserved.</p>\n    </footer>\n</body>\n</html>"
+        }
+      ]
+    },
+    {
+      "sample_id": "149986",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 8.440017700195312e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1496
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "149986_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Write the HTML that mirrors this website's layout."
+        },
+        {
+          "role": "gpt",
+          "content": "<html>\n<link href=\"https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css\" rel=\"stylesheet\">\n<body class=\"font-sans antialiased text-gray-900 leading-normal tracking-wider bg-cover bg-center\" style=\"background-image: url('https://source.unsplash.com/random/1600x900/?tech');\">\n  <div class=\"flex flex-col md:flex-row\">\n    <div class=\"w-full md:w-1/6 bg-white shadow-lg p-4\">\n      <nav>\n        <ul>\n          <li><a href=\"#\">Home</a></li>\n          <li><a href=\"#\">About</a></li>\n          <li><a href=\"#\">Services</a></li>\n          <li><a href=\"#\">Contact</a></li>\n        </ul>\n      </nav>\n    </div>\n    <div class=\"w-full md:w-5/6 p-4\">\n      <div class=\"flex flex-col md:flex-row\">\n        <div class=\"w-full md:w-1/2 p-4\">\n          <img src=\"https://source.unsplash.com/random/600x400/?tech\" alt=\"Tech Image\" class=\"w-full\">\n        </div>\n        <div class=\"w-full md:w-1/2 p-4\">\n          <h1 class=\"text-3xl\">Welcome to Our Tech Company</h1>\n          <p class=\"text-lg mt-4\">\n            At our tech company, we are dedicated to providing innovative and reliable technology solutions to meet your business needs. Our team of experts is committed to delivering high-quality products and services that exceed your expectations. Whether you're looking for software development, IT consulting, or cloud solutions, we're here to help.\n          </p>\n        </div>\n      </div>\n    </div>\n  </div>\n</body>\n</html>"
+        }
+      ]
+    },
+    {
+      "sample_id": "140210",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00031363964080810547,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1575
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "140210_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Derive the HTML code to reflect this website's interface."
+        },
+        {
+          "role": "gpt",
+          "content": "<html>\n<link href=\"https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css\" rel=\"stylesheet\">\n<body class=\"bg-gray-100\">\n  <header class=\"bg-white p-4 flex items-center justify-center\">\n    <img src=\"https://source.unsplash.com/random/300x200/?health\" alt=\"Health and Wellness Logo\" class=\"h-16\">\n  </header>\n  <nav class=\"bg-red-500 text-white p-4\">\n    <ul class=\"flex space-x-4 justify-center\">\n      <li><a href=\"#\" class=\"hover:underline\">Home</a></li>\n      <li><a href=\"#\" class=\"hover:underline\">About</a></li>\n      <li><a href=\"#\" class=\"hover:underline\">Services</a></li>\n      <li><a href=\"#\" class=\"hover:underline\">Contact</a></li>\n    </ul>\n  </nav>\n  <main class=\"p-4\">\n    <h1 class=\"text-3xl font-bold mb-4\">Welcome to Health and Wellness</h1>\n    <p class=\"mb-4\">\n      At Health and Wellness, we are committed to providing you with the best possible health and wellness services. Our team of experts is dedicated to helping you achieve your health and wellness goals. We offer a wide range of services, from personal training and nutrition coaching to mindfulness and stress management.\n    </p>\n    <p class=\"mb-4\">\n      We believe that health and wellness should be accessible to everyone, regardless of their background or financial situation. That's why we offer a variety of membership options to fit your lifestyle and budget. Whether you're looking to improve your health, boost your energy, or simply maintain it, we're here to help.\n    </p>\n  </main>\n</body>\n</html>"
+        }
+      ]
+    },
+    {
+      "sample_id": "130259",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0003565549850463867,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1495
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "130259_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Synthesize the HTML to emulate this website's layout."
+        },
+        {
+          "role": "gpt",
+          "content": "<html>\n<link href=\"https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css\" rel=\"stylesheet\">\n<body class=\"bg-black text-white\">\n    <header class=\"flex justify-between items-center p-4\">\n        <h1 class=\"text-3xl\">Electronic Music Label</h1>\n        <nav>\n            <ul class=\"flex\">\n                <li class=\"mr-4\"><a href=\"#\">Artists</a></li>\n                <li class=\"mr-4\"><a href=\"#\">Music</a></li>\n                <li class=\"mr-4\"><a href=\"#\">Merchandise</a></li>\n                <li><a href=\"#\">Events</a></li>\n            </ul>\n        </nav>\n    </header>\n\n    <main class=\"p-4\">\n        <section class=\"mb-4\">\n            <h2 class=\"text-2xl mb-2\">Latest Track</h2>\n            <!-- Add your latest track here -->\n        </section>\n\n        <section class=\"mb-4\">\n            <h2 class=\"text-2xl mb-2\">About Us</h2>\n            <!-- Add your long sentences about the business here -->\n        </section>\n    </main>\n\n    <footer class=\"p-4 flex justify-between\">\n        <div>\n            <h3 class=\"text-xl mb-2\">Mailing List</h3>\n            <!-- Add your mailing list signup form here -->\n        </div>\n\n        <div>\n            <h3 class=\"text-xl mb-2\">Contact Us</h3>\n            <!-- Add your contact form here -->\n        </div>\n\n        <div>\n            <h3 class=\"text-xl mb-2\">Follow Us</h3>\n            <!-- Add your social media icons here -->\n        </div>\n    </footer>\n</body>\n</html>"
+        }
+      ]
+    },
+    {
+      "sample_id": "180185",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0007144808769226074,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 1899
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "180185_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]Produce the HTML markup to recreate the visual appearance of this website."
+        },
+        {
+          "role": "gpt",
+          "content": "<html>\n<link href=\"https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css\" rel=\"stylesheet\">\n<body class=\"bg-gray-100\">\n  <div class=\"container mx-auto px-4 py-8\">\n    <nav class=\"flex justify-between items-center\">\n      <div class=\"text-2xl font-bold\">Financial Services Company</div>\n      <div class=\"flex space-x-4\">\n        <a href=\"#services\" class=\"hover:text-pink-500\">Services</a>\n        <a href=\"#testimonials\" class=\"hover:text-pink-500\">Testimonials</a>\n        <a href=\"#team\" class=\"hover:text-pink-500\">Team</a>\n      </div>\n    </nav>\n\n    <div class=\"mt-8\">\n      <h1 class=\"text-4xl font-bold\">Welcome to Financial Services Company</h1>\n      <p class=\"mt-4\">\n        At Financial Services Company, we are committed to providing you with the best financial advice and services. Our team of experts is dedicated to helping you navigate the complex world of finance, whether you're a seasoned investor or just starting out. We offer a wide range of services, from personal finance advice to investment planning and estate planning. We also provide market news and updates, so you can stay informed about the latest trends and developments in the financial world.\n      </p>\n    </div>\n\n    <div id=\"services\" class=\"mt-8\">\n      <h2 class=\"text-3xl font-bold\">Our Services</h2>\n      <!-- Add your services here -->\n    </div>\n\n    <div id=\"testimonials\" class=\"mt-8\">\n      <h2 class=\"text-3xl font-bold\">Client Testimonials</h2>\n      <!-- Add your testimonials here -->\n    </div>\n\n    <div id=\"team\" class=\"mt-8\">\n      <h2 class=\"text-3xl font-bold\">Meet Our Team</h2>\n      <!-- Add your team bios here -->\n    </div>\n\n    <div class=\"mt-8\">\n      <h2 class=\"text-3xl font-bold\">Contact Us</h2>\n      <!-- Add your contact information here -->\n    </div>\n  </div>\n</body>\n</html>"
+        }
+      ]
+    }
+  ]
+}

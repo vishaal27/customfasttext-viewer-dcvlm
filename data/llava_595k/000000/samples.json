@@ -1,0 +1,285 @@
+{
+  "tar": "000000.tar",
+  "samples": [
+    {
+      "sample_id": "3570",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 1.1920928955078125e-06,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 123
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "3570_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nOffer a succinct explanation of the picture presented."
+        },
+        {
+          "role": "gpt",
+          "content": "automotive industry business among the high - end sports cars"
+        }
+      ]
+    },
+    {
+      "sample_id": "3246",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 7.56978988647461e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 140
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "3246_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nRender a clear and concise summary of the photo."
+        },
+        {
+          "role": "gpt",
+          "content": "a fast blurry dizzy fair roller coaster takes spin at night entertaining many people"
+        }
+      ]
+    },
+    {
+      "sample_id": "6776",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 98
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "6776_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Give a short and clear explanation of the subsequent image.\n[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "the 3 stars hotel with sea view"
+        }
+      ]
+    },
+    {
+      "sample_id": "8788",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 99
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "8788_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "Offer a succinct explanation of the picture presented.\n[IMAGE]"
+        },
+        {
+          "role": "gpt",
+          "content": "backpacker walking past a sign saying"
+        }
+      ]
+    },
+    {
+      "sample_id": "944",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 69
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "944_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nDescribe the image concisely."
+        },
+        {
+          "role": "gpt",
+          "content": "many dollar bills in a mousetrap"
+        }
+      ]
+    },
+    {
+      "sample_id": "7553",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.00016009807586669922,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 134
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "7553_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nSummarize the visual content of the image."
+        },
+        {
+          "role": "gpt",
+          "content": "laughing little girl eats a multistory tower of colored ice cream in a waffle cone ."
+        }
+      ]
+    },
+    {
+      "sample_id": "6976",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 2.47955322265625e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 123
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "6976_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nWrite a terse but informative summary of the picture."
+        },
+        {
+          "role": "gpt",
+          "content": "model and person at the show during fashion week at broadway ."
+        }
+      ]
+    },
+    {
+      "sample_id": "3504",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 0.0002944469451904297,
+        "custom_fasttext_core_fasttext_score": 3.838539123535156e-05
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 178
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "3504_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nRelay a brief, clear account of the picture shown."
+        },
+        {
+          "role": "gpt",
+          "content": "branching tree a branching tree is a diagram that shows how scientists think different groups of organisms are related ."
+        }
+      ]
+    },
+    {
+      "sample_id": "10163",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 1.2040138244628906e-05,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 178
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "10163_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nProvide a brief description of the given image."
+        },
+        {
+          "role": "gpt",
+          "content": "a young man in a white shirt and shorts playing rugby on the beach , running with the ball as the sun sets over the ocean ."
+        }
+      ]
+    },
+    {
+      "sample_id": "1463",
+      "scores": {
+        "custom_fasttext_val_fasttext_score": 2.7418136596679688e-06,
+        "custom_fasttext_core_fasttext_score": 0.0
+      },
+      "meta": {
+        "language": "en",
+        "length_chars": 120
+      },
+      "assets": [
+        {
+          "index": 0,
+          "type": "image",
+          "content": "1463_0.jpg"
+        }
+      ],
+      "conversation": [
+        {
+          "role": "human",
+          "content": "[IMAGE]\nShare a concise interpretation of the image provided."
+        },
+        {
+          "role": "gpt",
+          "content": "an artist 's impression of how the bank building would look"
+        }
+      ]
+    }
+  ]
+}

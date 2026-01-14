@@ -43,7 +43,7 @@ REPO_ROOT = APP_DIR.parents[1]
 ANNOTATION_ROOT = Path(
     os.environ.get(
         "FASTTEXT_ANNOTATION_ROOT",
-        "/p/data1/datasets/mmlaion/dmt_small_ray_testing_outputs/output_jsons_customfasttext_m",
+        "/p/data1/datasets/mmlaion/dmt_small_ray_testing_outputs/output_jsons_customfasttextcleaned_m",
     )
 )
 TAR_ROOT = Path(
@@ -65,11 +65,19 @@ CACHE_ROOT = Path(
 FASTTEXT_SCORE_KEYS = [
     "custom_fasttext_val_fasttext_score",
     "custom_fasttext_core_fasttext_score",
+    "custom_fasttext_val_clean_fasttext_score",
+    "custom_fasttext_val_clean_keepopt_fasttext_score",
+    "custom_fasttext_core_clean_fasttext_score",
+    "custom_fasttext_core_clean_keepopt_fasttext_score",
 ]
 
 MODEL_LABELS = {
-    "custom_fasttext_val_fasttext_score": "Validation FastText",
-    "custom_fasttext_core_fasttext_score": "Core FastText",
+    "custom_fasttext_val_fasttext_score": "Validation",
+    "custom_fasttext_core_fasttext_score": "Core",
+    "custom_fasttext_val_clean_fasttext_score": "Val Clean",
+    "custom_fasttext_val_clean_keepopt_fasttext_score": "Val Clean KeepOpt",
+    "custom_fasttext_core_clean_fasttext_score": "Core Clean",
+    "custom_fasttext_core_clean_keepopt_fasttext_score": "Core Clean KeepOpt",
 }
 
 IMAGE_EXTS = {".jpg", ".jpeg", ".png", ".webp"}
@@ -1030,6 +1038,11 @@ def main() -> None:
     if st.sidebar.button("Load random shard"):
         st.session_state.pop("payload", None)
         st.session_state["sample_idx"] = 0
+
+    # Clear payload if model changed (so scores are reloaded for new model)
+    if st.session_state.get("last_model") != model:
+        st.session_state.pop("payload", None)
+        st.session_state["last_model"] = model
 
     # Load samples
     if "payload" not in st.session_state:

@@ -5,7 +5,11 @@
       "sample_id": "2089",
       "scores": {
         "custom_fasttext_val_fasttext_score": 0.00021606683731079102,
-        "custom_fasttext_core_fasttext_score": 5.7220458984375e-06
+        "custom_fasttext_core_fasttext_score": 5.7220458984375e-06,
+        "custom_fasttext_val_clean_fasttext_score": 0.09371745586395264,
+        "custom_fasttext_val_clean_keepopt_fasttext_score": 0.039317429065704346,
+        "custom_fasttext_core_clean_fasttext_score": 0.035108327865600586,
+        "custom_fasttext_core_clean_keepopt_fasttext_score": 0.5242301821708679
       },
       "meta": {
         "language": "en",
@@ -33,7 +37,11 @@
       "sample_id": "20602",
       "scores": {
         "custom_fasttext_val_fasttext_score": 0.0,
-        "custom_fasttext_core_fasttext_score": 0.0
+        "custom_fasttext_core_fasttext_score": 0.0,
+        "custom_fasttext_val_clean_fasttext_score": 0.0,
+        "custom_fasttext_val_clean_keepopt_fasttext_score": 0.0,
+        "custom_fasttext_core_clean_fasttext_score": 0.0,
+        "custom_fasttext_core_clean_keepopt_fasttext_score": 0.0
       },
       "meta": {
         "language": "en",
@@ -61,7 +69,11 @@
       "sample_id": "438",
       "scores": {
         "custom_fasttext_val_fasttext_score": 0.0,
-        "custom_fasttext_core_fasttext_score": 0.0
+        "custom_fasttext_core_fasttext_score": 0.0,
+        "custom_fasttext_val_clean_fasttext_score": 0.02571636438369751,
+        "custom_fasttext_val_clean_keepopt_fasttext_score": 0.15433329343795776,
+        "custom_fasttext_core_clean_fasttext_score": 0.002305269241333008,
+        "custom_fasttext_core_clean_keepopt_fasttext_score": 0.8890782594680786
       },
       "meta": {
         "language": "en",
@@ -89,7 +101,11 @@
       "sample_id": "12371",
       "scores": {
         "custom_fasttext_val_fasttext_score": 0.0,
-        "custom_fasttext_core_fasttext_score": 0.0
+        "custom_fasttext_core_fasttext_score": 0.0,
+        "custom_fasttext_val_clean_fasttext_score": 0.0,
+        "custom_fasttext_val_clean_keepopt_fasttext_score": 0.0,
+        "custom_fasttext_core_clean_fasttext_score": 0.0,
+        "custom_fasttext_core_clean_keepopt_fasttext_score": 0.0
       },
       "meta": {
         "language": "en",
@@ -117,7 +133,11 @@
       "sample_id": "21550",
       "scores": {
         "custom_fasttext_val_fasttext_score": 0.0,
-        "custom_fasttext_core_fasttext_score": 0.0
+        "custom_fasttext_core_fasttext_score": 0.0,
+        "custom_fasttext_val_clean_fasttext_score": 0.0,
+        "custom_fasttext_val_clean_keepopt_fasttext_score": 0.0,
+        "custom_fasttext_core_clean_fasttext_score": 3.9577484130859375e-05,
+        "custom_fasttext_core_clean_keepopt_fasttext_score": 0.0
       },
       "meta": {
         "language": "en",
@@ -145,7 +165,11 @@
       "sample_id": "21100",
       "scores": {
         "custom_fasttext_val_fasttext_score": 0.0,
-        "custom_fasttext_core_fasttext_score": 0.0
+        "custom_fasttext_core_fasttext_score": 0.0,
+        "custom_fasttext_val_clean_fasttext_score": 5.602836608886719e-06,
+        "custom_fasttext_val_clean_keepopt_fasttext_score": 0.0,
+        "custom_fasttext_core_clean_fasttext_score": 0.0012700557708740234,
+        "custom_fasttext_core_clean_keepopt_fasttext_score": 5.221366882324219e-05
       },
       "meta": {
         "language": "en",
@@ -173,7 +197,11 @@
       "sample_id": "443",
       "scores": {
         "custom_fasttext_val_fasttext_score": 0.0,
-        "custom_fasttext_core_fasttext_score": 0.0
+        "custom_fasttext_core_fasttext_score": 0.0,
+        "custom_fasttext_val_clean_fasttext_score": 0.00043505430221557617,
+        "custom_fasttext_val_clean_keepopt_fasttext_score": 0.009677529335021973,
+        "custom_fasttext_core_clean_fasttext_score": 2.8967857360839844e-05,
+        "custom_fasttext_core_clean_keepopt_fasttext_score": 0.005430757999420166
       },
       "meta": {
         "language": "en",
@@ -201,7 +229,11 @@
       "sample_id": "1373",
       "scores": {
         "custom_fasttext_val_fasttext_score": 0.0,
-        "custom_fasttext_core_fasttext_score": 0.0
+        "custom_fasttext_core_fasttext_score": 0.0,
+        "custom_fasttext_val_clean_fasttext_score": 0.0014653801918029785,
+        "custom_fasttext_val_clean_keepopt_fasttext_score": 0.008711397647857666,
+        "custom_fasttext_core_clean_fasttext_score": 0.00011646747589111328,
+        "custom_fasttext_core_clean_keepopt_fasttext_score": 0.009205341339111328
       },
       "meta": {
         "language": "en",
@@ -229,7 +261,11 @@
       "sample_id": "12952",
       "scores": {
         "custom_fasttext_val_fasttext_score": 0.0,
-        "custom_fasttext_core_fasttext_score": 0.0
+        "custom_fasttext_core_fasttext_score": 0.0,
+        "custom_fasttext_val_clean_fasttext_score": 0.0011838674545288086,
+        "custom_fasttext_val_clean_keepopt_fasttext_score": 1.4543533325195312e-05,
+        "custom_fasttext_core_clean_fasttext_score": 0.0007243752479553223,
+        "custom_fasttext_core_clean_keepopt_fasttext_score": 0.010444223880767822
       },
       "meta": {
         "language": "en",
@@ -257,7 +293,11 @@
       "sample_id": "2215",
       "scores": {
         "custom_fasttext_val_fasttext_score": 0.0,
-        "custom_fasttext_core_fasttext_score": 0.0
+        "custom_fasttext_core_fasttext_score": 0.0,
+        "custom_fasttext_val_clean_fasttext_score": 0.003268301486968994,
+        "custom_fasttext_val_clean_keepopt_fasttext_score": 0.16075563430786133,
+        "custom_fasttext_core_clean_fasttext_score": 1.6808509826660156e-05,
+        "custom_fasttext_core_clean_keepopt_fasttext_score": 0.846194863319397
       },
       "meta": {
         "language": "en",
